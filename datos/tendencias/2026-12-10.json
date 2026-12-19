@@ -1,0 +1,3141 @@
+{
+"fecha": "2026-12-10",
+"hora": "21:36",
+"google": {
+"ES": {
+"geo": "ES",
+"url": "https://trends.google.com/trending/rss?geo=ES",
+"ok": true,
+"items": [
+{
+"t": "netanyahu",
+"trafico": "500+",
+"fecha": "2026-12-10T21:20+01:00",
+"noticias": [
+{
+"t": "Voting underway in crucial session that could oust Netanyahu: Live updates",
+"u": "https://www.cnn.com/2026/12/10/world/live-news/israel-knesset-parliament-vote-netanyahu-eisenkot-live",
+"s": "CNN"
+},
+{
+"t": "Knesset begins vote, with Eisenkot on verge of ousting Netanyahu as prime minister – live",
+"u": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+"s": "The Guardian"
+},
+{
+"t": "Israel live: Gadi Eisenkot wins confidence vote, Netanyahu out as PM",
+"u": "https://www.aljazeera.com/news/liveblog/2026/12/10/israel-live-eisenkot-faces-knesset-vote-to-form-new-government",
+"s": "Al Jazeera"
+}
+],
+"n": 500
+},
+{
+"t": "granja",
+"trafico": "200+",
+"fecha": "2026-12-10T21:20+01:00",
+"noticias": [
+{
+"t": "Crecer de golpe para tirar de la granja y la familia: «Si yo me hundía, mis hermanos se hundían»",
+"u": "https://www.laverdad.es/murcia/crecer-golpe-tirar-granja-familia-hundia-hermanos-20261209111738-nt.html",
+"s": "La Verdad"
+},
+{
+"t": "Alertan del impacto de una granja de 7.200 cerdos en un pueblo de Segovia de 23 habitantes",
+"u": "https://www.elnortedecastilla.es/segovia/alertan-impacto-granja-7200-cerdos-pueblo-segovia-20261210191545-nt.html",
+"s": "El Norte de Castilla"
+},
+{
+"t": "Una macrogranja de 7.200 cerdos amenaza el agua de Calabazas de Fuentidueña, un pueblo de 23 vecinos",
+"u": "https://www.tercerainformacion.es/articulo/actualidad/10/12/2026/una-macrogranja-de-7-200-cerdos-amenaza-el-agua-de-calabazas-de-fuentiduena-un-pueblo-de-23-vecinos/",
+"s": "Tercera Información"
+}
+],
+"n": 200
+},
+{
+"t": "sport clube união torreense",
+"trafico": "100+",
+"fecha": "2026-12-10T21:20+01:00",
+"noticias": [
+{
+"t": "Oficial: Luís Tralhão é o novo treinador da UD Leiria",
+"u": "https://www.abola.pt/noticias/oficial-luis-tralhao-e-o-novo-treinador-da-ud-leiria-2026121015063218852",
+"s": "A Bola"
+},
+{
+"t": "O homem do conto de fadas já tem clube: Luís Tralhão apresentado na União de Leiria",
+"u": "https://rr.pt/bola-branca/noticia/futebol-nacional/2026/12/10/o-homem-do-conto-de-fadas-ja-tem-clube-luis-tralhao-apresentado-na-uniao-de-leiria/496972/",
+"s": "Renascença"
+},
+{
+"t": "Luís Tralhão pode voltar ao ativo",
+"u": "https://www.sporttv.pt/noticias/905791/luis-tralhao-pode-voltar-ao-ativo",
+"s": "Sport TV"
+}
+],
+"n": 100
+},
+{
+"t": "star wars kotor remake trailer",
+"trafico": "200+",
+"fecha": "2026-12-10T21:10+01:00",
+"noticias": [
+{
+"t": "Hell yeah: Leaked KOTOR remake trailer has some very familiar voices",
+"u": "https://www.pcgamer.com/games/rpg/leaked-kotor-remake-trailer-has-me-hooting-and-hollering-at-some-familiar-voices/",
+"s": "PC Gamer"
+},
+{
+"t": "STAR WARS: Knights of the Old Republic Remake Leaks Ahead of TGA 2026, Will Give the Main Character a Full Voice and Reimagine the Combat System",
+"u": "https://wccftech.com/star-wars-kotor-remake-leaks-tga-2026-voiced-protagonist-combat/",
+"s": "Wccftech"
+},
+{
+"t": "KOTOR remake footage leaks online with Xbox Game Pass confirmation",
+"u": "https://www.windowscentral.com/gaming/xbox/xbox-leaks-star-wars-knights-of-the-old-republic-remake-trailer",
+"s": "Windows Central"
+}
+],
+"n": 200
+},
+{
+"t": "hoy por hoy",
+"trafico": "5000+",
+"fecha": "2026-12-10T21:10+01:00",
+"noticias": [
+{
+"t": "El EGM del gran terremoto de la radio: Carlos Herrera dispara a la COPE y Aimar Bretos mejora los últimos datos de Àngels Barceló",
+"u": "https://www.elmundo.es/television/medios/2026/12/10/6b1a3fe9e9cf4af9758b457c.html",
+"s": "El Mundo"
+},
+{
+"t": "Aimar Bretos se estrena al alza y el tándem Herrera/Bustos cierra el año con 214.000 oyentes más, según el EGM",
+"u": "https://www.elconfidencial.com/comunicacion/2026-12-10/egm-aimar-bretos-herrera-bustos-oyentes-radio_4481082/",
+"s": "El Confidencial"
+},
+{
+"t": "Onda Cero cierra 2026 con su mejor dato en 11 años: alcanza los 2,2 millones de oyentes, 67.000 más que en 2025",
+"u": "https://www.ondacero.es/noticias/comunicacion/onda-cero-cierra-2026-mejor-dato-11-anos-alcanza-22-millones-oyentes-67000-mas-que-2025_202612106b1a4df8d217125ea39a49c9.html",
+"s": "Onda Cero"
+}
+],
+"n": 5000
+},
+{
+"t": "manicura",
+"trafico": "100+",
+"fecha": "2026-12-10T21:10+01:00",
+"noticias": [
+{
+"t": "La manicura roja con marco dorado de Chanel es todo lo que quiero llevar esta Navidad 2026",
+"u": "https://www.vogue.es/articulos/manicura-roja-dorada-chanel-frame-nails-navidad-2026",
+"s": "Vogue España"
+},
+{
+"t": "Manicuras rojas para Navidad: 12 diseños de uñas elegantes y originales con los que triunfar estas fiestas",
+"u": "https://www.hola.com/belleza/20261210939246/manicuras-rojas-elegantes-originales-navidad/",
+"s": "HOLA"
+},
+{
+"t": "5 manicuras que ya están pidiendo las madrileñas para esta Navidad",
+"u": "https://www.larazon.es/lifestyle/belleza/5-manicuras-que-estan-pidiendo-madrilenas-esta-navidad_202612086b17dc383ff32874f90ee606.html",
+"s": "La Razón"
+}
+],
+"n": 100
+},
+{
+"t": "clasificacion europa league",
+"trafico": "100+",
+"fecha": "2026-12-10T21:10+01:00",
+"noticias": [
+{
+"t": "Copenhague - Lugano en directo",
+"u": "https://www.elmundo.es/deportes/futbol/conference-league/copenhague-lugano/2026/12/10/01_01105_20261210_569_935-directo.html",
+"s": "El Mundo"
+},
+{
+"t": "Rodrigo Huescas levanta la mano en Conference League, pero Bo Svensson apaga su brillo: Resumen Copenhague vs Lugano",
+"u": "https://www.marca.com/mx/futbol/mexicanos-mundo/cronica/2026/12/10/rodrigo-huescas-levanta-mano-conference-league-bo-svensson-apaga-brillo-resumen-copenhague-vs-lugano.html",
+"s": "MARCA"
+},
+{
+"t": "FC Kopenhagen - FC Lugano | Pronóstico y cuotas 10.12.2026",
+"u": "https://as.com/apuestas/pronosticos/fc-kopenhagen-vs-fc-lugano-pronostico-10-12-2026/",
+"s": "Diario AS"
+}
+],
+"n": 100
+},
+{
+"t": "posiciones de jagiellonia białystok contra crystal palace",
+"trafico": "500+",
+"fecha": "2026-12-10T21:00+01:00",
+"noticias": [
+{
+"t": "Jagiellonia Bialystok vs Crystal Palace: UEFA Europa League stats & head-to-head",
+"u": "https://www.bbc.com/sport/football/live/cq5y1je5v4ert",
+"s": "BBC"
+},
+{
+"t": "Jagiellonia 2-2 C Palace (Dec 10, 2026) Game Analysis",
+"u": "https://www.espn.com/soccer/report/_/gameId/401915496",
+"s": "ESPN"
+},
+{
+"t": "Crystal Palace player ratings vs Jagiellonia Bialystok: Eddie Nketiah rescues point in tactical battle",
+"u": "https://www.goal.com/en-us/news/crystal-palace-player-ratings-vs-jagiellonia-bialystok-eddie-nketiah-rescues-point/blt215db5420cbd1501",
+"s": "Goal.com"
+}
+],
+"n": 500
+},
+{
+"t": "posiciones de olympique de marsella contra celta de vigo",
+"trafico": "20000+",
+"fecha": "2026-12-10T20:50+01:00",
+"noticias": [
+{
+"t": "Marseille vs Celta Vigo: UEFA Europa League stats & head-to-head",
+"u": "https://www.bbc.com/sport/football/live/cm782xqd61p5t",
+"s": "BBC"
+},
+{
+"t": "Licensable picture: UEFA Europa League - Olympique de Marseille v Celta Vigo",
+"u": "https://www.reutersconnect.com/item/uefa-europa-league-olympique-de-marseille-v-celta-vigo/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0ExRkRQOTk",
+"s": "Reuters Connect"
+},
+{
+"t": "Marseille predicted XI v Celta Vigo: Angel Gomes and Keyliane Abdallah to start",
+"u": "https://sports.yahoo.com/soccer/articles/marseille-predicted-xi-v-celta-101200420.html",
+"s": "Yahoo Sports"
+}
+],
+"n": 20000
+},
+{
+"t": "partidos de europa league",
+"trafico": "100+",
+"fecha": "2026-12-10T20:50+01:00",
+"noticias": [
+{
+"t": "Beer Sheva 1 - 5 Juventus: Resumen, resultado y goles del partido | Europa League en directo",
+"u": "https://as.com/futbol/internacional/beer-sheva-juventus-en-directo-europa-league-en-vivo-hoy-f202612-d/",
+"s": "Diario AS"
+},
+{
+"t": "La Juventus encarga su billete para octavos",
+"u": "https://www.marca.com/futbol/europa-league/2026/12/10/juventus-encarga-billete-octavos.html",
+"s": "MARCA"
+},
+{
+"t": "Hapoel Beer Sheva - Juventus en directo",
+"u": "https://www.elmundo.es/deportes/futbol/europa-league/hapoel-beer-sheva-juventus/2026/12/10/01_0104_20261210_3012_128-directo.html",
+"s": "El Mundo"
+}
+],
+"n": 100
+}
+]
+},
+"US": {
+"geo": "US",
+"url": "https://trends.google.com/trending/rss?geo=US",
+"ok": true,
+"items": [
+{
+"t": "james wade",
+"trafico": "500+",
+"fecha": "2026-12-10T21:20+01:00",
+"noticias": [
+{
+"t": "Beau Greaves: There’s always the fear that if I lose I’m shaming women’s darts",
+"u": "https://www.thetimes.com/sport/sportswomen-of-the-year/article/beau-greaves-fear-women-pdc-darts-world-championships-zlhm8flhx",
+"s": "The Times"
+},
+{
+"t": "Darts World Championship: Greaves vs. Wade, Littler & Top Ties",
+"u": "https://sportsgazette.co.uk/darts-world-championship-greaves-vs-wade-littler-top-ties/",
+"s": "Sports Gazette"
+},
+{
+"t": "Dennis Priestley: James Wade will need ‘A’ game to beat Beau Greaves at Ally Pally",
+"u": "https://www.doncasterfreepress.co.uk/sport/other-sport/dennis-priestley-james-wade-will-need-a-game-to-beat-beau-greaves-at-ally-pally-9495495",
+"s": "Doncaster Free Press"
+}
+],
+"n": 500
+},
+{
+"t": "cim",
+"trafico": "2000+",
+"fecha": "2026-12-10T21:00+01:00",
+"noticias": [
+{
+"t": "Two runners stop to help marathoner who collapsed near finish line",
+"u": "https://www.washingtonpost.com/video/national/two-runners-stop-to-help-marathoner-who-collapsed-near-finish-line/2026/12/07/10013ccf-6bfa-459a-baa9-d87e1e6ccb89_video.html",
+"s": "The Washington Post"
+},
+{
+"t": "‘Powerful moment’: CIM runners carry man to finish line after he collapses 20 meters short",
+"u": "https://www.kcra.com/article/sacramento-cim-runners-carry-man-finish-line/74635365",
+"s": "KCRA"
+},
+{
+"t": "A moving moment from CIM in Sacramento garners attention of millions",
+"u": "https://www.capradio.org/articles/2026/12/09/a-moving-moment-from-cim-in-sacramento-garners-attention-of-millions/",
+"s": "capradio.org"
+}
+],
+"n": 2000
+},
+{
+"t": "benfica - ofi",
+"trafico": "200+",
+"fecha": "2026-12-10T21:00+01:00",
+"noticias": [
+{
+"t": "Marco Silva e a titularidade de Trubin: «Vimos de dois jogos sem sofrer golos...»",
+"u": "https://sapo.pt/artigo/marco-silva-e-a-titularidade-de-trubin-vimos-de-dois-jogos-sem-sofrer-golos-6b1afb294ded98ad6736883b",
+"s": "SAPO"
+},
+{
+"t": "Ex-jogador de Marco Silva e do OFI Creta fala à SPORT TV",
+"u": "https://www.sporttv.pt/noticias/906878/ex-jogador-de-marco-silva-e-do-ofi-creta-fala-a-sport-tv",
+"s": "Sport TV"
+},
+{
+"t": "LE: Benfica tenta aproximar-se dos ‘oitavos’ ante o OFI, Torreense visita Real Sociedad",
+"u": "https://www.correiodamanhacanada.com/le-benfica-tenta-aproximar-se-dos-oitavos-ante-o-ofi-torreense-visita-real-sociedad/",
+"s": "Correio da Manhã Canadá"
+}
+],
+"n": 200
+},
+{
+"t": "leicester city vs sheffield wednesday",
+"trafico": "200+",
+"fecha": "2026-12-10T21:00+01:00",
+"noticias": [
+{
+"t": "League One: Leicester host Sheffield Wednesday as Bannan makes 500th Owls appearance",
+"u": "https://www.bbc.com/sport/football/live/cq4gn20lpl3kt",
+"s": "BBC"
+},
+{
+"t": "'Understated' Bannan set for 500th Sheff Wed game",
+"u": "https://www.aol.com/articles/understated-bannan-set-500th-sheff-105144000.html",
+"s": "AOL.com"
+},
+{
+"t": "December 15, 2026: Barnsley vs Milton Keynes Soccer Prediction Market",
+"u": "https://robinhood.com/us/en/prediction-markets/soccer/events/barnsley-vs-milton-keynes-dec-15-2026/",
+"s": "Robinhood"
+}
+],
+"n": 200
+},
+{
+"t": "leverkusen - beşiktaş",
+"trafico": "200+",
+"fecha": "2026-12-10T20:50+01:00",
+"noticias": [
+{
+"t": "Alexander Nübel'den Beşiktaş itirafı: 'Tam da bu yüzden buraya geldim'",
+"u": "https://www.cumhuriyet.com.tr/spor/alexander-nubel-den-besiktas-itirafi-tam-da-bu-yuzden-buraya-geldim-2563798",
+"s": "Cumhuriyet"
+},
+{
+"t": "Beşiktaş, Leverkusen deplasmanına üç eksikle çıkacak",
+"u": "https://www.haber500.com/besiktas-leverkusen-deplasmanina-uc-eksikle-cikacak",
+"s": "Haber 500"
+},
+{
+"t": "LEV hangi takım? Beşiktaş'ın rakibinin kısaltması ne anlama geliyor?",
+"u": "https://nirvanahaber.com/haber/lev-hangi-takim-besiktas-in-rakibinin-kisaltmasi-ne-anlama-geliyor",
+"s": "Nirvana Haber"
+}
+],
+"n": 200
+},
+{
+"t": "cve-2026-105519",
+"trafico": "5000+",
+"fecha": "2026-12-10T20:40+01:00",
+"noticias": [
+{
+"t": "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET",
+"u": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
+"s": "Huntress"
+},
+{
+"t": "NemesIIS /ASP.Net on .NET Framework vulnerability",
+"u": "https://www.esri.com/arcgis-blog/products/trust-arcgis/administration/nemesiis-asp-net-on-net-framework-vulnerability",
+"s": "Esri"
+},
+{
+"t": "NemesIIS (CVE-2026-142748): Critical Unauthenticated Remote Code Execution In Microsoft .NET Framework",
+"u": "https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework/",
+"s": "Rapid7"
+}
+],
+"n": 5000
+},
+{
+"t": "kean university",
+"trafico": "500+",
+"fecha": "2026-12-10T20:40+01:00",
+"noticias": [
+{
+"t": "Kean University Closes Union Campus Following Public Safety Threat",
+"u": "https://www.tapinto.net/towns/union/articles/kean-university-closes-union-campus-following-public-safety-threat",
+"s": "TAPinto"
+},
+{
+"t": "Kean University suddenly shut down its main campus amid threat. Here’s what we know.",
+"u": "https://www.nj.com/news/2026/12/kean-university-suddenly-shut-down-its-main-campus-amid-threat-heres-what-we-know.html",
+"s": "NJ.com"
+},
+{
+"t": "Kean University Closes Main Campus After Public Safety Threat",
+"u": "https://newjersey.news12.com/2026/12/10/kean-university-closes-main-campus-after-public-safety-threat/6ySbbIVbnIXWie7qYJGxcH",
+"s": "News12 | New Jersey"
+}
+],
+"n": 500
+},
+{
+"t": "new covid variant pj 2.1",
+"trafico": "5000+",
+"fecha": "2026-12-10T20:40+01:00",
+"noticias": [
+{
+"t": "A ‘Bewildering’ New COVID Variant Has Emerged. How Worried Should You Be About P.J.2.1?",
+"u": "https://time.com/article/2026/12/10/new-covid-variant-pj21/",
+"s": "Time Magazine"
+},
+{
+"t": "Painful ‘razor-blade’ sore throats mark virus variant sweeping across America",
+"u": "https://www.foxnews.com/health/painful-razor-blade-sore-throats-mark-virus-variant-sweeping-across-america",
+"s": "Fox News"
+},
+{
+"t": "What to know about the new fast-spreading COVID variant — and how to stay safe during the holidays",
+"u": "https://www.bostonglobe.com/2026/12/10/metro/covid-perijove-what-to-know/",
+"s": "The Boston Globe"
+}
+],
+"n": 5000
+},
+{
+"t": "bangladesh vs south africa",
+"trafico": "2000+",
+"fecha": "2026-12-10T20:40+01:00",
+"noticias": [
+{
+"t": "Ball by Ball Commentary & Live Score - SA vs BAN, 1st T20I",
+"u": "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-1st-t20i-1525667/ball-by-ball-commentary",
+"s": "Cricinfo"
+},
+{
+"t": "Second-string Proteas eager to continue winning run in T20 series against Bangladesh",
+"u": "https://www.citizen.co.za/sport/cricket/second-string-proteas-t20-series-bangladesh/",
+"s": "The Citizen"
+},
+{
+"t": "December 10, 2026: Indonesia vs Cambodia Cricket Prediction Market",
+"u": "https://robinhood.com/us/en/prediction-markets/cricket/events/indonesia-vs-cambodia-dec-10-2026/",
+"s": "Robinhood"
+}
+],
+"n": 2000
+},
+{
+"t": "benfica vs ofi",
+"trafico": "1000+",
+"fecha": "2026-12-10T20:30+01:00",
+"noticias": [
+{
+"t": "Benfica vs OFI Crete: UEFA Europa League stats & head-to-head",
+"u": "https://www.bbc.com/sport/football/live/crp3e2pw1z8et",
+"s": "BBC"
+},
+{
+"t": "Benfica vs OFI Prediction, Betting Tips, Lineups & Odds | 10 Dec 2026",
+"u": "https://www.sportsgambler.com/betting-tips/football/benfica-vs-ofi-prediction-lineups-odds-2026-12-10/",
+"s": "Sportsgambler"
+},
+{
+"t": "Schjelderup: My best position is left wing, but playing on the right is no problem",
+"u": "https://m.dongqiudi.com/en/article/100083011",
+"s": "懂球帝"
+}
+],
+"n": 1000
+}
+]
+},
+"GB": {
+"geo": "GB",
+"url": "https://trends.google.com/trending/rss?geo=GB",
+"ok": true,
+"items": [
+{
+"t": "paul whitehouse",
+"trafico": "2000+",
+"fecha": "2026-12-10T21:20+01:00",
+"noticias": [
+{
+"t": "PM urged to stop Windermere sewage pollution to save unique fish",
+"u": "https://www.echo-news.co.uk/news/26764067.pm-urged-stop-windermere-sewage-pollution-save-fish/",
+"s": "Southend Echo"
+}
+],
+"n": 2000
+},
+{
+"t": "goncalo ramos",
+"trafico": "200+",
+"fecha": "2026-12-10T21:20+01:00",
+"noticias": [
+{
+"t": "Amorim on Camarda ahead of Milan vs Sunderland: ‘He mustn’t think about the future’",
+"u": "https://www.livescore.com/en/news/football/premier-league/amorim-on-camarda-ahead-of-milan-vs-sunderland-he-mustnt-think-about-the-future-football-italia/",
+"s": "LiveScore"
+},
+{
+"t": "Amorim claims Cardinale has ‘completely fallen in love’ with Milan: “There is something special”",
+"u": "https://sempremilan.com/amorim-cardinale-completely-fallen-love-milan",
+"s": "SempreMilan"
+},
+{
+"t": "Milan, Amorim: \"Ramos has played in midfield before and can link play. Camarda must focus on the present, not on keeping his place at Milan\"",
+"u": "https://www.goal.com/en/news/milan-amorim-ramos-has-played-in-midfield-before-and-can-link-play-camarda-must-focus-on-the-present-not-on-keeping-his-place-at-milan/blt50ae747a1975ecd1",
+"s": "Goal.com"
+}
+],
+"n": 200
+},
+{
+"t": "cve-2026-105519",
+"trafico": "5000+",
+"fecha": "2026-12-10T21:20+01:00",
+"noticias": [
+{
+"t": "Businesses told to patch systems over vulnerability in Microsoft software",
+"u": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go",
+"s": "BBC"
+},
+{
+"t": "Cyber security company reveals huge scale of attacks after Microsoft bug",
+"u": "https://www.independent.co.uk/tech/microsoft-bug-net-vulnerability-update-latest-b3100627.html",
+"s": "The Independent"
+},
+{
+"t": "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET",
+"u": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
+"s": "Huntress"
+}
+],
+"n": 5000
+},
+{
+"t": "benfica",
+"trafico": "200+",
+"fecha": "2026-12-10T21:20+01:00",
+"noticias": [
+{
+"t": "Marco Silva e a titularidade de Trubin: «Vimos de dois jogos sem sofrer golos...»",
+"u": "https://sapo.pt/artigo/marco-silva-e-a-titularidade-de-trubin-vimos-de-dois-jogos-sem-sofrer-golos-6b1afb294ded98ad6736883b",
+"s": "SAPO"
+},
+{
+"t": "Ex-jogador de Marco Silva e do OFI Creta fala à SPORT TV",
+"u": "https://www.sporttv.pt/noticias/906878/ex-jogador-de-marco-silva-e-do-ofi-creta-fala-a-sport-tv",
+"s": "Sport TV"
+},
+{
+"t": "LE: Benfica tenta aproximar-se dos ‘oitavos’ ante o OFI, Torreense visita Real Sociedad",
+"u": "https://www.correiodamanhacanada.com/le-benfica-tenta-aproximar-se-dos-oitavos-ante-o-ofi-torreense-visita-real-sociedad/",
+"s": "Correio da Manhã Canadá"
+}
+],
+"n": 200
+},
+{
+"t": "monaco",
+"trafico": "100+",
+"fecha": "2026-12-10T21:20+01:00",
+"noticias": [
+{
+"t": "Monaco’s Royal Twins, Prince Jacques and Princess Gabriella, Mark 12th Birthday After Major Announcement",
+"u": "https://people.com/monaco-royal-twins-mark-12th-birthday-after-major-announcement-12363821",
+"s": "People.com"
+},
+{
+"t": "Princess Charlene’s new portrait of twins, 12, is proof her children are her clones",
+"u": "https://www.yahoo.com/entertainment/celebrity/royals/articles/princess-charlene-portrait-twins-12-125903856.html",
+"s": "Yahoo"
+},
+{
+"t": "Prince Jacques and Princess Gabriella of Monaco Look So Grown Up in Their Birthday Portraits",
+"u": "https://www.townandcountrymag.com/society/tradition/a74663905/prince-jacques-princess-gabriella-monaco-12-birthday-portrait/",
+"s": "Town & Country Magazine"
+}
+],
+"n": 100
+},
+{
+"t": "harold william",
+"trafico": "100+",
+"fecha": "2026-12-10T21:10+01:00",
+"noticias": [
+{
+"t": "Rotation again the plan as Rose gives Cherries team news update",
+"u": "https://www.bournemouthecho.co.uk/sport/26804389.afc-bournemouth-injury-update-marco-rose-rotation-plans/",
+"s": "Bournemouth Echo"
+},
+{
+"t": "AFC Bournemouth Daily News Roundup",
+"u": "https://www.livescore.com/en/news/football/team/afc-bournemouth/daily/wednesday-afc-bournemouth-daily-news-20261209/",
+"s": "LiveScore"
+},
+{
+"t": "Bournemouth injury news: no fresh concerns for Plzen",
+"u": "https://dave.sport/news/bournemouth-injury-news-viktoria-plzen-december-2026/",
+"s": "Dave.Sport"
+}
+],
+"n": 100
+},
+{
+"t": "leverkusen - beşiktaş",
+"trafico": "100+",
+"fecha": "2026-12-10T21:10+01:00",
+"noticias": [
+{
+"t": "Beşiktaşlı Fabio Miretti: Geleceğim hakkında çok konuşmuyorum",
+"u": "https://www.fanatik.com.tr/besiktas/besiktasli-fabio-miretti-gelecegim-hakkinda-cok-konusmuyorum-2647583",
+"s": "Fanatik"
+},
+{
+"t": "Beşiktaş Leverkusen'i yenerse tur atlar mı? İşte tur ihtimalleri ve puan hesapları",
+"u": "https://www.haberkenti.com/besiktas-leverkuseni-yenerse-tur-atlar-mi-iste-tur-ihtimalleri-ve-puan-hesaplari",
+"s": "Haber Kenti"
+},
+{
+"t": "Alman polisi yanlış yönlendirdi, Beşiktaş stada 25 dakika geç geldi",
+"u": "https://www.ensonhaber.com/alman-polisi-yanlis-yonlendirdi-besiktas-stada-25-dakika-gec-geldi-h1590100",
+"s": "Ensonhaber"
+}
+],
+"n": 100
+},
+{
+"t": "omari hutchinson",
+"trafico": "200+",
+"fecha": "2026-12-10T21:00+01:00",
+"noticias": [
+{
+"t": "Omari Hutchinson addresses AC Milan future as Nottingham Forest loanee hails 'freedom' under Ruben Amorim",
+"u": "https://www.livescore.com/en/news/football/serie-a/omari-hutchinson-addresses-ac-milan-future-as-nottingham-forest-loanee-hails-freedom-under-ruben-amorim-goal/",
+"s": "LiveScore"
+},
+{
+"t": "CorSport: Hutchinson ‘becoming key’ for Amorim as €43m clause could be reconsidered",
+"u": "https://sempremilan.com/hutchinson-becoming-key-amorim-43m-clause",
+"s": "SempreMilan"
+},
+{
+"t": "Hutchinson off bench transforms Milan as Jashari winner sinks Parma",
+"u": "https://m.dongqiudi.com/en/news/358108",
+"s": "懂球帝"
+}
+],
+"n": 200
+},
+{
+"t": "benfica - ofi",
+"trafico": "200+",
+"fecha": "2026-12-10T21:00+01:00",
+"noticias": [
+{
+"t": "Termómetro deu vermelho mas motores tinham... gelo (crónica)",
+"u": "https://www.abola.pt/noticias/termometro-deu-vermelho-mas-motores-tinham-gelo-cronica-2026120620525451403",
+"s": "A Bola"
+},
+{
+"t": "Os números do EuroDreams",
+"u": "https://sapo.pt/artigo/os-numeros-do-eurodreams-6b1b07e67663c142d71e53df",
+"s": "SAPO"
+},
+{
+"t": "Estoril, com um a menos, empata sem gols com o Vitória SC",
+"u": "https://www.tufutbolero.com/pt/noticias/estoril-com-um-a-menos-empata-sem-gols-com-o-vitoria-sc-f8d1eb",
+"s": "Tu Futbolero"
+}
+],
+"n": 200
+},
+{
+"t": "lech poznań vs ferencváros",
+"trafico": "200+",
+"fecha": "2026-12-10T21:00+01:00",
+"noticias": [
+{
+"t": "Lech Poznań vs Ferencváros: UEFA Europa League stats & head-to-head",
+"u": "https://www.bbc.co.uk/sport/football/live/c57423r9xveet",
+"s": "BBC"
+},
+{
+"t": "Licensable picture: UEFA Europa League - Lech Poznan v Ferencvaros",
+"u": "https://www.reutersconnect.com/item/uefa-europa-league-lech-poznan-v-ferencvaros/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0ExSFQ1RDQ",
+"s": "Reuters Connect"
+},
+{
+"t": "Lech Poznan vs Ferencvaros Confirmed Lineups",
+"u": "https://www.whoscored.com/news/Q1PELCgJm0G_KcQ6h9QoSQ/show/cng112-20261210-lech-poznan-vs-ferencvaros-confirmed-lineup-1796929158",
+"s": "WhoScored.com"
+}
+],
+"n": 200
+}
+]
+},
+"FR": {
+"geo": "FR",
+"url": "https://trends.google.com/trending/rss?geo=FR",
+"ok": true,
+"items": [
+{
+"t": "accident de chasse",
+"trafico": "500+",
+"fecha": "2026-12-10T21:20+01:00",
+"noticias": [
+{
+"t": "\"J'ai simplement aperçu des fougères bouger\", un chasseur condamné à un an de prison ferme après avoir tué accidentellement un homme sur son terrain",
+"u": "https://france3-regions.franceinfo.fr/occitanie/lozere/mende/j-ai-simplement-apercu-des-fougeres-bouger-un-chasseur-condamne-a-un-an-de-prison-ferme-apres-avoir-tue-accidentellement-un-homme-sur-son-terrain-3463262.html",
+"s": "France 3 Régions"
+},
+{
+"t": "Accident de chasse mortel en Lozère : il tue un cueilleur de châtaignes devant sa compagne, prison ferme pour le chasseur qui a bafoué les règles de sécurité",
+"u": "https://www.centrepresseaveyron.fr/2026/12/09/accident-de-chasse-mortel-en-lozere-il-tue-un-cueilleur-de-chataignes-devant-sa-compagne-prison-ferme-pour-le-chasseur-qui-a-bafoue-les-regles-de-13693866.php",
+"s": "Centre Presse Aveyron"
+},
+{
+"t": "Un an de prison ferme pour un chasseur ayant tiré et tué un homme sur son propre terrain",
+"u": "https://fr.news.yahoo.com/an-prison-ferme-chasseur-ayant-195629971.html",
+"s": "Yahoo Actualités"
+}
+],
+"n": 500
+},
+{
+"t": "gadi eisenkot",
+"trafico": "1000+",
+"fecha": "2026-12-10T21:20+01:00",
+"noticias": [
+{
+"t": "EN DIRECT – Israël : Gadi Eisenkot élu officiellement Premier ministre à la place de Benyamin Nétanyahou",
+"u": "https://www.liberation.fr/international/moyen-orient/en-direct-israel-lheure-du-vote-de-confiance-pour-le-gouvernement-eisenkot-netanyahou-vers-la-sortie-20261210_LS6QXCLMRFBC3HCOWNEZK6YCWY/",
+"s": "Libération"
+},
+{
+"t": "Israël : \"le prix à payer pour se débarrasser de Netanyahu est très élevé\"",
+"u": "https://www.france24.com/fr/vid%C3%A9o/20261210-isra%C3%ABl-le-prix-%C3%A0-payer-pour-se-d%C3%A9barrasser-de-netanyahu-est-tr%C3%A8s-%C3%A9lev%C3%A9",
+"s": "France 24"
+},
+{
+"t": "“Jour décisif” en Israël avec l’investiture du gouvernement Eisenkot",
+"u": "https://www.courrierinternational.com/une/une-du-jour-jour-decisif-en-israel-avec-l-investiture-du-gouvernement-eisenkot_294443",
+"s": "Courrier international"
+}
+],
+"n": 1000
+},
+{
+"t": "milan ac",
+"trafico": "200+",
+"fecha": "2026-12-10T21:20+01:00",
+"noticias": [
+{
+"t": "DIRECT. AC Milan - Sunderland, Ligue Europa : match en direct",
+"u": "https://www.lequipe.fr/Football/match-direct/ligue-europa/2026-2027/ac-milan-sunderland-live/702258",
+"s": "L'Équipe"
+},
+{
+"t": "L’arrivée de l’AC Milan avant d’affronter Sunderland",
+"u": "https://fr.uefa.com/uefaeuropaleague/video/02ac-224682511fcd-8cf746a1ad32-1000--l-arrivee-de-l-ac-milan-avant-d-affronter-sunderland/",
+"s": "UEFA.com"
+},
+{
+"t": "Amorim, le nouveau \"Top Gun\" du Milan",
+"u": "https://www.eurosport.fr/football/ligue-europa/2026-2027/ligue-europa-i-ac-milan-sunderland-i-ruben-amorim-le-nouveau-top-gun-de-lac-milan_sto23362926/story.shtml",
+"s": "Eurosport"
+}
+],
+"n": 200
+},
+{
+"t": "liga europa",
+"trafico": "200+",
+"fecha": "2026-12-10T21:20+01:00",
+"noticias": [
+{
+"t": "Real Sociedad - Torreense en directo | Última hora de Europa League en vivo hoy",
+"u": "https://www.marca.com/futbol/europa-league/real-sociedad-torreense/2026/12/10/01_0104_20261210_188_6190-directo.html",
+"s": "MARCA"
+},
+{
+"t": "Un punto de inflexión",
+"u": "https://www.diariovasco.com/real-sociedad/roberto-lopez-ufarte-punto-inflexion-20261210063455-nt.html",
+"s": "El Diario Vasco"
+},
+{
+"t": "\"Sabemos de la importancia del partido\"",
+"u": "https://www.realsociedad.eus/es/noticias/detalle/siguela-en-directo-649",
+"s": "Real Sociedad"
+}
+],
+"n": 200
+},
+{
+"t": "conference league",
+"trafico": "1000+",
+"fecha": "2026-12-10T21:10+01:00",
+"noticias": [
+{
+"t": "Conference League LIVE: Hearts v Borac Banja Luka after Celtic beat Omonia - radio, text, team news, updates, stats",
+"u": "https://www.bbc.com/sport/football/live/cwdr1m2m68r1t",
+"s": "BBC"
+},
+{
+"t": "Football Bet of the Day: Goals galore in Gorgie on Thursday night",
+"u": "https://footballgroundguide.com/mrfixitstips/football/bet-of-the-day/football-bet-of-the-day-goals-galore-in-gorgie-on-thursday-night.html",
+"s": "Football Ground Guide"
+},
+{
+"t": "Vrancken: ‘we know what we have to do’",
+"u": "https://theedinburghreporter.co.uk/2026/12/vrancken-we-know-what-we-have-to-do/",
+"s": "The Edinburgh Reporter"
+}
+],
+"n": 1000
+},
+{
+"t": "jacqueline pozzi",
+"trafico": "1000+",
+"fecha": "2026-12-10T21:10+01:00",
+"noticias": [
+{
+"t": "David Lisnard reçoit \"des SMS la nuit\" : sa femme, Jacqueline Pozzi, persuadée qu'une \"maîtresse\" lui écrit à cause d'Emmanuel Macron",
+"u": "https://fr.news.yahoo.com/david-lisnard-re%C3%A7oit-sms-nuit-072003436.html",
+"s": "Yahoo Actualités"
+},
+{
+"t": "Lisnard raconte ses échanges de SMS (qui datent) avec Macron",
+"u": "https://www.20minutes.fr/politique/4269037-20261210-presidentielle-2027-lisnard-raconte-echanges-sms-datent-macron",
+"s": "20 Minutes"
+},
+{
+"t": "Son épouse pensait qu’une femme lui écrivait : David Lisnard raconte ses échanges nocturnes par SMS avec Emmanuel Macron",
+"u": "https://www.lamontagne.fr/france-monde/actualites/son-epouse-pensait-quune-femme-lui-ecrivait-david-lisnard-raconte-ses-echanges-nocturnes-par-sms-avec-emmanuel-macron_15104758/",
+"s": "La Montagne"
+}
+],
+"n": 1000
+},
+{
+"t": "daniel riolo",
+"trafico": "500+",
+"fecha": "2026-12-10T21:10+01:00",
+"noticias": [
+{
+"t": "« Tu veux le beurre et l’argent du beurre ? » Daniel Riolo défend Davide Ancelotti après VfB Stuttgart – LOSC",
+"u": "https://lepetitlillois.com/2026/12/10/riolo-ancelotti-stuttgart-losc/",
+"s": "Le Petit Lillois"
+},
+{
+"t": "« ll a énormément de talent » : qui est Cameron Archer, la sensation qui empile les buts avec l’AJA ?",
+"u": "https://www.lesviolets.com/actu/ll-a-enormement-de-talent-qui-est-cameron-archer-la-sensation-qui-empile-les-buts-avec-laja,85463.html",
+"s": "LesViolets.Com"
+},
+{
+"t": "« On a vu une équipe » : Will Still fier de la réaction de ses joueurs après le match nul d'Auxerre à Lille",
+"u": "https://www.lequipe.fr/Football/Actualites/-on-a-vu-une-equipe-will-still-fier-de-la-reaction-de-ses-joueurs-apres-le-match-nul-d-auxerre-a-lille/1748761",
+"s": "L'Équipe"
+}
+],
+"n": 500
+},
+{
+"t": "rosalia",
+"trafico": "200+",
+"fecha": "2026-12-10T21:10+01:00",
+"noticias": [
+{
+"t": "Rosalía Performs at the Times: ‘¡Boom! Un Concierto Sorpresa’",
+"u": "https://www.nytimes.com/2026/12/10/arts/music/popcast-rosalia-performance.html",
+"s": "The New York Times"
+},
+{
+"t": "ROSALÍA, Olivia Dean Rock the Office in New Performance Videos",
+"u": "https://www.hitsdailydouble.com/news/live/rosalia-olivia-dean-nyt-tiny-desk-2026-12-10",
+"s": "Hits Daily Double"
+},
+{
+"t": "The New York Times Debuts Concert Series Filmed in Its Newsroom, Starting With Rosalía",
+"u": "https://www.hollywoodreporter.com/business/digital/the-new-york-times-debuts-filmed-concert-series-in-its-newsroom-starting-with-rosalia-1236773191/",
+"s": "The Hollywood Reporter"
+}
+],
+"n": 200
+},
+{
+"t": "david lisnard",
+"trafico": "10000+",
+"fecha": "2026-12-10T21:00+01:00",
+"noticias": [
+{
+"t": "SONDAGE EXCLUSIF - Présidentielle 2027 : David Lisnard aux portes du second tour",
+"u": "https://www.lesechos.fr/elections/sondages/sondage-exclusif-presidentielle-2027-david-lisnard-aux-portes-du-second-tour-2267315",
+"s": "Les Echos"
+},
+{
+"t": "\"Ça sera un bon juge de paix\" : invité de \"L'Heure de vérité\", David Lisnard va défendre son projet libéral face aux critiques de ses adversaires",
+"u": "https://www.franceinfo.fr/elections/ca-sera-un-bon-juge-de-paix-invite-de-l-heure-de-verite-david-lisnard-va-defendre-son-projet-liberal-face-aux-critiques-de-ses-adversaires_8318157.html",
+"s": "Franceinfo"
+},
+{
+"t": "\"On va voir si ça fait pschit\": Juliette Chesnel-Le Roux commente la campagne de David Lisnard",
+"u": "https://www.bfmtv.com/cote-d-azur/replay-emissions/azur-politiques/video-on-va-voir-si-ca-fait-pschit-juliette-chesnel-le-roux-commente-la-campagne-de-david-lisnard_VN-202612100846.html",
+"s": "BFM"
+}
+],
+"n": 10000
+},
+{
+"t": "classement jagiellonia białystok – crystal palace",
+"trafico": "1000+",
+"fecha": "2026-12-10T21:00+01:00",
+"noticias": [
+{
+"t": "Jagiellonia Bialystok vs Crystal Palace: UEFA Europa League stats & head-to-head",
+"u": "https://www.bbc.com/sport/football/live/cq5y1je5v4ert",
+"s": "BBC"
+},
+{
+"t": "Jagiellonia 2-2 C Palace (Dec 10, 2026) Game Analysis",
+"u": "https://www.espn.com/soccer/report/_/gameId/401915496",
+"s": "ESPN"
+},
+{
+"t": "Crystal Palace player ratings vs Jagiellonia Bialystok: Eddie Nketiah rescues point in tactical battle",
+"u": "https://www.goal.com/en-us/news/crystal-palace-player-ratings-vs-jagiellonia-bialystok-eddie-nketiah-rescues-point/blt215db5420cbd1501",
+"s": "Goal.com"
+}
+],
+"n": 1000
+}
+]
+},
+"DE": {
+"geo": "DE",
+"url": "https://trends.google.com/trending/rss?geo=DE",
+"ok": true,
+"items": [
+{
+"t": "ibrahim maza",
+"trafico": "1000+",
+"fecha": "2026-12-10T21:20+01:00",
+"noticias": [
+{
+"t": "Bayer Leverkusen: Zuwachs um 15 Mio. Euro: Er ist der wertvollste Star von Bayer 04",
+"u": "https://www.bild.de/sport/fussball/bayer-leverkusen-zuwachs-um-15-mio-euro-er-ist-der-wertvollste-star-von-bayer-04-6b19994f565ab5c1fd6a1f48",
+"s": "BILD"
+},
+{
+"t": "Neue Zahlen positiv wie negativ: Maza explodiert, Tapsoba büßt ein – Bayers Marktwert-Gewinner und -Verlierer",
+"u": "https://rp-online.de/sport/fussball/bayer-04/maza-explodiert-tapsoba-buesst-ein-bayers-marktwert-gewinner-und-verlierer_aid-159818643",
+"s": "RP Online"
+},
+{
+"t": "Bayer Leverkusen: Zuwachs um 15 Mio. Euro: Er ist der wertvollste Star von Bayer 04",
+"u": "https://www.bild.de/sport/fussball/bayer-leverkusen-zuwachs-um-15-mio-euro-er-ist-der-wertvollste-star-von-bayer-04-6b19994f565ab5c1fd6a1f48",
+"s": "BILD"
+}
+],
+"n": 1000
+},
+{
+"t": "israel news",
+"trafico": "200+",
+"fecha": "2026-12-10T21:20+01:00",
+"noticias": [
+{
+"t": "Iran-Krieg: Alles zur Eskalation mit USA und Israel im Liveblog",
+"u": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
+"s": "ZDFheute"
+},
+{
+"t": "Israel - Parlament entscheidet über Regierungswechsel",
+"u": "https://www.deutschlandfunk.de/parlament-entscheidet-ueber-regierungswechsel-102.html",
+"s": "Deutschlandfunk"
+},
+{
+"t": "BR24 - Vertrauensvotum: Aufgeheizte Stimmung in der Knesset - hier anschauen",
+"u": "https://www.ardmediathek.de/video/br24/vertrauensvotum-aufgeheizte-stimmung-in-der-knesset/br/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAyNVdPMDE5MDU3QTAvc2VjdGlvbi80OGUyNmY5Zi01YzcxLTQyZmUtYTkzOS0yM2NjMDE1NGJhNDM",
+"s": "ARD Mediathek"
+}
+],
+"n": 200
+},
+{
+"t": "netanyahu",
+"trafico": "100+",
+"fecha": "2026-12-10T21:20+01:00",
+"noticias": [
+{
+"t": "Voting underway in crucial session that could oust Netanyahu: Live updates",
+"u": "https://www.cnn.com/2026/12/10/world/live-news/israel-knesset-parliament-vote-netanyahu-eisenkot-live",
+"s": "CNN"
+},
+{
+"t": "Knesset begins vote, with Eisenkot on verge of ousting Netanyahu as prime minister – live",
+"u": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+"s": "The Guardian"
+},
+{
+"t": "Israel: Knesset votes on new Eisenkot coalition government",
+"u": "https://www.dw.com/en/israel-knesset-votes-on-new-eisenkot-coalition-government/a-80193422",
+"s": "DW.com"
+}
+],
+"n": 100
+},
+{
+"t": "wichtel jysk",
+"trafico": "1000+",
+"fecha": "2026-12-10T21:10+01:00",
+"noticias": [
+{
+"t": "Rückruf: Weißasbest – Jysk ruft Wichtel zurück",
+"u": "https://www.produktwarnung.eu/2026/12/07/rueckruf-weissasbest-jysk-ruft-wichtel-zurueck/39688",
+"s": "Produktrückrufe und Verbraucherwarnungen"
+},
+{
+"t": "Weihnachtsdeko mit Asbest belastet Kunden sollen Jysk-Artikel doppelt verpackt zurückbringen",
+"u": "https://www.ruhrnachrichten.de/service/rueckruf-jysk-wichtel-larvikit-weissasbest-moegliche-gefahr-w1284310-2002329501/",
+"s": "Ruhr Nachrichten"
+},
+{
+"t": "Krebserregender Stoff in Weihnachtsdeko von Jysk",
+"u": "https://web.de/magazine/ratgeber/finanzen-verbraucher/krebserregender-stoff-weihnachtsdeko-jysk-42893628",
+"s": "WEB.DE"
+}
+],
+"n": 1000
+},
+{
+"t": "bournemouth – viktoria pilsen",
+"trafico": "200+",
+"fecha": "2026-12-10T21:10+01:00",
+"noticias": [
+{
+"t": "Bournemouth gegen Pilsen – Tipp, Prognose & Quoten am 10.12.2026 | KI-Analyse",
+"u": "https://sportwetten.bild.de/tipps/afc-bournemouth-pilsen-prognose-10-12-2026/",
+"s": "Bild Sportwetten"
+},
+{
+"t": "AFC Bournemouth gegen Viktoria Pilsen heute live sehen: Wer überträgt das Spiel im TV und Livestream?",
+"u": "https://www.goal.com/de/meldungen/afc-bournemouth-gegen-viktoria-pilsen-heute-live-sehen-wer-uebertraegt-das-spiel-im-tv-und-livestream/blt2274e38dd68385d3",
+"s": "Goal.com"
+},
+{
+"t": "Europa League: Bournemouth gegen Plzen jetzt live",
+"u": "https://www.nau.ch/sport/matchcenter/europa-league-bournemouth-gegen-plzen-ab-2100-live-67214168",
+"s": "Nau"
+}
+],
+"n": 200
+},
+{
+"t": "„левски“ софия срещу лилестрьом",
+"trafico": "200+",
+"fecha": "2026-12-10T21:10+01:00",
+"noticias": [],
+"n": 200
+},
+{
+"t": "cate blanchett",
+"trafico": "100+",
+"fecha": "2026-12-10T21:10+01:00",
+"noticias": [
+{
+"t": "‘How to Train Your Dragon 2’ Is Both a Sequel and a Remake",
+"u": "https://screencrush.com/how-to-train-your-dragon-2-live-action/",
+"s": "ScreenCrush"
+},
+{
+"t": "Seeing Cate Blanchett In How To Train Your Dragon 2’s Trailer Has Me Curious About Another Character",
+"u": "https://www.yahoo.com/entertainment/movies/trailers/articles/seeing-cate-blanchett-train-dragon-171624191.html",
+"s": "Yahoo"
+},
+{
+"t": "How to Train Your Dragon 2 Trailer and Poster Debut",
+"u": "https://www.vitalthrills.com/how-to-train-your-dragon-2-trailer-and-poster-debut/",
+"s": "Vital Thrills"
+}
+],
+"n": 100
+},
+{
+"t": "nübel",
+"trafico": "1000+",
+"fecha": "2026-12-10T21:00+01:00",
+"noticias": [
+{
+"t": "FC Bayern: Nübel packt Details zu München-Abschied aus",
+"u": "https://sportbild.bild.de/fussball/fc-bayern-muenchen/fc-bayern-nuebel-packt-details-zu-muenchen-abschied-aus-6b1a9ce61a5bf36a2c77f097",
+"s": "Sport Bild"
+},
+{
+"t": "„Wir planen mit jemand anderem“: Nübel erklärt seinen Bayern-Abschied",
+"u": "https://www.n-tv.de/sport/fussball/transfermarkt/Transfer-Ticker-Alexander-Nuebel-spricht-ueber-Bayern-Abschied-und-Wechsel-zu-Besiktas-id31626391.html",
+"s": "n-tv.de"
+},
+{
+"t": "DFB-Keeper Nübel packt über Bayern-Abschied aus",
+"u": "https://www.sport.de/news/ne17523548/fc-bayern-dfb-keeper-nuebelt-packt-ueber-abschied-aus/",
+"s": "sport.de"
+}
+],
+"n": 1000
+},
+{
+"t": "von der leyen",
+"trafico": "500+",
+"fecha": "2026-12-10T21:00+01:00",
+"noticias": [
+{
+"t": "Ursula von der Leyen: EU-Kommissionspräsidentin von der Leyen will keine dritte Amtszeit",
+"u": "https://www.zeit.de/politik/ausland/2026-12/ursula-von-der-leyen-eu-kommission-dritte-amtszeit",
+"s": "DIE ZEIT"
+},
+{
+"t": "Keine dritte Amtszeit!: Von der Leyen kündigt Rückzug als EU-Chefin an",
+"u": "https://www.bild.de/politik/ausland-und-internationales/keine-dritte-amtszeit-von-der-leyen-kuendigt-rueckzug-als-eu-chefin-an-6b1b009aab5ac9bfce4cd1e7",
+"s": "BILD"
+},
+{
+"t": "EU-Kommissionschefin Von der Leyen kündigt ihren Rückzug an",
+"u": "https://web.de/magazine/politik/eu-kommissionschefin-leyen-kuendigt-rueckzug-43039268",
+"s": "WEB.DE"
+}
+],
+"n": 500
+},
+{
+"t": "innenministerium",
+"trafico": "200+",
+"fecha": "2026-12-10T21:00+01:00",
+"noticias": [
+{
+"t": "Antwort aus dem Bundesinnenministerium auf DGB-Schreiben vom 4. Dez. 2026",
+"u": "https://www.evg-online.org/aktuelles/artikel/bmi-antwortet-auf-dgb-schreiben/",
+"s": "Eisenbahn- und Verkehrsgewerkschaft | EVG"
+},
+{
+"t": "Amtsangemessene Alimentation: Wir konfrontieren die Politik direkt in den Wahlkreisen!",
+"u": "https://www.gdp.de/bundespolizei-zoll/de/stories/2026/12/amtsangemessene-alimentation",
+"s": "Gewerkschaft der Polizei (GdP)"
+},
+{
+"t": "Gesetz zur Beamtenbesoldung erst Ende 2027?",
+"u": "https://www.abgeordnetenwatch.de/recherchen/politisches-leben/warum-dobrindt-und-klingbeil-hunderttausende-menschen-hinhalten",
+"s": "Abgeordnetenwatch"
+}
+],
+"n": 200
+}
+]
+},
+"IT": {
+"geo": "IT",
+"url": "https://trends.google.com/trending/rss?geo=IT",
+"ok": true,
+"items": [
+{
+"t": "jonbenet ramsey",
+"trafico": "200+",
+"fecha": "2026-12-10T21:20+01:00",
+"noticias": [
+{
+"t": "JonBenét Ramsey’s Father John Speaks Out 30 Years After Her Brutal Murder: ‘I Would Have Died For Her’ (Exclusive)",
+"u": "https://people.com/jonbenet-ramsey-s-father-john-speaks-out-30-years-after-her-brutal-murder-exclusive-12361485",
+"s": "People.com"
+},
+{
+"t": "Melissa McCarthy's JonBenét Ramsey drama and is Katseye falling apart? | The Close Up",
+"u": "https://www.theguardian.com/culture/video/2026/dec/10/melissa-mccarthys-jonbenet-ramsey-drama-and-is-katseye-falling-apart-the-close-up",
+"s": "The Guardian"
+},
+{
+"t": "John and Patsy Ramsey Spent Years Under Suspicion. Were They Ever Charged in JonBenét’s Murder?",
+"u": "https://www.biography.com/crime/a74656559/john-patsy-ramsey-now",
+"s": "Biography: Historical and Celebrity Profiles"
+}
+],
+"n": 200
+},
+{
+"t": "vlahovic",
+"trafico": "200+",
+"fecha": "2026-12-10T21:20+01:00",
+"noticias": [
+{
+"t": "Vlahovic, dietrofront sulla clausola che spaventa Italiano: il patron del Besiktas esce allo scoperto e attacca la stampa",
+"u": "https://www.virgilio.it/sport/vlahovic-clausola-rescissoria-besiktas-adali-italiano-983659",
+"s": "Virgilio"
+},
+{
+"t": "Al Besiktas è scoppiata la bomba Dusan Vlahovic: c'è la clausola \"low cost\" per gennaio. Torna in Serie A?",
+"u": "https://www.calciomercato.com/notizie/il-besiktas-conferma-la-clausola-low-cost-per-dusan-vlahovic-torna-in-serie-a-a-gennaio/bltf697c8c94bdf3e13",
+"s": "Calciomercato"
+},
+{
+"t": "Vlahovic, clausola rescissoria oltre i 50 milioni al Beşiktaş",
+"u": "https://www.tufutbolero.com/it/notizie/vlahovic-clausola-rescissoria-oltre-i-50-milioni-al-besiktas-888b90",
+"s": "Tu Futbolero"
+}
+],
+"n": 200
+},
+{
+"t": "mark zuckerberg",
+"trafico": "100+",
+"fecha": "2026-12-10T21:20+01:00",
+"noticias": [
+{
+"t": "Mark Zuckerberg’s Wife Priscilla Chan Is Pregnant, Expecting Their 4th Baby Together",
+"u": "https://people.com/mark-zuckerbergs-wife-priscilla-chan-is-pregnant-expecting-their-4th-baby-12364270",
+"s": "People.com"
+},
+{
+"t": "Zuckerberg and Chan Expecting Third Child",
+"u": "https://ng.headtopics.com/news/zuckerberg-and-chan-expecting-third-child-90634160",
+"s": "Head Topics"
+},
+{
+"t": "Mark Zuckerberg and Priscilla Chan announce a fourth little Zuck",
+"u": "https://www.businessinsider.com/mark-zuckerberg-priscilla-chan-pregnancy-fourth-child-photo-2026-12",
+"s": "Business Insider"
+}
+],
+"n": 100
+},
+{
+"t": "milionario",
+"trafico": "100+",
+"fecha": "2026-12-10T21:20+01:00",
+"noticias": [
+{
+"t": "Desembargador manda soltar empresário alvo por esquema milionário de ouro ilegal",
+"u": "https://www.midiajur.com.br/justica/desembargador-manda-soltar-empresario-alvo-por-esquema-milionario-de-ouro-ilegal/90146",
+"s": "Midia Jur"
+},
+{
+"t": "TRF contesta \"chefia\" e solta empresário ligado a esquema de R$ 400 mi",
+"u": "https://www.folhamax.com/economia/trf-contesta-chefia-e-solta-empresario-ligado-a-esquema-de-r-400-mi/586085",
+"s": "FOLHAMAX"
+},
+{
+"t": "Justiça determina fiança de R$ 97 mil e uso de tornozeleira a empresário envolvido em esquema de ouro",
+"u": "https://www.unicanews.com.br/judiciario/justica-determina-fianca-de-r-97-mil-e-uso-de-tornozeleira-a-empresario-envolvido-em-esquema-de-ouro/144566",
+"s": "Única News"
+}
+],
+"n": 100
+},
+{
+"t": "estrazione del lotto del 10 dicembre 2026",
+"trafico": "2000+",
+"fecha": "2026-12-10T21:10+01:00",
+"noticias": [
+{
+"t": "Lotto e Superenalotto, estrazione di oggi 10 dicembre: numeri vincenti",
+"u": "https://tg24.sky.it/lifestyle/2026/12/10/superenalotto-lotto-numeri-estrazioni-oggi-10-dicembre",
+"s": "Sky TG24"
+},
+{
+"t": "Estrazioni Lotto, Superenalotto e 10eLotto di oggi giovedì 10 dicembre 2026: due 5 da circa 100mila euro. Ecci i numeri vincenti",
+"u": "https://www.ilmessaggero.it/schede/estrazioni_lotto_superenalotto_10elotto_oggi_giovedi_10_dicembre_2026_numeri_vincenti_quando-9943224.html",
+"s": "Il Messaggero"
+},
+{
+"t": "Lotto, DIRETTA: segui l'estrazione di giovedì 10 dicembre 2026",
+"u": "https://www.agipronews.it/lotto-diretta-segui-lestrazione-di-giovedi-10-dicembre-2026",
+"s": "Agipronews"
+}
+],
+"n": 2000
+},
+{
+"t": "bayer leverkusen",
+"trafico": "200+",
+"fecha": "2026-12-10T21:10+01:00",
+"noticias": [
+{
+"t": "Europa League: Leverkusen muss auch gegen Besiktas-Fans bestehen",
+"u": "https://www.sportschau.de/regional/wdr/wdr-leverkusen-muss-auch-gegen-besiktas-fans-bestehen-100.html",
+"s": "sportschau.de"
+},
+{
+"t": "Läuft Europa League heute im Free-TV? Die Übertragung am 10.12.",
+"u": "https://www.dazn.com/de-DE/news/fussball/laeuft-europa-league-heute-free-tv-uebertragung-1012/zueyfq8d7x161ge8gv0zmcmga",
+"s": "DAZN"
+},
+{
+"t": "Trio um Vlahovic fehlt bei Pokus Rückkehr: Die letzten Fragen vor Bayer gegen Besiktas",
+"u": "https://www.kicker.de/trio-um-vlahovic-fehlt-bei-pokus-rueckkehr-die-letzten-fragen-vor-bayer-gegen-besiktas-1279073/artikel",
+"s": "Kicker"
+}
+],
+"n": 200
+},
+{
+"t": "sunderland association football club",
+"trafico": "200+",
+"fecha": "2026-12-10T21:10+01:00",
+"noticias": [
+{
+"t": "Europa & Conference League LIVE: Team news, match stats, score updates & live text commentary",
+"u": "https://www.bbc.com/sport/football/live/c5zjrdmyey0vt",
+"s": "BBC"
+},
+{
+"t": "AC Milan vs. Sunderland, UEFA Europa League 2026/2027: the official lineups",
+"u": "https://www.acmilan.com/en/news/articles/europa-league/2026-12-10/ac-milan-vs-sunderland-official-lineups",
+"s": "AC Milan"
+},
+{
+"t": "Milan v Sunderland: 15,000 English fans in Milan, split between San Siro and the giant screen at the Carroponte",
+"u": "https://www.repubblica.it/en/sport/2026/12/10/news/milan_v_sunderland_15000_english_fans_in_milan_split_between_san_siro_and_the_giant_screen_at_the_carroponte-425785041/",
+"s": "la Repubblica"
+}
+],
+"n": 200
+},
+{
+"t": "classifica di olympique marsiglia - celta vigo",
+"trafico": "200+",
+"fecha": "2026-12-10T21:00+01:00",
+"noticias": [
+{
+"t": "Marseille vs Celta Vigo: UEFA Europa League stats & head-to-head",
+"u": "https://www.bbc.com/sport/football/live/cm782xqd61p5t",
+"s": "BBC"
+},
+{
+"t": "Licensable picture: UEFA Europa League - Olympique de Marseille v Celta Vigo",
+"u": "https://www.reutersconnect.com/item/uefa-europa-league-olympique-de-marseille-v-celta-vigo/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0ExRkRQOTk",
+"s": "Reuters Connect"
+},
+{
+"t": "Marseille predicted XI v Celta Vigo: Angel Gomes and Keyliane Abdallah to start",
+"u": "https://sports.yahoo.com/soccer/articles/marseille-predicted-xi-v-celta-101200420.html",
+"s": "Yahoo Sports"
+}
+],
+"n": 200
+},
+{
+"t": "hapoel be'er sheva f.c. vs juventus fc standings",
+"trafico": "200+",
+"fecha": "2026-12-10T21:00+01:00",
+"noticias": [
+{
+"t": "Hapoel Beer Sheva - Juventus LIVE. UEFA Europa League latest updates",
+"u": "https://www.marca.com/en/soccer/uefa-europa-league/hapoel-beer-sheva-juventus/2026/12/10/01_0104_20261210_3012_128-live.html",
+"s": "MARCA"
+},
+{
+"t": "Europa League Preview: Juventus vs. Hapoel Be’er Sheva",
+"u": "https://www.blackwhitereadallover.com/previews-reviews/43520/juventus-hapoel-beer-sheva-2026-europa-league-league-phase-matchday-6-preview-team-news-schedule-how-to-watch",
+"s": "Black & White & Read All Over"
+},
+{
+"t": "Juventus hit five against Hapoel Be'er Sheva in Bucharest",
+"u": "https://www.juventus.com/en/news/articles/juventus-hit-five-against-hapoel-be-er-sheva-in-bucharest",
+"s": "Juventus.com"
+}
+],
+"n": 200
+},
+{
+"t": "la verità quotidiano",
+"trafico": "500+",
+"fecha": "2026-12-10T21:00+01:00",
+"noticias": [
+{
+"t": "Lettera aperta al Pd: la verità, vi prego, sull’Ucraina",
+"u": "https://www.lastampa.it/editoriali/lettere-e-idee/2026/12/09/news/la_verita_vi_prego_sull_ucraina-15822048/",
+"s": "La Stampa"
+},
+{
+"t": "Ucraina, la guerra che si combatte nelle nostre teste",
+"u": "https://www.rainews.it/articoli/2026/12/ucraina-la-guerra-che-si-combatte-nelle-nostre-teste-d930b6c0-41b4-48a7-88b4-0ad694ecbaef.html",
+"s": "RaiNews"
+},
+{
+"t": "Da Kiev a Bengasi, tutte le falle della strategia italiana",
+"u": "https://left.it/2026/12/07/da-kiev-a-bengasi-tutte-le-falle-della-strategia-italiana/",
+"s": "Left - Un pensiero nuovo a sinistra"
+}
+],
+"n": 500
+}
+]
+},
+"PT": {
+"geo": "PT",
+"url": "https://trends.google.com/trending/rss?geo=PT",
+"ok": true,
+"items": [
+{
+"t": "slb",
+"trafico": "500+",
+"fecha": "2026-12-10T21:20+01:00",
+"noticias": [
+{
+"t": "Arabian Gulf Oil Co. discusses resuming ongoing projects and planning future initiatives with Schlumberger SLB",
+"u": "https://libyaherald.com/2026/12/arabian-gulf-oil-co-discusses-resuming-ongoing-projects-and-planning-future-initiatives-with-schlumberger-slb",
+"s": "Libya Herald"
+},
+{
+"t": "Improving Production, Recovery and Asset Value Through Connected Decisions",
+"u": "https://www.slb.com/zh-cn/newsroom/features/2026/2026-1210-fred-majkut",
+"s": "SLB"
+},
+{
+"t": "SLB secures new drilling contracts for Chevron in Venezuela",
+"u": "https://inspenet.com/en/news/slb-drilling-contracts-chevron-venezuela/",
+"s": "Inspenet"
+}
+],
+"n": 500
+},
+{
+"t": "milan vs sunderland",
+"trafico": "100+",
+"fecha": "2026-12-10T21:20+01:00",
+"noticias": [
+{
+"t": "AC Milan vs Sunderland: UEFA Europa League stats & head-to-head",
+"u": "https://www.bbc.com/sport/football/live/c6074j2ng5npt",
+"s": "BBC"
+},
+{
+"t": "Mackems in Milan: Sunderland’s European adventure puts old taunts to bed",
+"u": "https://www.theguardian.com/football/2026/dec/10/mackems-milan-sunderland-europa-league-taunts",
+"s": "The Guardian"
+},
+{
+"t": "GdS: The ‘double 9’ – why Amorim will field Ramos and Camarda together against Sunderland",
+"u": "https://sempremilan.com/why-amorim-camarda-ramos-together-sunderland",
+"s": "SempreMilan"
+}
+],
+"n": 100
+},
+{
+"t": "bournemouth - plzen",
+"trafico": "200+",
+"fecha": "2026-12-10T21:10+01:00",
+"noticias": [
+{
+"t": "Bournemouth vs Viktoria Plzen: UEFA Europa League stats & head-to-head",
+"u": "https://www.bbc.com/sport/football/live/c6pqrwpz9yvyt",
+"s": "BBC"
+},
+{
+"t": "Licensable picture: UEFA Europa League - AFC Bournemouth v Viktoria Plzen",
+"u": "https://www.reutersconnect.com/item/uefa-europa-league-afc-bournemouth-v-viktoria-plzen/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0ExSk5LSDI",
+"s": "Reuters Connect"
+},
+{
+"t": "Marco Rose press conference: response needed against Plzen",
+"u": "https://dave.sport/news/marco-rose-bournemouth-viktoria-plzen-hull-loss/",
+"s": "Dave.Sport"
+}
+],
+"n": 200
+},
+{
+"t": "graça ribeiro telles acidente",
+"trafico": "1000+",
+"fecha": "2026-12-10T21:10+01:00",
+"noticias": [
+{
+"t": "Filha de Graça Ribeiro Telles continua paraplégica dois anos após acidente que matou irmão bebé",
+"u": "https://www.plataformamedia.com/2026/12/10/filha-de-graca-ribeiro-telles-continua-paraplegica-dois-anos-apos-acidente-que-matou-irmao-bebe/",
+"s": "Plataforma Media"
+},
+{
+"t": "Dois anos depois, a família Ribeiro Telles Caldeira continua a viver com as marcas da tragédia",
+"u": "https://www.flash.pt/celebridades/nacional/detalhe/dois-anos-depois-a-familia-ribeiro-telles-caldeira-continua-a-viver-com-as-marcas-da-tragedia",
+"s": "Flash.pt"
+},
+{
+"t": "Graça Ribeiro Telles: Filha de 8 anos obrigada a interromper fisioterapia várias vezes após trágico acidente",
+"u": "https://sapo.pt/artigo/graca-ribeiro-telles-filha-de-8-anos-obrigada-a-interromper-fisioterapia-varias-vezes-apos-tragico-acidente-6b19c12e4ded98ad671c0a33",
+"s": "SAPO"
+}
+],
+"n": 1000
+},
+{
+"t": "tony carreira",
+"trafico": "500+",
+"fecha": "2026-12-10T20:20+01:00",
+"noticias": [
+{
+"t": "Tony Carreira reencontra mulher que marcou o seu passado: «Foi dos momentos mais bonitos da minha vida... Vê-la ali à minha frente»",
+"u": "https://tvi.iol.pt/vmais/tony-carreira/bom-dia-alegria/tony-carreira-reencontra-mulher-que-marcou-o-seu-passado-foi-dos-momentos-mais-bonitos-da-minha-vida-ve-la-ali-a-minha-frente",
+"s": "TVI"
+},
+{
+"t": "Desabafo comovente sobre Sara Carreira gera onda de emoção: “A maior das estrelas”",
+"u": "https://sapo.pt/artigo/desabafo-comovente-sobre-sara-carreira-gera-onda-de-emocao-a-maior-das-estrelas-6b19d815fe173f2a742a1bfb",
+"s": "SAPO"
+},
+{
+"t": "\"Que Deus me faça essa vontade, que não me faça passar dos 70\"",
+"u": "https://www.noticiasaominuto.com/fama/3095678/que-deus-me-faca-essa-vontade-que-nao-me-faca-passar-dos-setentas",
+"s": "Notícias ao Minuto"
+}
+],
+"n": 500
+},
+{
+"t": "real sociedad - torreense",
+"trafico": "2000+",
+"fecha": "2026-12-10T20:10+01:00",
+"noticias": [
+{
+"t": "Real Sociedad-Torreense: da luta pelo 'play-off' ao sonho do apuramento direto",
+"u": "https://www.abola.pt/futebol/jogo/real-sociedad-torreense-11382725/liveblog",
+"s": "A Bola"
+},
+{
+"t": "Carlos Xavier, o recordista luso na Real Sociedad: «Dérbi Basco é exemplo para todo o Mundo»",
+"u": "https://sapo.pt/artigo/carlos-xavier-o-recordista-luso-na-real-sociedad-derbi-basco-e-exemplo-para-todo-o-mundo-6b19c19b4ded98ad671c1f44",
+"s": "SAPO"
+},
+{
+"t": "Real Sociedad X Torreense - AO MINUTO",
+"u": "https://maisfutebol.iol.pt/jogo/aominuto/real-sociedad/torreense/13841046",
+"s": "Maisfutebol"
+}
+],
+"n": 2000
+},
+{
+"t": "milan - sunderland",
+"trafico": "2000+",
+"fecha": "2026-12-10T20:10+01:00",
+"noticias": [
+{
+"t": "Milan-Sunderland: Ruben Amorim proibido de perder mais pontos na Liga Europa",
+"u": "https://www.abola.pt/futebol/jogo/milan-sunderland-11382710/liveblog",
+"s": "A Bola"
+},
+{
+"t": "Ruben Amorim: «Nem sequer estamos a 50% do nosso potencial»",
+"u": "https://www.record.pt/internacional/paises/italia/ac-milan/detalhe/ruben-amorim-nem-sequer-estamos-a-50-do-nosso-potencial",
+"s": "Record"
+},
+{
+"t": "Ruben Amorim: «Nem sequer estamos a 50% do nosso potencial»",
+"u": "https://sapo.pt/artigo/ruben-amorim-nem-sequer-estamos-a-50-do-nosso-potencial-6b1a8e417663c142d710b4bc",
+"s": "SAPO"
+}
+],
+"n": 2000
+},
+{
+"t": "gás",
+"trafico": "200+",
+"fecha": "2026-12-10T20:10+01:00",
+"noticias": [
+{
+"t": "Gás do Povo libera vale-recarga para 4,6 milhões de famílias",
+"u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/gas-do-povo-libera-vale-recarga-para-46-milhoes-de-familias",
+"s": "Agência Brasil"
+},
+{
+"t": "Rio tem 355,6 mil famílias contempladas pelo vale-gás liberado pela Caixa nesta quinta",
+"u": "https://mancheterio.com.br/rio-tem-3556-mil-familias-contempladas-pelo-vale-gas-liberado-pela-caixa-nesta-quinta/",
+"s": "Rádio Manchete Rio"
+},
+{
+"t": "Gás do Povo disponibiliza 4,6 milhões de vales nesta quinta-feira (10.12)",
+"u": "https://www.gov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/gas-do-povo-disponibiliza-4-6-milhoes-de-vales-nesta-quinta-feira-10-12",
+"s": "Rede do Esporte"
+}
+],
+"n": 200
+},
+{
+"t": "benfica - ofi",
+"trafico": "50000+",
+"fecha": "2026-12-10T20:00+01:00",
+"noticias": [
+{
+"t": "Benfica X OFI - AO MINUTO",
+"u": "https://maisfutebol.iol.pt/jogo/aominuto/benfica/ofi/13841047",
+"s": "Maisfutebol"
+},
+{
+"t": "Revoluções? Hoje não: o onze do Benfica para o OFI",
+"u": "https://www.abola.pt/noticias/revolucoes-hoje-nao-o-onze-do-benfica-para-o-ofi-2026121016121318565",
+"s": "A Bola"
+},
+{
+"t": "Benfica tem margem de manobra, Torreense não tem nada a perder",
+"u": "https://www.publico.pt/2026/12/10/desporto/noticia/benfica-margem-manobra-torreense-nao-nada-perder-2197747",
+"s": "Público"
+}
+],
+"n": 50000
+},
+{
+"t": "benfica vs ofi",
+"trafico": "2000+",
+"fecha": "2026-12-10T20:00+01:00",
+"noticias": [
+{
+"t": "Benfica vs OFI Crete: UEFA Europa League stats & head-to-head",
+"u": "https://www.bbc.com/sport/football/live/crp3e2pw1z8et",
+"s": "BBC"
+},
+{
+"t": "Benfica vs OFI Prediction, Betting Tips, Lineups & Odds | 10 Dec 2026",
+"u": "https://www.sportsgambler.com/betting-tips/football/benfica-vs-ofi-prediction-lineups-odds-2026-12-10/",
+"s": "Sportsgambler"
+},
+{
+"t": "Schjelderup: My best position is left wing, but playing on the right is no problem",
+"u": "https://m.dongqiudi.com/en/article/100083011",
+"s": "懂球帝"
+}
+],
+"n": 2000
+}
+]
+},
+"MX": {
+"geo": "MX",
+"url": "https://trends.google.com/trending/rss?geo=MX",
+"ok": true,
+"items": [
+{
+"t": "willer ditta",
+"trafico": "200+",
+"fecha": "2026-12-10T21:30+01:00",
+"noticias": [
+{
+"t": "Willer Ditta sufre lamentable pérdida familiar a horas de la Gran Final ante Chivas",
+"u": "https://www.record.com.mx/historia/willer-ditta-sufre-lamentable-perdida-familiar-a-horas-de-la-gran-final-ante-chivas-2026121020142917822",
+"s": "Récord"
+},
+{
+"t": "Muere el padre de Willer Ditta previo a la final: ¿Jugará con Cruz Azul ante Chivas?",
+"u": "https://www.publimetro.com.mx/deportes/2026/12/10/muere-el-padre-de-willer-ditta-previo-a-la-final-jugara-con-cruz-azul-ante-chivas/",
+"s": "Publimetro México"
+},
+{
+"t": "Willer Ditta destacó el sentido de pertenencia de Joel Huiqui",
+"u": "https://www.record.com.mx/video/willer-ditta-destaco-el-sentido-de-pertenencia-de-joel-huiqui-2026121005582474622",
+"s": "Récord"
+}
+],
+"n": 200
+},
+{
+"t": "lyon fc",
+"trafico": "200+",
+"fecha": "2026-12-10T21:30+01:00",
+"noticias": [
+{
+"t": "Rennes : Tambouret écarte un titulaire indiscutable de Haise",
+"u": "https://www.foot01.com/rennes/rennes-tambouret-ecarte-un-titulaire-indiscutable-de-haise",
+"s": "Foot01"
+},
+{
+"t": "Plus prolifique en 2026 que Kane, Raphinha ou Mbappé : Dion Beljo, le buteur en feu du Dinamo Zagreb que Rennes va devoir éteindre",
+"u": "https://www.lequipe.fr/Football/Article/Plus-prolifique-en-2026-que-kane-raphinha-ou-mbappe-dion-beljo-le-buteur-en-feu-du-dinamo-zagreb-que-rennes-va-devoir-eteindre/1749362",
+"s": "L'Équipe"
+},
+{
+"t": "Ligue Europa : Lyon – Union Saint-Gilloise en direct",
+"u": "https://www.sport.fr/football/ligue-europa-lyon-union-saint-gilloise-en-direct-1509660.shtm",
+"s": "Sport.fr"
+}
+],
+"n": 200
+},
+{
+"t": "rb salzburg - sparta praha",
+"trafico": "100+",
+"fecha": "2026-12-10T21:30+01:00",
+"noticias": [
+{
+"t": "Red Bull Salzburg vs Sparta Prague: UEFA Europa League stats & head-to-head",
+"u": "https://www.bbc.com/sport/football/live/ckedqzp08w73t",
+"s": "BBC"
+},
+{
+"t": "Licensable picture: UEFA Europa League - RB Salzburg v Sparta Prague",
+"u": "https://www.reutersconnect.com/item/uefa-europa-league-rb-salzburg-v-sparta-prague/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0ExSlFTSEM",
+"s": "Reuters Connect"
+},
+{
+"t": "Salzburg-Sparta, Thursday: Salzburg arrive with seven absentees",
+"u": "https://www.tufutbolero.com/en/news/salzburg-sparta-thursday-salzburg-arrive-with-seven-586711",
+"s": "Tu Futbolero"
+}
+],
+"n": 100
+},
+{
+"t": "olympique de lyon",
+"trafico": "100+",
+"fecha": "2026-12-10T21:30+01:00",
+"noticias": [
+{
+"t": "Pour l’OL, il n’y a désormais plus le choix en Ligue Europa",
+"u": "https://www.olympique-et-lyonnais.com/pour-lol-il-ny-a-desormais-plus-le-choix-en-ligue-europa,416626.html",
+"s": "Olympique & Lyonnais"
+},
+{
+"t": "Descamps et Himbert titulaires face à l'Union Saint-Gilloise",
+"u": "https://www.tufutbolero.com/fr/actualites/descamps-et-himbert-titulaires-face-a-l-union-saint-gilloise-646ecb",
+"s": "Tu Futbolero"
+},
+{
+"t": "L’Union avec Rodriguez en pointe à Lyon",
+"u": "https://www.7sur7.be/football-etranger/lunion-avec-rodriguez-en-pointe-a-lyon~aef13945/",
+"s": "7sur7.be"
+}
+],
+"n": 100
+},
+{
+"t": "bayer leverkusen",
+"trafico": "500+",
+"fecha": "2026-12-10T21:20+01:00",
+"noticias": [
+{
+"t": "Europa League heute live: Wer zeigt Leverkusen und Hoffenheim im TV & Stream?",
+"u": "https://ran.joyn.de/sports/fussball/europa-league/europa-league-mit-bayer-leverkusen-und-der-tsg-hoffenheim-heute-live-wer-zeigt-die-spiele-infos-zur-ligaphase-tv-livestream-ticker-174379",
+"s": "Joyn"
+},
+{
+"t": "Europa League Übertragung heute: TV und Live-Stream der Spiele am Donnerstag",
+"u": "https://www.swp.de/sport/sport-mix/europa-league-uebertragung-heute-tv-und-live-stream-der-spiele-am-donnerstag-79842263.html",
+"s": "swp.de"
+},
+{
+"t": "Die Sport-Höhepunkte am Donnerstag, 10. Dezember",
+"u": "https://mail.freenet.de/sport/mehrsport/die-sport-hoehepunkte-am-donnerstag-10.-dezember-40522420.html",
+"s": "freenet Mail"
+}
+],
+"n": 500
+},
+{
+"t": "monaco fc",
+"trafico": "200+",
+"fecha": "2026-12-10T21:20+01:00",
+"noticias": [
+{
+"t": "Hurzeler + Rose on resting Gross + Bournemouth centre-halves",
+"u": "https://www.fantasyfootballscout.co.uk/2026/12/09/hurzeler-rose-on-resting-gross-bournemouth-centre-halves/",
+"s": "Fantasy Football Scout"
+},
+{
+"t": "Conference League Matchday 5 briefing: Brighton welcome Monaco, test for Ajax",
+"u": "https://www.uefa.com/uefaconferenceleague/news/02ac-2237ada04332-db2d8088bf7c-1000--conference-league-matchday-5-briefing-brighton-welcome-monac/",
+"s": "UEFA.com"
+},
+{
+"t": "Licensable picture: UEFA Conference League - Brighton & Hove Albion v AS Monaco",
+"u": "https://www.reutersconnect.com/item/uefa-conference-league-brighton-hove-albion-v-as-monaco/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0ExSThERTM",
+"s": "Reuters Connect"
+}
+],
+"n": 200
+},
+{
+"t": "como entrenar a tu dragón 2 live action",
+"trafico": "200+",
+"fecha": "2026-12-10T21:20+01:00",
+"noticias": [
+{
+"t": "Cómo entrenar a tu dragón 2: lanzan PRIMER tráiler; así luce la nueva aventura de Hipo y Chimuelo",
+"u": "https://www.milenio.com/espectaculos/cine/como-entrenar-a-tu-dragon-2-lanza-primer-trailer",
+"s": "Milenio"
+},
+{
+"t": "Cate Blanchett aparece como la mamá de Hipo en tráiler",
+"u": "https://www.elhorizonte.mx/escena/cate-blanchett-aparece-como-la-mama-de-hipo-en-trailer/6281965198",
+"s": "El Horizonte"
+},
+{
+"t": "Todo lo que sabemos de ‘Cómo entrenar a tu dragón 2’ con Cate Blanchett",
+"u": "https://www.sopitas.com/cine-y-tv/todo-sabemos-como-entrenar-dragon-2-cate-blanchett-fecha/",
+"s": "Sopitas.com"
+}
+],
+"n": 200
+},
+{
+"t": "real sociedad",
+"trafico": "500+",
+"fecha": "2026-12-10T21:10+01:00",
+"noticias": [
+{
+"t": "Real Sociedad vs Torreense: horario y transmisión en México | UEFA Europa League",
+"u": "https://nnc.mx/articulo/real-sociedad-vs-torreense-europa-league-temporada-2026-27",
+"s": "NNC.MX"
+},
+{
+"t": "Alineaciones de Real Sociedad vs Torreense: Estadísticas, horarios y dónde ver",
+"u": "https://ruptura360.mx/deportes-hoy/real-sociedad-vs-torreense-europa-league-jornada-6/",
+"s": "Ruptura360"
+},
+{
+"t": "Preview: Real Sociedad vs Torreense - prediction, team news, lineups",
+"u": "https://www.sportsmole.co.uk/football/real-sociedad/europa-league/preview/real-sociedad-vs-torreense-prediction-team-news-lineups_610757.html",
+"s": "Sports Mole"
+}
+],
+"n": 500
+},
+{
+"t": "ajax vs",
+"trafico": "200+",
+"fecha": "2026-12-10T21:10+01:00",
+"noticias": [
+{
+"t": "Sint-Truidense fixtures 2026/27: next matches and kick-off times",
+"u": "https://www.vavel.com/en/data/sint-truidense/fixtures/",
+"s": "VAVEL.com"
+},
+{
+"t": "Preview: Sint-Truiden vs. Ajax - prediction, team news, lineups",
+"u": "https://www.sportsmole.co.uk/football/sint-truiden/europa-conference-league/preview/sint-truiden-vs-ajax-prediction-team-news-lineups_610799.html",
+"s": "Sports Mole"
+},
+{
+"t": "Berghuis and Blind miss STVV clash, doubtful for Cambuur",
+"u": "https://www.tufutbolero.com/en/news/berghuis-and-blind-miss-stvv-clash-doubtful-for-cambuur-9ec332",
+"s": "Tu Futbolero"
+}
+],
+"n": 200
+},
+{
+"t": "lyon vs",
+"trafico": "200+",
+"fecha": "2026-12-10T21:10+01:00",
+"noticias": [
+{
+"t": "Alineaciones de Lyon vs Union Saint-Gilloise: Estadísticas, horarios y dónde ver",
+"u": "https://xpectrofm.com/alineaciones-de-lyon-vs-union-saint-gilloise-estadisticas-horarios-y-donde-ver/",
+"s": "Xpectro"
+},
+{
+"t": "Lyon vs Union St. Gilloise: horario y transmisión en México | UEFA Europa League",
+"u": "https://nnc.mx/articulo/lyon-vs-union-st-gilloise-europa-league-temporada-2026-27",
+"s": "NNC.MX"
+}
+],
+"n": 200
+}
+]
+},
+"AR": {
+"geo": "AR",
+"url": "https://trends.google.com/trending/rss?geo=AR",
+"ok": true,
+"items": [
+{
+"t": "maxi lópez",
+"trafico": "200+",
+"fecha": "2026-12-10T21:20+01:00",
+"noticias": [
+{
+"t": "Daniela Christiansson reveló qué piensa de Wanda Nara y reconoció que tuvo crisis con Maxi López: “Le corté el teléfono”",
+"u": "https://www.ciudad.com.ar/espectaculos/2026/12/10/daniela-christiansson-revelo-que-piensa-de-wanda-nara-y-reconocio-que-tuvo-crisis-con-maxi-lopez-le-corte-el-telefono/",
+"s": "Ciudad Magazine"
+},
+{
+"t": "Daniela Christiansson destacó qué la enamoró de Maxi López y recordó cuando lo conoció: \"Ese día me había separado de mi ex\"",
+"u": "https://www.mitelefe.com/a-la-barbarossa/noticias/daniela-christiansson-destaco-que-la-enamoro-de-maxi-lopez-y-recordo-cuando-lo-conocio-ese-dia-me-habia-separado-de-mi-ex-pid2574007",
+"s": "Telefe"
+},
+{
+"t": "De una cena en Milán al cruce con Wanda Nara: las confesiones de Daniela Christiansson en A la Barbarossa",
+"u": "https://elnueve.com/contenidos/de-una-cena-en-milan-al-cruce-con-wanda-nara-las-confesiones-de-daniela-christiansson-en-a-la-barbarossa_20261208/",
+"s": "Canal 9 Televida"
+}
+],
+"n": 200
+},
+{
+"t": "lockheed martin f-16 fighting falcon",
+"trafico": "200+",
+"fecha": "2026-12-10T21:20+01:00",
+"noticias": [
+{
+"t": "Peru Signs Contract for 24 F-16 Block 70 Fighters",
+"u": "https://theaviationist.com/2026/12/09/peru-signs-contract-for-24-f-16-block-70-fighters/",
+"s": "The Aviationist"
+},
+{
+"t": "Replacing MiG-29s and Mirage 2000s: Peruvian Air Force Completes Contracting for 24 F-16 Fighters",
+"u": "https://militarnyi.com/en/news/peruvian-air-force-contracts-f-16-fighters/",
+"s": "Мілітарний"
+},
+{
+"t": "Peru's Air Force Signs for Second Batch of F-16 Fighters",
+"u": "https://www.ainonline.com/aviation-news/defense/2026-12-10/peru-signs-second-f-16-batch",
+"s": "Aviation International News"
+}
+],
+"n": 200
+},
+{
+"t": "bournemouth",
+"trafico": "200+",
+"fecha": "2026-12-10T21:20+01:00",
+"noticias": [
+{
+"t": "Licensable picture: UEFA Europa League - AFC Bournemouth v Viktoria Plzen",
+"u": "https://www.reutersconnect.com/item/uefa-europa-league-afc-bournemouth-v-viktoria-plzen/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0ExS1AwS1E",
+"s": "Reuters Connect"
+},
+{
+"t": "Marco Rose press conference: response needed against Plzen",
+"u": "https://dave.sport/news/marco-rose-bournemouth-viktoria-plzen-hull-loss/",
+"s": "Dave.Sport"
+},
+{
+"t": "Bournemouth vs Victoria Plzen – Match preview and team news",
+"u": "https://sports.yahoo.com/soccer/articles/bournemouth-vs-victoria-plzen-match-181700267.html",
+"s": "Yahoo Sports"
+}
+],
+"n": 200
+},
+{
+"t": "bayer leverkusen",
+"trafico": "200+",
+"fecha": "2026-12-10T21:20+01:00",
+"noticias": [
+{
+"t": "Europa League heute live: Wer zeigt Leverkusen und Hoffenheim im TV & Stream?",
+"u": "https://ran.joyn.de/sports/fussball/europa-league/europa-league-mit-bayer-leverkusen-und-der-tsg-hoffenheim-heute-live-wer-zeigt-die-spiele-infos-zur-ligaphase-tv-livestream-ticker-174379",
+"s": "Joyn"
+},
+{
+"t": "Europa League Übertragung heute: TV und Live-Stream der Spiele am Donnerstag",
+"u": "https://www.swp.de/sport/sport-mix/europa-league-uebertragung-heute-tv-und-live-stream-der-spiele-am-donnerstag-79842263.html",
+"s": "swp.de"
+},
+{
+"t": "Die Sport-Höhepunkte am Donnerstag, 10. Dezember",
+"u": "https://mail.freenet.de/sport/mehrsport/die-sport-hoehepunkte-am-donnerstag-10.-dezember-40522420.html",
+"s": "freenet Mail"
+}
+],
+"n": 200
+},
+{
+"t": "lyon fc",
+"trafico": "100+",
+"fecha": "2026-12-10T21:20+01:00",
+"noticias": [
+{
+"t": "DIRECT. Rennes-Dinamo Zagreb: Szymanski et Lepaul offrent la victoire à Rennes qui se replace dans la course aux barrages",
+"u": "https://rmcsport.bfmtv.com/football/europa-league/direct-rennes-dinamo-zagreb-suivez-le-match-de-la-6e-journee-de-ligue-europa-en-live_LS-202612100433.html",
+"s": "RMC Sport"
+},
+{
+"t": "Plus prolifique en 2026 que Kane, Raphinha ou Mbappé : Dion Beljo, le buteur en feu du Dinamo Zagreb que Rennes va devoir éteindre",
+"u": "https://www.lequipe.fr/Football/Article/Plus-prolifique-en-2026-que-kane-raphinha-ou-mbappe-dion-beljo-le-buteur-en-feu-du-dinamo-zagreb-que-rennes-va-devoir-eteindre/1749362",
+"s": "L'Équipe"
+},
+{
+"t": "Ligue Europa : Lyon – Union Saint-Gilloise en direct",
+"u": "https://www.sport.fr/football/ligue-europa-lyon-union-saint-gilloise-en-direct-1509660.shtm",
+"s": "Sport.fr"
+}
+],
+"n": 100
+},
+{
+"t": "netanyahu",
+"trafico": "100+",
+"fecha": "2026-12-10T21:20+01:00",
+"noticias": [
+{
+"t": "Eisenkot promises repair and hope for Israel as Knesset convenes to approve his government, oust Netanyahu",
+"u": "https://www.timesofisrael.com/liveblog-december-10-2026/",
+"s": "The Times of Israel"
+},
+{
+"t": "Israel’s Parliament to Vote on New Government That Would Oust Netanyahu: Live Updates",
+"u": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
+"s": "The New York Times"
+},
+{
+"t": "Live updates • Knesset to begin vote to oust Netanyahu and approve Gadi Eisenkot's government",
+"u": "https://www.haaretz.com/israel-news/israel-politics/2026-12-10/ty-article-live/knesset-to-convene-thursday-for-confidence-vote-in-new-govt-headed-by-eisenkot/000001a2-5d87-d619-adb3-7d9f7dd60000",
+"s": "Haaretz"
+}
+],
+"n": 100
+},
+{
+"t": "posiciones de jagiellonia białystok contra crystal palace",
+"trafico": "500+",
+"fecha": "2026-12-10T21:10+01:00",
+"noticias": [
+{
+"t": "Jagiellonia Bialystok vs Crystal Palace: UEFA Europa League stats & head-to-head",
+"u": "https://www.bbc.com/sport/football/live/cq5y1je5v4ert",
+"s": "BBC"
+},
+{
+"t": "Jagiellonia 2-2 C Palace (Dec 10, 2026) Game Analysis",
+"u": "https://www.espn.com/soccer/report/_/gameId/401915496",
+"s": "ESPN"
+},
+{
+"t": "Crystal Palace player ratings vs Jagiellonia Bialystok: Eddie Nketiah rescues point in tactical battle",
+"u": "https://www.goal.com/en-us/news/crystal-palace-player-ratings-vs-jagiellonia-bialystok-eddie-nketiah-rescues-point/blt215db5420cbd1501",
+"s": "Goal.com"
+}
+],
+"n": 500
+},
+{
+"t": "que paso en paraguay",
+"trafico": "200+",
+"fecha": "2026-12-10T21:10+01:00",
+"noticias": [
+{
+"t": "Paraguay: sube a once la cifra de muertos por el trágico temporal",
+"u": "https://www.pagina12.com.ar/2026/12/09/paraguay-sube-a-once-la-cifra-de-muertos-por-el-tragico-temporal/",
+"s": "Página|12"
+},
+{
+"t": "Video Desesperado rescate en Paraguay tras el trágico temporal",
+"u": "https://www.clarin.com/videos/desesperado-rescate-paraguay-tragico-temporal_3_YN6TJAO4xU.html",
+"s": "Clarin.com"
+},
+{
+"t": "Los mensajes de despedida tras la muerte del empresario argentino en el temporal de Paraguay",
+"u": "https://www.lanacion.com.ar/sociedad/los-mensajes-de-despedida-tras-la-muerte-del-empresario-argentino-en-el-temporal-de-paraguay-nid10122026/",
+"s": "La Nación"
+}
+],
+"n": 200
+},
+{
+"t": "ejército",
+"trafico": "200+",
+"fecha": "2026-12-10T21:10+01:00",
+"noticias": [
+{
+"t": "Unidad de misiles del Ejército de EEUU que estuvo dedicada a Europa, pasa a apoyar labores en Asia",
+"u": "https://www.clarin.com/estados-unidos/unidad-de-misiles-del-ejercito-de-eeuu-que-estuvo-dedicada-a-europa-pasa-a-apoyar-labores-en-asia_0_7KVMvv30bs.html",
+"s": "Clarin.com"
+},
+{
+"t": "EE. UU. traslada al comando del Pacífico un batallón de misiles Typhon",
+"u": "https://www.diariobitcoin.com/estados-unidos/ee-uu-traslada-al-comando-del-pacifico-un-batallon-de-misiles-typhon/",
+"s": "DiarioBitcoin"
+},
+{
+"t": "ATE logró que el Ejército reintegre las diferencias salariales adeudadas a las y los docentes civiles",
+"u": "https://ate.org.ar/261210-salarios-ejercito/",
+"s": "ATE"
+}
+],
+"n": 200
+},
+{
+"t": "lyon - union saint-gilloise",
+"trafico": "100+",
+"fecha": "2026-12-10T21:10+01:00",
+"noticias": [
+{
+"t": "Olympique Lyonnais vs Union Saint-Gilloise: UEFA Europa League stats & head-to-head",
+"u": "https://www.bbc.com/sport/football/live/cw1l0724nz94t",
+"s": "BBC"
+},
+{
+"t": "Licensable picture: UEFA Europa League - Olympique Lyonnais v Union Saint-Gilloise",
+"u": "https://www.reutersconnect.com/item/uefa-europa-league-olympique-lyonnais-v-union-saint-gilloise/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0ExS0JCSkU",
+"s": "Reuters Connect"
+},
+{
+"t": "Abner: “Our strength is, and always has been, the collective”",
+"u": "https://www.ol.fr/en/news/abner-our-strength-is-and-always-has-been-the-collective",
+"s": "www.ol.fr"
+}
+],
+"n": 100
+}
+]
+},
+"BR": {
+"geo": "BR",
+"url": "https://trends.google.com/trending/rss?geo=BR",
+"ok": true,
+"items": [
+{
+"t": "estêvão",
+"trafico": "200+",
+"fecha": "2026-12-10T21:20+01:00",
+"noticias": [
+{
+"t": "Rafael Reis: Em meio a rumores, Estêvão reage, emenda gols e 'força' espaço no Chelsea",
+"u": "https://www.uol.com.br/esporte/futebol/colunas/rafael-reis/2026/12/10/em-meio-a-rumores-estevao-reage-emenda-gols-e-forca-espaco-no-chelsea.htm",
+"s": "UOL"
+},
+{
+"t": "Teoria sobre Estêvão no Chelsea agita torcida por cláusula com o Palmeiras",
+"u": "https://www.band.com.br/esportes/futebol/futebol-internacional/futebol-ingles/teoria-sobre-estevao-no-chelsea-agita-torcida-por-clausula-com-o-palmeiras",
+"s": "Band"
+},
+{
+"t": "Estêvão vive o seu melhor momento na era Xabi Alonso no Chelsea",
+"u": "https://esporte.ig.com.br/futebol/2026-12-10/chelsea-estevao-palmeiras-xabi-alonso-gols-titularidade.html",
+"s": "iG Esportes"
+}
+],
+"n": 200
+},
+{
+"t": "bayer leverkusen",
+"trafico": "1000+",
+"fecha": "2026-12-10T21:10+01:00",
+"noticias": [
+{
+"t": "Europa League heute live: Wer zeigt Leverkusen und Hoffenheim im TV & Stream?",
+"u": "https://ran.joyn.de/sports/fussball/europa-league/europa-league-mit-bayer-leverkusen-und-der-tsg-hoffenheim-heute-live-wer-zeigt-die-spiele-infos-zur-ligaphase-tv-livestream-ticker-174379",
+"s": "Joyn"
+},
+{
+"t": "Europa League Übertragung heute: TV und Live-Stream der Spiele am Donnerstag",
+"u": "https://www.swp.de/sport/sport-mix/europa-league-uebertragung-heute-tv-und-live-stream-der-spiele-am-donnerstag-79842263.html",
+"s": "swp.de"
+},
+{
+"t": "Die Sport-Höhepunkte am Donnerstag, 10. Dezember",
+"u": "https://mail.freenet.de/sport/mehrsport/die-sport-hoehepunkte-am-donnerstag-10.-dezember-40522420.html",
+"s": "freenet Mail"
+}
+],
+"n": 1000
+},
+{
+"t": "agf aarhus fc twente 10/12/2026",
+"trafico": "500+",
+"fecha": "2026-12-10T21:10+01:00",
+"noticias": [
+{
+"t": "Preview: Aarhus vs. FC Twente - prediction, team news, lineups",
+"u": "https://www.sportsmole.co.uk/football/aarhus/europa-conference-league/preview/aarhus-vs-fc-twente-prediction-team-news-lineups_610755.html",
+"s": "Sports Mole"
+},
+{
+"t": "LIVE: UEFA Conference League Live : Twente vs AGF Live updates",
+"u": "https://www.cochraneeagle.ca/classifieds/homes-rentals-and-real-estate/cochrane-open-houses/2194527",
+"s": "Cochrane Eagle"
+},
+{
+"t": "Where to watch Aarhus GF vs FC Twente: TV channel, live stream, kick-off time and recent form",
+"u": "https://www.goal.com/en-us/news/where-to-watch-aarhus-gf-vs-fc-twente-tv-channel-live-stream-kick-off-time-and-recent-form/bltaca1490cacc53ff7",
+"s": "Goal.com"
+}
+],
+"n": 500
+},
+{
+"t": "lyon",
+"trafico": "500+",
+"fecha": "2026-12-10T21:10+01:00",
+"noticias": [
+{
+"t": "Lyon : la basilique de Fourvière va s'illuminer pour les fêtes de fin d'année",
+"u": "https://www.radioscoop.com/infos/lyon-la-basilique-de-fourviere-va-s-illuminer-pour-les-fetes-de-fin-d-annee_369532",
+"s": "Radio SCOOP"
+},
+{
+"t": "Auvergne-Rhône-Alpes : le festival Région des Lumières se dévoile avant son lancement ce vendredi",
+"u": "https://www.lyoncapitale.fr/actualite/auvergne-rhone-alpes-le-festival-region-des-lumieres-se-devoile-avant-son-lancement-ce-vendredi",
+"s": "Lyon Capitale"
+},
+{
+"t": "Rhône. Les flambeaux ont illuminé les sentiers jusqu’à l’église de Toussieu à Mions",
+"u": "https://www.leprogres.fr/societe/2026/12/10/les-flambeaux-ont-illumine-les-sentiers-jusqu-a-l-eglise-de-toussieu",
+"s": "Le Progrès"
+}
+],
+"n": 500
+},
+{
+"t": "monaco",
+"trafico": "500+",
+"fecha": "2026-12-10T21:10+01:00",
+"noticias": [
+{
+"t": "Monaco’s Royal Twins, Prince Jacques and Princess Gabriella, Mark 12th Birthday After Major Announcement",
+"u": "https://people.com/monaco-royal-twins-mark-12th-birthday-after-major-announcement-12363821",
+"s": "People.com"
+},
+{
+"t": "Princess Charlene’s new portrait of twins, 12, is proof her children are her clones",
+"u": "https://www.yahoo.com/entertainment/celebrity/royals/articles/princess-charlene-portrait-twins-12-125903856.html",
+"s": "Yahoo"
+},
+{
+"t": "Prince Jacques and Princess Gabriella of Monaco Look So Grown Up in Their Birthday Portraits",
+"u": "https://www.townandcountrymag.com/society/tradition/a74663905/prince-jacques-princess-gabriella-monaco-12-birthday-portrait/",
+"s": "Town & Country Magazine"
+}
+],
+"n": 500
+},
+{
+"t": "classificações de brann x sporting clube de braga",
+"trafico": "1000+",
+"fecha": "2026-12-10T21:10+01:00",
+"noticias": [
+{
+"t": "Brann vs Sporting Braga: UEFA Conference League stats & head-to-head",
+"u": "https://www.bbc.com/sport/football/live/cxvg2vz36n4nt",
+"s": "BBC"
+},
+{
+"t": "Conference League Matchday 5 Odds Canada: Best Prices",
+"u": "https://rg.org/en-ca/news/soccer/brann-vs-braga-freiburg-vs-panathinaikos-conference-league-odds-2026",
+"s": "RG.org"
+},
+{
+"t": "SK Brann - Sporting Braga prediction & picks 10.12.2026",
+"u": "https://www.transfermarkt.us/online-betting/picks/sk-brann-vs-sporting-braga-picks-10-12-2026/",
+"s": "www.transfermarkt.us"
+}
+],
+"n": 1000
+},
+{
+"t": "vestibulinho",
+"trafico": "500+",
+"fecha": "2026-12-10T21:10+01:00",
+"noticias": [
+{
+"t": "Etec (SP) divulga gabarito do Vestibulinho 2027: veja respostas da prova",
+"u": "https://vestibular.brasilescola.uol.com.br/noticias/etec-sp-gabarito-vestinho-2027-veja-respostas-da-prova/359304.html",
+"s": "Vestibular – Brasil Escola"
+},
+{
+"t": "Gabarito do Vestibulinho das Etecs está disponível; veja como acessar",
+"u": "https://guiadoestudante.abril.com.br/universidades/gabarito-do-vestibulinho-das-etecs-esta-disponivel-veja-como-acessar/",
+"s": "Guia do Estudante"
+},
+{
+"t": "Cem jovens da Fundação CASA se preparam para participar dos processos seletivos das Etecs e Fatecs em 2027",
+"u": "https://rbtv.com.br/noticia/38538/cem-jovens-da-fundacao-casa-se-preparam-para-participar-dos-processos-seletivos-das-etecs-e-fatecs-em-2027",
+"s": "REDE BRASIL DE TELEVISÃO"
+}
+],
+"n": 500
+},
+{
+"t": "bayer leverkusen besiktas 10/12/2026",
+"trafico": "500+",
+"fecha": "2026-12-10T21:00+01:00",
+"noticias": [
+{
+"t": "Bayer Leverkusen-Beşiktaş ilk 11'leri açıklandı: Vlahovic ilk 11'de mi?",
+"u": "https://www.habergundemim.com/bayer-leverkusen-besiktas-ilk-11leri-aciklandi-vlahovic-ilk-11de-mi-7978845",
+"s": "Haber Gündemim"
+},
+{
+"t": "Alman polisi yanlış yönlendirdi, Beşiktaş stada 25 dakika geç geldi",
+"u": "https://www.ensonhaber.com/alman-polisi-yanlis-yonlendirdi-besiktas-stada-25-dakika-gec-geldi-h1590100",
+"s": "Ensonhaber"
+},
+{
+"t": "LEV hangi takım? Beşiktaş'ın rakibinin kısaltması ne anlama geliyor?",
+"u": "https://nirvanahaber.com/haber/lev-hangi-takim-besiktas-in-rakibinin-kisaltmasi-ne-anlama-geliyor",
+"s": "Nirvana Haber"
+}
+],
+"n": 500
+},
+{
+"t": "lyon fc",
+"trafico": "1000+",
+"fecha": "2026-12-10T21:00+01:00",
+"noticias": [
+{
+"t": "Quatre absents pour la réception du Dinamo Zagreb",
+"u": "https://onefootball.com/fr/news/quatre-absents-pour-la-reception-du-dinamo-zagreb-43930761",
+"s": "OneFootball"
+},
+{
+"t": "Rennes : Tambouret écarte un titulaire indiscutable de Haise",
+"u": "https://www.foot01.com/rennes/rennes-tambouret-ecarte-un-titulaire-indiscutable-de-haise",
+"s": "Foot01"
+},
+{
+"t": "Plus prolifique en 2026 que Kane, Raphinha ou Mbappé : Dion Beljo, le buteur en feu du Dinamo Zagreb que Rennes va devoir éteindre",
+"u": "https://www.lequipe.fr/Football/Article/Plus-prolifique-en-2026-que-kane-raphinha-ou-mbappe-dion-beljo-le-buteur-en-feu-du-dinamo-zagreb-que-rennes-va-devoir-eteindre/1749362",
+"s": "L'Équipe"
+}
+],
+"n": 1000
+},
+{
+"t": "classificações de jagiellonia białystok x crystal palace",
+"trafico": "2000+",
+"fecha": "2026-12-10T20:50+01:00",
+"noticias": [
+{
+"t": "Jagiellonia Bialystok vs Crystal Palace: UEFA Europa League stats & head-to-head",
+"u": "https://www.bbc.com/sport/football/live/cq5y1je5v4ert",
+"s": "BBC"
+},
+{
+"t": "Jagiellonia 2-2 C Palace (Dec 10, 2026) Game Analysis",
+"u": "https://www.espn.com/soccer/report/_/gameId/401915496",
+"s": "ESPN"
+},
+{
+"t": "Crystal Palace player ratings vs Jagiellonia Bialystok: Eddie Nketiah rescues point in tactical battle",
+"u": "https://www.goal.com/en-us/news/crystal-palace-player-ratings-vs-jagiellonia-bialystok-eddie-nketiah-rescues-point/blt215db5420cbd1501",
+"s": "Goal.com"
+}
+],
+"n": 2000
+}
+]
+},
+"IN": {
+"geo": "IN",
+"url": "https://trends.google.com/trending/rss?geo=IN",
+"ok": true,
+"items": [
+{
+"t": "benfica vs ofi",
+"trafico": "100+",
+"fecha": "2026-12-10T21:10+01:00",
+"noticias": [
+{
+"t": "Benfica vs OFI Crete: UEFA Europa League stats & head-to-head",
+"u": "https://www.bbc.com/sport/football/live/crp3e2pw1z8et",
+"s": "BBC"
+},
+{
+"t": "Benfica vs OFI Crete predictions this evening (8pm KO): Hosts will bounce back in style",
+"u": "https://www.squawka.com/en/news/previews/benfica-vs-ofi-crete-predictions-this-evening-10-12-2026/",
+"s": "Squawka"
+},
+{
+"t": "Schjelderup: My best position is left wing, but playing on the right is no problem – Fan Comments & Reactions",
+"u": "https://m.dongqiudi.com/en/article/100083011/comments",
+"s": "懂球帝"
+}
+],
+"n": 100
+},
+{
+"t": "dune 2",
+"trafico": "100+",
+"fecha": "2026-12-10T21:00+01:00",
+"noticias": [
+{
+"t": "Dune: Part Three review: The last film in the sci-fi trilogy is a 'shockingly bleak' but 'superficial' blockbuster ★★★☆☆",
+"u": "https://www.bbc.com/culture/article/20261209-dune-part-three-review",
+"s": "BBC"
+},
+{
+"t": "Dune: Part Three First Reviews: Epic in Scope, Visually Stunning, and Packed with Spectacular Action",
+"u": "https://editorial.rottentomatoes.com/article/dune-part-three-first-reviews/",
+"s": "Rotten Tomatoes"
+},
+{
+"t": "Dune: Part Three review – Denis Villeneuve’s stunningly spectacular sci-fi fable reaches its monumental conclusion",
+"u": "https://www.theguardian.com/film/2026/dec/09/dune-part-three-review-timothee-chalamet-zendaya-robert-pattinsond-denis-villeneuve",
+"s": "The Guardian"
+}
+],
+"n": 100
+},
+{
+"t": "europa conference league",
+"trafico": "200+",
+"fecha": "2026-12-10T20:50+01:00",
+"noticias": [
+{
+"t": "Licensable picture: Bayer Leverkusen vs. Besiktas Istanbul",
+"u": "https://www.reutersconnect.com/item/bayer-leverkusen-vs-besiktas-istanbul/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX0RQQUFQSVMyNjEyMTBYOTlYNTQyNzE4",
+"s": "Reuters Connect"
+},
+{
+"t": "Licensable picture: SC Freiburg vs. Panathinaikos Athens",
+"u": "https://www.reutersconnect.com/item/sc-freiburg-vs-panathinaikos-athens/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX0RQQUFQSVMyNjEyMTBYOTlYNTQxNjI4",
+"s": "Reuters Connect"
+},
+{
+"t": "Licensable picture: SC Freiburg vs. Panathinaikos Athens",
+"u": "https://www.reutersconnect.com/item/sc-freiburg-vs-panathinaikos-athens/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX0RQQUFQSVMyNjEyMTBYOTlYNTQxMzYz",
+"s": "Reuters Connect"
+}
+],
+"n": 200
+},
+{
+"t": "ujjwal nikam",
+"trafico": "200+",
+"fecha": "2026-12-10T20:50+01:00",
+"noticias": [
+{
+"t": "New OTT Releases This Weekend: Prahaar, Bad Day & More",
+"u": "https://dpiff.in/news/ott-releases-this-weekend-december-2026/",
+"s": "Dadasaheb Phalke International Film Festival | DPIFF"
+},
+{
+"t": "New OTT releases (December 7-December 13): 12 new movies & shows arriving on Netflix, JioHotstar, SonyLIV & more",
+"u": "https://www.gqindia.com/content/new-ott-releases-december-7-december-13-12-new-movies-and-shows-arriving-on-netflix-jiohotstar-sonyliv-and-more",
+"s": "GQ India"
+},
+{
+"t": "Friday OTT Releases: Movies and Shows Arriving on Netflix, Prime Video and More",
+"u": "https://www.moneycontrol.com/entertainment/friday-ott-releases-movies-and-shows-arriving-on-netflix-prime-video-and-more-2-article-14100833.html",
+"s": "Moneycontrol.com"
+}
+],
+"n": 200
+},
+{
+"t": "ananya pandey",
+"trafico": "100+",
+"fecha": "2026-12-10T20:50+01:00",
+"noticias": [
+{
+"t": "Ananya Panday says she shares personality traits with her ‘Call Me Bae’ character: ‘Quite a bit like her’",
+"u": "https://www.telegraphindia.com/entertainment/quite-a-bit-like-her-ananya-panday-says-she-shares-personality-traits-with-her-call-me-bae-character/cid/2193292",
+"s": "Telegraph India"
+},
+{
+"t": "Suddenly, Everyone’s Talking About Shruti!",
+"u": "https://www.deccanchronicle.com/tabloid/hyderabad-chronicle/suddenly-everyones-talking-about-shruti-2012309",
+"s": "Deccan Chronicle"
+},
+{
+"t": "Call Me Bae Season 2 | Song - Mileya",
+"u": "https://timesofindia.indiatimes.com/videos/entertainment/music/hindi/call-me-bae-season-2-song-mileya/videoshow/136593003.cms",
+"s": "The Times of India"
+}
+],
+"n": 100
+},
+{
+"t": "leverkusen vs beşiktaş",
+"trafico": "200+",
+"fecha": "2026-12-10T20:40+01:00",
+"noticias": [
+{
+"t": "Europa League heute live: Wer zeigt Leverkusen und Hoffenheim im TV & Stream?",
+"u": "https://ran.joyn.de/sports/fussball/europa-league/europa-league-mit-bayer-leverkusen-und-der-tsg-hoffenheim-heute-live-wer-zeigt-die-spiele-infos-zur-ligaphase-tv-livestream-ticker-174379",
+"s": "Joyn"
+},
+{
+"t": "Europa League Übertragung heute: TV und Live-Stream der Spiele am Donnerstag",
+"u": "https://www.swp.de/sport/sport-mix/europa-league-uebertragung-heute-tv-und-live-stream-der-spiele-am-donnerstag-79842263.html",
+"s": "swp.de"
+},
+{
+"t": "Die Sport-Höhepunkte am Donnerstag, 10. Dezember",
+"u": "https://mail.freenet.de/sport/mehrsport/die-sport-hoehepunkte-am-donnerstag-10.-dezember-40522420.html",
+"s": "freenet Mail"
+}
+],
+"n": 200
+},
+{
+"t": "bournemouth vs viktoria plzeň",
+"trafico": "200+",
+"fecha": "2026-12-10T20:30+01:00",
+"noticias": [
+{
+"t": "AFC Bournemouth vs Plzen - Prediction, where to watch, kick-off time and line-ups 10-12-2026",
+"u": "https://onefootball.com/en/betting/predictions/afc-bournemouth-vs-plzen-10-12-2026",
+"s": "OneFootball"
+},
+{
+"t": "Bournemouth vs Viktoria Plzen Bet Builder Tips Tonight (8pm KO): a shutout win at 5/1",
+"u": "https://www.squawka.com/en/news/bournemouth-vs-viktoria-plzen-bet-builder-tips-tonight-10-12-2026/",
+"s": "Squawka"
+},
+{
+"t": "Bournemouth vs Viktoria Plzen live online: score, stats, goals & updates | Europa League 2026/27",
+"u": "https://en.as.com/soccer/bournemouth-vs-viktoria-pilsen-live-online-score-stats-goals-updates-europa-league-202627-f202612-n/",
+"s": "Diario AS"
+}
+],
+"n": 200
+},
+{
+"t": "sindarov",
+"trafico": "10000+",
+"fecha": "2026-12-10T20:20+01:00",
+"noticias": [
+{
+"t": "Sindarov beats Gukesh to become world chess champion",
+"u": "https://www.espn.in/chess/story/_/id/50740555/gukesh-sindarov-live-fide-world-chess-championship-2026-game-13-latest-updates",
+"s": "ESPN India"
+},
+{
+"t": "Javokhir Sindarov dethrones Gukesh Dommaraju to win world chess championship",
+"u": "https://www.theguardian.com/sport/2026/dec/10/javokhir-sindarov-gukesh-world-chess-championship-game-13-draw",
+"s": "The Guardian"
+},
+{
+"t": "World Chess Championship game 13 highlights: Sindarov becomes 19th World Champion",
+"u": "https://www.thehindu.com/sport/gukesh-vs-sinarov-world-chess-championship-game-13-live-updates/article71799994.ece",
+"s": "The Hindu"
+}
+],
+"n": 10000
+},
+{
+"t": "real sociedad vs torreense",
+"trafico": "500+",
+"fecha": "2026-12-10T20:20+01:00",
+"noticias": [
+{
+"t": "Watch Real Sociedad vs Torreense live today: Who is broadcasting the match on TV and via live stream?",
+"u": "https://www.goal.com/en-in/news/live-stream-online-tv-where-to-watch-real-sociedad-v-torreense/blt943fb584f8ce9355",
+"s": "Goal.com"
+},
+{
+"t": "Real Sociedad vs Torreense - Prediction, where to watch, kick-off time and line-ups 10-12-2026",
+"u": "https://onefootball.com/en/betting/predictions/real-sociedad-vs-torreense-10-12-2026",
+"s": "OneFootball"
+},
+{
+"t": "Real Sociedad vs Torreense predictions and betting tips: Real Sociedad will break their home duck",
+"u": "https://www.squawka.com/en/news/previews/real-sociedad-vs-torreense-predictions-betting-tips-10-12-26/",
+"s": "Squawka"
+}
+],
+"n": 500
+},
+{
+"t": "why us market is down today",
+"trafico": "200+",
+"fecha": "2026-12-10T20:20+01:00",
+"noticias": [
+{
+"t": "Dow tumbles 1,400 points as AI sell-off picks up again with Nvidia nearing new 2026 low: Live updates",
+"u": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+"s": "CNBC"
+},
+{
+"t": "Stock Market Today: Stocks Slide After CPI Data Cements Expectations of Fed Hikes",
+"u": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026",
+"s": "WSJ"
+},
+{
+"t": "Stocks fall, dollar rises as rate-hike outlook in focus",
+"u": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+"s": "Reuters"
+}
+],
+"n": 200
+}
+]
+},
+"JP": {
+"geo": "JP",
+"url": "https://trends.google.com/trending/rss?geo=JP",
+"ok": true,
+"items": [
+{
+"t": "ソシエダ",
+"trafico": "100+",
+"fecha": "2026-12-10T21:10+01:00",
+"noticias": [
+{
+"t": "ソシエダでBチームFWより序列が下となった久保建英だが…スペイン紙「退団は簡単ではない。プレミア移籍の可能性も消滅した」",
+"u": "https://news.yahoo.co.jp/articles/11d21c77a4f059eda20a5a53c1eece5bac7bb865",
+"s": "Yahoo!ニュース"
+},
+{
+"t": "久保建英の序列が急落…現地紙が厳しい指摘「チームの17番手」、控えの若手2人にも先を越される",
+"u": "https://topics.smt.docomo.ne.jp/article/footballchannel/sports/footballchannel-1062062",
+"s": "ｄメニューニュース"
+},
+{
+"t": "「日本国内が衝撃」日本サッカー界が騒然となった“まさかの事態”に韓国メディアも驚き「屈辱」「どこまで落ちるのか」",
+"u": "https://www.soccerdigestweb.com/news/detail/id=200625",
+"s": "サッカーダイジェストWeb"
+}
+],
+"n": 100
+},
+{
+"t": "仙台天気",
+"trafico": "200+",
+"fecha": "2026-12-10T21:10+01:00",
+"noticias": [
+{
+"t": "【宮城県】12/11の天気予報（FNNプライムオンライン（フジテレビ系））",
+"u": "https://news.yahoo.co.jp/articles/0b680c0a8efe822edac5965dea9a7c13b59c38d6",
+"s": "Yahoo!ニュース"
+},
+{
+"t": "【仙台市太白区】12/10 最高7℃、冷え込み、夕方から雨の予想【朝版】",
+"u": "https://news.yahoo.co.jp/articles/19caf98838dbd2292a0caf85f09bdb21b68b4ac8",
+"s": "Yahoo!ニュース"
+},
+{
+"t": "【仙台市太白区】12/9 最高10℃、冷え込み、朝から昼間はくもりの予想【朝版】",
+"u": "https://news.yahoo.co.jp/articles/8023401955bdcbe1bb16531459bcf13a8da66eaf",
+"s": "Yahoo!ニュース"
+}
+],
+"n": 200
+},
+{
+"t": "補助金",
+"trafico": "200+",
+"fecha": "2026-12-10T21:00+01:00",
+"noticias": [
+{
+"t": "EV補助金引き上げ…登録車販売が3倍に、残した課題（ニュースイッチ）",
+"u": "https://news.yahoo.co.jp/articles/922217ddb03e56f654999602d9cedeed6ecf27ca",
+"s": "Yahoo!ニュース"
+},
+{
+"t": "乗用車新車販売、EV販売比率過去最高に…トヨタ「bZ4X」・ホンダ「スーパーワン」など",
+"u": "https://newswitch.jp/p/51022",
+"s": "ニュースイッチ by 日刊工業新聞社"
+},
+{
+"t": "〈2026年11月の車名別販売台数〉",
+"u": "https://www.netdenjd.com/archives/715735",
+"s": "日刊自動車新聞"
+}
+],
+"n": 200
+},
+{
+"t": "競馬",
+"trafico": "200+",
+"fecha": "2026-12-10T21:00+01:00",
+"noticias": [
+{
+"t": "【阪神JF】抽選突破で運も味方に！？超良血馬が大金星へ！（競馬ラボ）",
+"u": "https://news.yahoo.co.jp/articles/fd11f9dcfd981a5e0e7c0916efde477549863108",
+"s": "Yahoo!ニュース"
+},
+{
+"t": "【阪神JF】シティオブドリーム、リサナウトなどが抽選突破 セーニョレガーレが非当選 - ２歳馬特集 | 競馬写真ニュース",
+"u": "https://www.nikkansports.com/keiba/photonews/photonews_nsInc_202612100000820-1.html",
+"s": "日刊スポーツ"
+},
+{
+"t": "【阪神ＪＦ・調教総括】ラスト堅実に伸ばして１１秒２ 抽選組で動き目立ったアルテミスＳ３着馬",
+"u": "https://article.auone.jp/6e0ba58c-1fdc-43e5-a92a-f21fdbd9a179",
+"s": "au Webポータル"
+}
+],
+"n": 200
+},
+{
+"t": "ミラン 対 サンダーランド",
+"trafico": "200+",
+"fecha": "2026-12-10T20:50+01:00",
+"noticias": [
+{
+"t": "サッカー＝ミランのラビオが左太もも負傷、10日後に再検査（ロイター）",
+"u": "https://news.yahoo.co.jp/articles/d955035f9322480a9a655006c56aa0facde3a4bc",
+"s": "Yahoo!ニュース"
+},
+{
+"t": "ACミラン、アモリム監督「ラモスは中盤でのプレー経験があり、攻撃をつなげられる。カマルダはミランに残ることより今を考えるべき」",
+"u": "https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/ac%E3%83%9F%E3%83%A9%E3%83%B3-%E3%82%A2%E3%83%A2%E3%83%AA%E3%83%A0%E7%9B%A3%E7%9D%A3-%E3%83%A9%E3%83%A2%E3%82%B9%E3%81%AF%E4%B8%AD%E7%9B%A4%E3%81%A6%E3%82%99%E3%81%AE%E3%83%95%E3%82%9A%E3%83%AC%E3%83%BC%E7%B5%8C%E9%A8%93%E3%81%8B%E3%82%99%E3%81%82%E3%82%8A-%E6%94%BB%E6%92%83%E3%82%92%E3%81%A4%E3%81%AA%E3%81%91%E3%82%99%E3%82%89%E3%82%8C%E3%82%8B-%E3%82%AB%E3%83%9E%E3%83%AB%E3%82%BF%E3%82%99%E3%81%AF%E3%83%9F%E3%83%A9%E3%83%B3%E3%81%AB%E6%AE%8B%E3%82%8B%E3%81%93%E3%81%A8%E3%82%88%E3%82%8A%E4%BB%8A%E3%82%92%E8%80%83%E3%81%88%E3%82%8B%E3%81%B8%E3%82%99%E3%81%8D/blt50ae747a1975ecd1",
+"s": "Goal.com"
+},
+{
+"t": "好調ミランに痛手…今季6得点8アシストのフランス代表MFが負傷交代「限界だった」",
+"u": "https://www.soccer-king.jp/news/world/ita/20261207/2235695.html",
+"s": "サッカーキング"
+}
+],
+"n": 200
+},
+{
+"t": "経済",
+"trafico": "200+",
+"fecha": "2026-12-10T20:50+01:00",
+"noticias": [
+{
+"t": "日本より深刻なデフレに陥る恐れも、中国指導部はなぜ内需低迷を招いた経済政策を「成功」と信じるのか(1/5)",
+"u": "https://jbpress.ismedia.jp/articles/-/98469",
+"s": "JBpress"
+},
+{
+"t": "中国 AIが雇用に与える影響のモニタリング強化 AIガバナンス確立の方針も（TBS NEWS DIG Powered by JNN）",
+"u": "https://news.yahoo.co.jp/articles/a7335515925f61a748360d57498f4861cc069859",
+"s": "Yahoo!ニュース"
+},
+{
+"t": "中国共産党・政府、２７年の経済運営方針示す…欧米との貿易摩擦念頭に「輸入を適切に拡大」",
+"u": "https://www.yomiuri.co.jp/economy/20261211-GYT1T00015/",
+"s": "読売新聞"
+}
+],
+"n": 200
+},
+{
+"t": "リヨン 対 ユニオン",
+"trafico": "500+",
+"fecha": "2026-12-10T20:40+01:00",
+"noticias": [
+{
+"t": "【2026年12月】ヨーロッパリーグ日本人選手の試合予定",
+"u": "https://lemino.docomo.ne.jp/leminonews/articles/europa-league-2026-27-japanese-players-schedule-md6",
+"s": "Lemino"
+},
+{
+"t": "【12月11日】ヤギェロニアvsクリスタル・パレスのテレビ放送/ネット配信予定・視聴方法｜UEFAヨーロッパリーグ2026-27",
+"u": "https://www.dazn.com/ja-JP/news/%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC/uefa-europa-league-2026-27-jagiellonia-vs-crystal-palace-20261211/dmnhjvvuf8eb15uk6wi04tdm7",
+"s": "DAZN"
+},
+{
+"t": "久保建英、欧州Ｌトレエンセ戦で３試合ぶり先発復帰と現地紙予想 直近２試合出番なし",
+"u": "https://www.nikkansports.com/soccer/world/news/202612100000278.html",
+"s": "日刊スポーツ"
+}
+],
+"n": 500
+},
+{
+"t": "介護報酬",
+"trafico": "200+",
+"fecha": "2026-12-10T20:40+01:00",
+"noticias": [
+{
+"t": "介護の「処遇改善加算」一部を基本報酬に取り込みへ 厚労省（毎日新聞）",
+"u": "https://news.yahoo.co.jp/articles/96088956aa4da1cde59cdf014ff18b76ff72862e",
+"s": "Yahoo!ニュース"
+},
+{
+"t": "【介護保険最新情報】包括の委託料、加算配分ルール一部見直し 厚労省",
+"u": "https://www.caremanagement.jp/news/detail/32857",
+"s": "ケアマネジメントオンライン"
+},
+{
+"t": "処遇改善加算の一部を基本報酬に取り込み 未算定の事業所は減算 厚労省提案｜来年度改定",
+"u": "https://www.joint-kaigo.com/articles/51120/",
+"s": "介護ニュースJoint"
+}
+],
+"n": 200
+},
+{
+"t": "ヨーロッパカンファレンスリーグ",
+"trafico": "100+",
+"fecha": "2026-12-10T20:40+01:00",
+"noticias": [
+{
+"t": "カイラート・アルマトイ対ウニベルシタテア・クライオバの予想：トップ争いの注目スポット",
+"u": "https://www.vietnam.vn/ja/nhan-dinh-kairat-almaty-vs-universitatea-craiova-diem-nong-cuoc-dua-top-dau",
+"s": "Vietnam.vn"
+},
+{
+"t": "クラヨーヴァ大学はカイラト・アルマトイを3-0で破り、カンファレンスリーグの欧州春季ラウンド進出を決めた",
+"u": "https://informat.ro/ja/sport-ja/universitatea-craiova-qualify-for-the-conference-league-knockout-stage-151874-ja",
+"s": "Informat.ro"
+},
+{
+"t": "カンファレンスリーグ：カイラト・アルマトイ対クラヨーヴァ大学、欧州での春を懸けた決定的な一戦／テレビ放送はどこ？",
+"u": "https://informat.ro/ja/sport-ja/universitatea-craiova-fighting-for-qualification-against-kairat-almaty-151759-ja",
+"s": "Informat.ro"
+}
+],
+"n": 100
+},
+{
+"t": "ブライトン 対 モナコ",
+"trafico": "1000+",
+"fecha": "2026-12-10T20:20+01:00",
+"noticias": [
+{
+"t": "UEFAカンファレンスリーグ2026-27 リーグフェーズ第5節のテレビ放送・ネット配信予定",
+"u": "https://lemino.docomo.ne.jp/leminonews/articles/uefa-conference-league-2026-27-league-phase-md5-broadcast-schedule",
+"s": "Lemino"
+},
+{
+"t": "ミチェルがアヤックスの先発を変更、ジョフレ・トレンツに再びチャンス",
+"u": "https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/%E3%83%9F%E3%83%81%E3%82%A7%E3%83%AB%E3%81%8B%E3%82%99%E3%82%A2%E3%83%A4%E3%83%83%E3%82%AF%E3%82%B9%E3%81%AE%E5%85%88%E7%99%BA%E3%82%92%E5%A4%89%E6%9B%B4-%E3%82%B7%E3%82%99%E3%83%A7%E3%83%95%E3%83%AC-%E3%83%88%E3%83%AC%E3%83%B3%E3%83%84%E3%81%AB%E5%86%8D%E3%81%B2%E3%82%99%E3%83%81%E3%83%A3%E3%83%B3%E3%82%B9/blt8fcc857f7a75c678",
+"s": "Goal.com"
+},
+{
+"t": "シント＝トロイデンvsアヤックスはいつ？何時から？試合日程・ライブ配信予定",
+"u": "https://lemino.docomo.ne.jp/leminonews/articles/sint-truiden-ajax-uefa-conference-league-2026-27-schedule-broadcast",
+"s": "Lemino"
+}
+],
+"n": 1000
+}
+]
+}
+},
+"wikipedia": {
+"es": {
+"lang": "es",
+"ok": true,
+"items": [
+{
+"t": "Nativel Preciado",
+"v": 23984,
+"movil": 0.95,
+"u": "https://es.wikipedia.org/wiki/Nativel_Preciado"
+},
+{
+"t": "Evento:16 días de activismo 2026",
+"v": 22854,
+"movil": 0.76,
+"u": "https://es.wikipedia.org/wiki/Evento:16_días_de_activismo_2026"
+},
+{
+"t": "Frank Miller",
+"v": 15831,
+"movil": 0.74,
+"u": "https://es.wikipedia.org/wiki/Frank_Miller"
+},
+{
+"t": "Florence Cassez",
+"v": 15439,
+"movil": 0.89,
+"u": "https://es.wikipedia.org/wiki/Florence_Cassez"
+},
+{
+"t": "Víctor Bereciartúa",
+"v": 14361,
+"movil": 0.87,
+"u": "https://es.wikipedia.org/wiki/Víctor_Bereciartúa"
+},
+{
+"t": "Blanca Suárez",
+"v": 13699,
+"movil": 0.95,
+"u": "https://es.wikipedia.org/wiki/Blanca_Suárez"
+},
+{
+"t": "Javier Rey",
+"v": 12181,
+"movil": 0.96,
+"u": "https://es.wikipedia.org/wiki/Javier_Rey"
+},
+{
+"t": "Duki",
+"v": 10158,
+"movil": 0.96,
+"u": "https://es.wikipedia.org/wiki/Duki"
+},
+{
+"t": "Guillermo Rolando",
+"v": 10098,
+"movil": 0.79,
+"u": "https://es.wikipedia.org/wiki/Guillermo_Rolando"
+},
+{
+"t": "Laura Bozzo",
+"v": 10024,
+"movil": 0.96,
+"u": "https://es.wikipedia.org/wiki/Laura_Bozzo"
+},
+{
+"t": "Nico Paz",
+"v": 9624,
+"movil": 0.91,
+"u": "https://es.wikipedia.org/wiki/Nico_Paz"
+},
+{
+"t": "Mikel Arteta",
+"v": 9407,
+"movil": 0.93,
+"u": "https://es.wikipedia.org/wiki/Mikel_Arteta"
+},
+{
+"t": "Sajonia-Anhalt",
+"v": 9372,
+"movil": 0.74,
+"u": "https://es.wikipedia.org/wiki/Sajonia-Anhalt"
+},
+{
+"t": "Copa Intercontinental de la FIFA 2026",
+"v": 9283,
+"movil": 0.66,
+"u": "https://es.wikipedia.org/wiki/Copa_Intercontinental_de_la_FIFA_2026"
+},
+{
+"t": "Francina Armengol",
+"v": 8722,
+"movil": 0.93,
+"u": "https://es.wikipedia.org/wiki/Francina_Armengol"
+},
+{
+"t": "Como 1907",
+"v": 8558,
+"movil": 0.85,
+"u": "https://es.wikipedia.org/wiki/Como_1907"
+},
+{
+"t": "Eder Pacheco",
+"v": 8378,
+"movil": 0.9,
+"u": "https://es.wikipedia.org/wiki/Eder_Pacheco"
+},
+{
+"t": "Pornografía",
+"v": 8202,
+"movil": 0.96,
+"u": "https://es.wikipedia.org/wiki/Pornografía"
+},
+{
+"t": "Jenni Rivera",
+"v": 8182,
+"movil": 0.88,
+"u": "https://es.wikipedia.org/wiki/Jenni_Rivera"
+},
+{
+"t": "Tabla periódica de los elementos",
+"v": 8121,
+"movil": 0.43,
+"u": "https://es.wikipedia.org/wiki/Tabla_periódica_de_los_elementos"
+},
+{
+"t": "Sito Miñanco",
+"v": 7874,
+"movil": 0.83,
+"u": "https://es.wikipedia.org/wiki/Sito_Miñanco"
+},
+{
+"t": "Liga de Campeones de la UEFA",
+"v": 7034,
+"movil": 0.6,
+"u": "https://es.wikipedia.org/wiki/Liga_de_Campeones_de_la_UEFA"
+},
+{
+"t": "Copa Intercontinental de la FIFA",
+"v": 6681,
+"movil": 0.7,
+"u": "https://es.wikipedia.org/wiki/Copa_Intercontinental_de_la_FIFA"
+},
+{
+"t": "En diciembre llegaban las brisas",
+"v": 6501,
+"movil": 0.87,
+"u": "https://es.wikipedia.org/wiki/En_diciembre_llegaban_las_brisas"
+},
+{
+"t": "Mario Casas",
+"v": 6461,
+"movil": 0.95,
+"u": "https://es.wikipedia.org/wiki/Mario_Casas"
+}
+],
+"descartados_bots": [
+"Microsoft Office"
+],
+"dia": "2026-12-09",
+"url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/es.wikipedia/all-access/2026/12/09"
+},
+"en": {
+"lang": "en",
+"ok": true,
+"items": [
+{
+"t": "Alan Jackson",
+"v": 262426,
+"movil": 0.87,
+"u": "https://en.wikipedia.org/wiki/Alan_Jackson"
+},
+{
+"t": "Killing of Jacky Jie Cai Liang",
+"v": 229483,
+"movil": 0.69,
+"u": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
+},
+{
+"t": ".xxx",
+"v": 169217,
+"movil": 0.98,
+"u": "https://en.wikipedia.org/wiki/.xxx"
+},
+{
+"t": "Alexandria Ocasio-Cortez",
+"v": 161742,
+"movil": 0.69,
+"u": "https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez"
+},
+{
+"t": "Frank Miller",
+"v": 144351,
+"movil": 0.63,
+"u": "https://en.wikipedia.org/wiki/Frank_Miller"
+},
+{
+"t": "Deaths in 2026",
+"v": 141150,
+"movil": 0.45,
+"u": "https://en.wikipedia.org/wiki/Deaths_in_2026"
+},
+{
+"t": "Ramayana (2026 film)",
+"v": 110644,
+"movil": 0.88,
+"u": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)"
+},
+{
+"t": "Primitive accumulation",
+"v": 105195,
+"movil": 0.81,
+"u": "https://en.wikipedia.org/wiki/Primitive_accumulation"
+},
+{
+"t": "Avengers: Doomsday",
+"v": 102535,
+"movil": 0.67,
+"u": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+},
+{
+"t": "Eetha",
+"v": 98589,
+"movil": 0.89,
+"u": "https://en.wikipedia.org/wiki/Eetha"
+},
+{
+"t": "Maatrubhumi: May War Rest in Peace",
+"v": 95703,
+"movil": 0.88,
+"u": "https://en.wikipedia.org/wiki/Maatrubhumi:_May_War_Rest_in_Peace"
+},
+{
+"t": "Jeff Bezos",
+"v": 91287,
+"movil": 0.76,
+"u": "https://en.wikipedia.org/wiki/Jeff_Bezos"
+},
+{
+"t": "Phil Collins",
+"v": 84529,
+"movil": 0.86,
+"u": "https://en.wikipedia.org/wiki/Phil_Collins"
+},
+{
+"t": "Jack Clayton (cricketer)",
+"v": 84157,
+"movil": 0.84,
+"u": "https://en.wikipedia.org/wiki/Jack_Clayton_(cricketer)"
+},
+{
+"t": "Sonic the Hedgehog 4 (film)",
+"v": 80896,
+"movil": 0.58,
+"u": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_4_(film)"
+},
+{
+"t": "Ben Cleveland",
+"v": 78533,
+"movil": 0.9,
+"u": "https://en.wikipedia.org/wiki/Ben_Cleveland"
+},
+{
+"t": "List of highest-grossing Indian films",
+"v": 74492,
+"movil": 0.85,
+"u": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films"
+},
+{
+"t": "Nicky Hilton",
+"v": 73659,
+"movil": 0.78,
+"u": "https://en.wikipedia.org/wiki/Nicky_Hilton"
+},
+{
+"t": "Charcot–Marie–Tooth disease",
+"v": 69739,
+"movil": 0.86,
+"u": "https://en.wikipedia.org/wiki/Charcot–Marie–Tooth_disease"
+},
+{
+"t": "TamilRockers",
+"v": 68866,
+"movil": 0.98,
+"u": "https://en.wikipedia.org/wiki/TamilRockers"
+},
+{
+"t": "2026 Tumbler Ridge shooting",
+"v": 68216,
+"movil": 0.64,
+"u": "https://en.wikipedia.org/wiki/2026_Tumbler_Ridge_shooting"
+},
+{
+"t": "Ansel Adams",
+"v": 67781,
+"movil": 0.85,
+"u": "https://en.wikipedia.org/wiki/Ansel_Adams"
+},
+{
+"t": "Sade (singer)",
+"v": 67313,
+"movil": 0.87,
+"u": "https://en.wikipedia.org/wiki/Sade_(singer)"
+},
+{
+"t": "Elizabeth Holmes",
+"v": 55190,
+"movil": 0.75,
+"u": "https://en.wikipedia.org/wiki/Elizabeth_Holmes"
+},
+{
+"t": "Harry McKirdy",
+"v": 54027,
+"movil": 0.85,
+"u": "https://en.wikipedia.org/wiki/Harry_McKirdy"
+}
+],
+"descartados_bots": [],
+"dia": "2026-12-09",
+"url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/12/09"
+}
+}
+}

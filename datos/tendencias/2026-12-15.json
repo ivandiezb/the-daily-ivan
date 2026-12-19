@@ -1,0 +1,3123 @@
+{
+"fecha": "2026-12-15",
+"hora": "16:50",
+"google": {
+"ES": {
+"geo": "ES",
+"url": "https://trends.google.com/trending/rss?geo=ES",
+"ok": true,
+"items": [
+{
+"t": "fraude bancario",
+"trafico": "200+",
+"fecha": "2026-12-15T16:40+01:00",
+"noticias": [
+{
+"t": "El Parlamento Europeo da luz verde a una nueva normativa para dar protección extra ante el fraude bancario",
+"u": "https://elpais.com/economia/2026-12-15/el-parlamento-europeo-da-luz-verde-a-una-nueva-normativa-para-dar-proteccion-extra-ante-el-fraude-bancario.html",
+"s": "EL PAÍS"
+},
+{
+"t": "La UE endurece el control de servicios de pago contra estafas, comisiones ocultas y robo de datos",
+"u": "https://forbes.es/ultima-hora/1089557/la-ue-endurece-el-control-de-servicios-de-pago-contra-estafas-comisiones-ocultas-y-robo-de-datos/",
+"s": "Forbes España"
+},
+{
+"t": "La UE refuerza las obligaciones de los servicios de pago frente al fraude y los cargos ocultos",
+"u": "https://www.democrata.es/economia/la-ue-refuerza-las-obligaciones-de-los-servicios-de-pago-frente-al-fraude-y-los-cargos-ocultos/",
+"s": "Demócrata"
+}
+],
+"n": 200
+},
+{
+"t": "manicura",
+"trafico": "200+",
+"fecha": "2026-12-15T16:40+01:00",
+"noticias": [
+{
+"t": "Las uñas de Meghan Markle y Emily Blunt son la nueva manicura de moda de 2027 que será tendencia el próximo año y estiliza las manos",
+"u": "https://www.telva.com/belleza/maquillaje/2026/12/15/6b210dea02136eb3778b458e.html",
+"s": "Telva"
+},
+{
+"t": "Las uñas más elegantes para enero 2027: 7 diseños en tendencia que serán la mejor inspiración para comenzar e",
+"u": "https://www.vanidades.com/belleza/las-unas-mas-elegantes-para-enero-2027-7-disenos-en-tendencia-que-seran-la-mejor-inspiracion-para-comenzar-el-ano",
+"s": "Vanidades"
+},
+{
+"t": "Los 5 colores de uñas que más favorecen a las manos bronceadas este verano 2027",
+"u": "https://marieclaire.perfil.com/noticias/belleza/los-5-colores-de-unas-que-mas-favorecen-a-las-manos-bronceadas-este-verano-2027.phtml",
+"s": "Perfil"
+}
+],
+"n": 200
+},
+{
+"t": "amnistia",
+"trafico": "200+",
+"fecha": "2026-12-15T16:20+01:00",
+"noticias": [
+{
+"t": "El TC pone punto y final a la amnistía al rechazar los recursos pendientes de Puigdemont, Puig y Comín",
+"u": "https://www.elperiodico.com/es/politica/20261215/tc-pone-punto-final-amnistia-recursos-puigdemont-137507485",
+"s": "El Periódico"
+},
+{
+"t": "El Tribunal Constitucional pone punto y final a la amnistía al rechazar los recursos de Puigdemont, Puig y Comín",
+"u": "https://efe.com/espana/2026-12-15/constitucional-amnistia-puigdemont-puig-comin/",
+"s": "EFE - Agencia de noticias"
+},
+{
+"t": "El Constitucional cierra los recursos pendientes de Puigdemont, Puig y Comín tras la aplicación de la amnistía",
+"u": "https://www.diariodesantiago.es/espana/el-constitucional-cierra-los-recursos-pendientes-de-puigdemont-puig-y-comin-tras-la-aplicacion-de-la-amnistia/",
+"s": "Diario de Santiago"
+}
+],
+"n": 200
+},
+{
+"t": "turquía",
+"trafico": "200+",
+"fecha": "2026-12-15T16:20+01:00",
+"noticias": [
+{
+"t": "Trump anuncia que Turquía ha aceptado deshacerse de los misiles rusos que adquirió hace una década",
+"u": "https://elpais.com/internacional/2026-12-15/trump-anuncia-que-turquia-ha-aceptado-deshacerse-de-los-misiles-rusos-que-adquirio-hace-una-decada.html",
+"s": "EL PAÍS"
+},
+{
+"t": "Trump afirma que se abre la posibilidad de que EEUU venda cazas F-35 a Turquía",
+"u": "https://www.swissinfo.ch/spa/trump-afirma-que-se-abre-la-posibilidad-de-que-eeuu-venda-cazas-f-35-a-turqu%C3%ADa/92545362",
+"s": "SWI swissinfo.ch"
+},
+{
+"t": "Tras años de tensiones con EE.UU., Turquía se acerca a un acuerdo con Rusia para vender sus problemáticos sistemas rusos S-400",
+"u": "https://www.zona-militar.com/2026/12/14/tras-anos-de-tensiones-con-ee-uu-turquia-se-acerca-a-un-acuerdo-con-rusia-para-vender-sus-problematicos-sistemas-rusos-s-400/",
+"s": "Zona Militar"
+}
+],
+"n": 200
+},
+{
+"t": "juicio",
+"trafico": "500+",
+"fecha": "2026-12-15T16:10+01:00",
+"noticias": [
+{
+"t": "El acusado de ofrecer a su pareja “dormida” para que la violasen grabó los hechos sin conocimiento del otro procesado",
+"u": "https://www.lavanguardia.com/local/paisvasco/20261215/11709160/acusado-ofrecer-pareja-dormida-violasen-grabo-hechos-conocimiento-procesado.html",
+"s": "La Vanguardia"
+},
+{
+"t": "La Fiscalía rebaja las peticiones de penas para los acusados del llamado \"caso Pelicot\" de Lasarte",
+"u": "https://www.rtve.es/noticias/20261215/fiscalia-rebaja-peticiones-penas-acusados-llamado-caso-pelicot-lasarte/17358241.shtml",
+"s": "RTVE.es"
+},
+{
+"t": "Los testigos corroboran la denuncia de la mujer ofrecida en internet por su pareja en Lasarte",
+"u": "https://www.naiz.eus/eu/info/noticia/20261214/los-testigos-corroboran-la-denuncia-de-la-mujer-ofrecida-en-internet-por-su-pareja-en-lasarte",
+"s": "naiz:"
+}
+],
+"n": 500
+},
+{
+"t": "armada",
+"trafico": "5000+",
+"fecha": "2026-12-15T16:00+01:00",
+"noticias": [
+{
+"t": "Nuevo mensaje a Marruecos: el Jefe de Estado Mayor de la Armada visita Ceuta y Melilla en un barco de guerra",
+"u": "https://www.elmundo.es/espana/2026/12/15/6b2141e1e4d4d8152b8b45b2.html",
+"s": "El Mundo"
+},
+{
+"t": "El jefe de la Armada visita Ceuta y Melilla para seguir de cerca el trabajo de las unidades en el norte de África",
+"u": "https://www.libertaddigital.com/defensa/2026-12-15/el-jefe-de-la-armada-visita-ceuta-y-melilla-para-seguir-de-cerca-el-trabajo-de-las-unidades-en-el-norte-de-africa-7505843/",
+"s": "Libertad Digital"
+},
+{
+"t": "Así abandona la fragata Álvaro de Bazán las aguas de Ceuta",
+"u": "https://elfarodeceuta.es/actualidad/ejercito/asi-abandona-fragata-alvaro-de-bazan-aguas-ceuta/",
+"s": "El Faro de Ceuta"
+}
+],
+"n": 5000
+},
+{
+"t": "juan y medio",
+"trafico": "200+",
+"fecha": "2026-12-15T16:00+01:00",
+"noticias": [
+{
+"t": "La historia de superación de Juan y Medio, el héroe de los niños que nunca llegó a ser padre: \"Falta esa parte de ti que se queda en el mundo cuando tú no estés\"",
+"u": "https://www.lecturas.com/actualidad/juan-y-medio-presentador-que-ha-acompanado-a-generaciones-ninos-y-que-hablo-paternidad-que-no-llego-a-vivir_202642",
+"s": "Lecturas"
+},
+{
+"t": "“La tarde, aquí y ahora” celebra el cumpleaños de Juan y Medio y recibe un reconocimiento en Antequera",
+"u": "https://www.canalsur.es/rtva/comunicacion/tarde-ahora-celebra-cumpleanos-juan_1_1461445.html",
+"s": "Canal Sur"
+}
+],
+"n": 200
+},
+{
+"t": "remigración",
+"trafico": "500+",
+"fecha": "2026-12-15T16:00+01:00",
+"noticias": [
+{
+"t": "Última hora de la actualidad política, en directo | El Gobierno tacha de “abominable” la “remigración” que defiende Vox: “Es limpieza étnica”",
+"u": "https://elpais.com/espana/2026-12-15/ultima-hora-de-la-actualidad-politica-en-directo.html",
+"s": "EL PAÍS"
+},
+{
+"t": "Última hora de la actualidad política, en directo: negociación PP-Vox, posibles ministros de Feijóo...",
+"u": "https://as.com/actualidad/politica/ultima-hora-de-la-actualidad-politica-en-directo-negociacion-pp-vox-posibles-ministros-de-feijoo-f202612-d/",
+"s": "Diario AS"
+},
+{
+"t": "Feijóo encaja la \"remigración\" para atar a Abascal a la coalición pero Vox también exige el \"retorno de los que vivan de subsidios\"",
+"u": "https://www.elmundo.es/espana/2026/12/14/6b2054ccfc6c83a10b8b45a5.html",
+"s": "El Mundo"
+}
+],
+"n": 500
+},
+{
+"t": "sverre magnus de noruega",
+"trafico": "500+",
+"fecha": "2026-12-15T15:50+01:00",
+"noticias": [
+{
+"t": "Sverre de Noruega vuelve a casa por Navidad: la doble cita oficial con la que el hijo de Haakon VIII estrena sus 21 años en una realeza bajo mínimos",
+"u": "https://www.hola.com/realeza/casa_noruega/20261215941033/sverre-noruega-vuelve-por-navidad-doble-cita-oficial/",
+"s": "HOLA"
+},
+{
+"t": "Ingrid Alexandra y Sverre Magnus asumen un compromiso del rey Haakon tras su baja de última hora por \"riesgo de contagio\"",
+"u": "https://www.vanitatis.elconfidencial.com/casas-reales/2026-12-15/ingrid-alexandra-sverre-magnus-noruega-cambio-agenda-haakon-baja-enfermedad_4484882/",
+"s": "Vanitatis"
+},
+{
+"t": "Sverre Magnus vuelve a casa por Navidad y reaparecerá en dos actos junto a su padre Haakon de Noruega e Ingrid Alexandra",
+"u": "https://www.elespanol.com/corazon/casas-reales/20261214/sverre-magnus-vuelve-casa-navidad-reaparecera-actos-junto-padre-haakon-noruega-ingrid-alexandra/1003744493526_0.html",
+"s": "El Español"
+}
+],
+"n": 500
+},
+{
+"t": "agüimes",
+"trafico": "200+",
+"fecha": "2026-12-15T15:50+01:00",
+"noticias": [
+{
+"t": "Fallece Isabel Tarajano, una de las gemelas casi centenarias de Agüimes",
+"u": "https://www.canarias7.es/canarias/gran-canaria/fallece-isabel-tarajano-gemelas-centenarias-aguimes-20261215125159-nt.html",
+"s": "Canarias7"
+},
+{
+"t": "Una ofrenda floral y una jornada homenajean el legado de Catalina Fernández Guanarteme.",
+"u": "https://aguimes.es/una-ofrenda-floral-y-una-jornada-homenajean-el-legado-de-catalina-fernandez-guanarteme/",
+"s": "Aguimes.es"
+},
+{
+"t": "Agüimes reivindica el legado histórico de Catalina Fernández Guanarteme",
+"u": "https://returcan.com/aguimes-reivindica-el-legado-historico-de-catalina-fernandez-guanarteme/",
+"s": "RETURCAN"
+}
+],
+"n": 200
+}
+]
+},
+"US": {
+"geo": "US",
+"url": "https://trends.google.com/trending/rss?geo=US",
+"ok": true,
+"items": [
+{
+"t": "superdrag",
+"trafico": "500+",
+"fecha": "2026-12-15T16:20+01:00",
+"noticias": [
+{
+"t": "Superdrag Split With Founding Drummer Don Coffey Jr.",
+"u": "https://stereogum.com/2540742/superdrag-split-with-founding-drummer-don-coffey-jr/news",
+"s": "Stereogum"
+},
+{
+"t": "90s Alt-Rock Drummer Involuntarily Exits Band He Co-Founded Over Reported 'Scary' Health Crisis",
+"u": "https://www.vice.com/en/article/90s-alt-rock-drummer-involuntarily-exits-band-he-co-founded-over-reported-scary-health-crisis/",
+"s": "VICE"
+},
+{
+"t": "90s Alt-Rock Drummer Involuntarily Exits Band He Co-Founded Over Reported ‘Scary’ Health Crisis",
+"u": "https://www.newsbreak.com/vice-512785/5070417070533-90s-alt-rock-drummer-involuntarily-exits-band-he-co-founded-over-reported-scary-health-crisis",
+"s": "NewsBreak: Local News & Alerts"
+}
+],
+"n": 500
+},
+{
+"t": "uber stock",
+"trafico": "200+",
+"fecha": "2026-12-15T16:20+01:00",
+"noticias": [
+{
+"t": "Investors Heavily Search Uber Technologies, Inc. (UBER): Here is What You Need to Know",
+"u": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-uber-technologies-130010124.html",
+"s": "Yahoo Finance"
+},
+{
+"t": "Is Uber Stock A Buy Now, Cheap On Cash?",
+"u": "https://www.trefis.com/stock/uber/articles/634473/is-uber-stock-a-buy-now-cheap-on-cash/2026-12-14",
+"s": "Trefis"
+},
+{
+"t": "Can Uber’s Cash Lift Its Stock 50%?",
+"u": "https://www.trefis.com/stock/uber/articles/632375/can-uber-s-cash-lift-its-stock-50/2026-12-09",
+"s": "Trefis"
+}
+],
+"n": 200
+},
+{
+"t": "canada",
+"trafico": "200+",
+"fecha": "2026-12-15T16:10+01:00",
+"noticias": [
+{
+"t": "Brazil, Canada, Mexico to Form Group to Counter Trump Influence",
+"u": "https://finance.yahoo.com/economy/policy/articles/brazil-canada-mexico-form-group-131427959.html",
+"s": "Yahoo Finance"
+},
+{
+"t": "Why is Lula meeting Xi, Carney and Sheinbaum at Trump’s G20?",
+"u": "https://www.aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20",
+"s": "Al Jazeera"
+},
+{
+"t": "Watch Brazil, Canada, Mexico to Form Group to Counter Trump Influence",
+"u": "https://www.bloomberg.com/news/videos/2026-12-15/brazil-canada-mexico-to-form-group-to-counter-trump-video",
+"s": "Bloomberg"
+}
+],
+"n": 200
+},
+{
+"t": "2027 footwear predictions amal clooney",
+"trafico": "200+",
+"fecha": "2026-12-15T15:40+01:00",
+"noticias": [
+{
+"t": "Amal Clooney is already wearing the shoes that will be everywhere in 2027",
+"u": "https://vogueadria.com/amal-clooney-shoes/",
+"s": "Vogue Adria"
+},
+{
+"t": "Amal Clooney Embraces Two-Toned Trend in Lanvin Slingbacks While Receiving the ‘Peace & Education’ Award with George Clooney",
+"u": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/amal-clooney-embraces-two-toned-183620479.html",
+"s": "Yahoo"
+},
+{
+"t": "Amal Clooney Wears Lanvin Two Tone Slingbacks in Rome",
+"u": "https://cwibc.co.id/en/amal-clooney-lanvin-slingbacks-rome",
+"s": "cwibc.co.id"
+}
+],
+"n": 200
+},
+{
+"t": "al-hazem vs al qadsiah",
+"trafico": "2000+",
+"fecha": "2026-12-15T15:20+01:00",
+"noticias": [
+{
+"t": "Al Hazem vs Al Qadsiah: Saudi Pro League stats & head-to-head",
+"u": "https://www.bbc.com/sport/football/live/cwzr5x03d8n7t",
+"s": "BBC"
+},
+{
+"t": "Al Hazem vs Al-Qadisiya goals prediction: about 3.2 goals expected",
+"u": "https://m.dongqiudi.com/en/news/412127",
+"s": "懂球帝"
+},
+{
+"t": "Al Hazem vs Al Qadsiah Preview & Prediction",
+"u": "https://www.thestatszone.com/al-hazem-vs-al-qadsiah-preview-prediction-250805",
+"s": "The Stats Zone"
+}
+],
+"n": 2000
+},
+{
+"t": "us housing market mortgage rates",
+"trafico": "2000+",
+"fecha": "2026-12-15T15:20+01:00",
+"noticias": [
+{
+"t": "‘2027 is going to be worse than 2026’: America’s housing market shows few signs of relief",
+"u": "https://www.cnn.com/2026/12/14/economy/housing-market-2027",
+"s": "CNN"
+},
+{
+"t": "A Housing Recession Is Taking Hold Across the US, Hurting Both Buyers and Sellers",
+"u": "https://www.bloomberg.com/news/features/2026-12-14/high-mortgage-rates-puts-us-homebuyers-sellers-under-pressure",
+"s": "Bloomberg"
+},
+{
+"t": "A housing recession is taking hold, hurting both buyers and sellers",
+"u": "https://www.seattletimes.com/business/a-housing-recession-is-taking-hold-hurting-both-buyers-and-sellers/",
+"s": "The Seattle Times"
+}
+],
+"n": 2000
+},
+{
+"t": "world chess",
+"trafico": "2000+",
+"fecha": "2026-12-15T15:20+01:00",
+"noticias": [
+{
+"t": "Javokhir Sindarov Is the 21-Year-Old Who Rewrote the Book on Becoming World Chess Champion",
+"u": "https://www.wsj.com/sports/chess-world-champion-sindarov-gukesh-a2e2108e",
+"s": "WSJ"
+},
+{
+"t": "Uzbekistan’s Sindarov beats India’s Gukesh to become chess world champion",
+"u": "https://edition.cnn.com/2026/12/10/sport/chess-world-championship-winner-sindarov-intl-hnk-spt",
+"s": "CNN"
+},
+{
+"t": "Javokhir Sindarov, world chess champion: ‘I want to be like Carlsen, enjoying chess and life’",
+"u": "https://english.elpais.com/sports/2026-12-14/javokhir-sindarov-world-chess-champion-i-want-to-be-like-carlsen-enjoying-chess-and-life.html",
+"s": "EL PAÍS English"
+}
+],
+"n": 2000
+},
+{
+"t": "colin farrell",
+"trafico": "500+",
+"fecha": "2026-12-15T15:20+01:00",
+"noticias": [
+{
+"t": "Colin Farrell to Star in Prime Video’s A24 Adaptation of Hit Novel ‘We Begin at the End’ (EXCLUSIVE)",
+"u": "https://variety.com/2026/tv/news/colin-farrell-prime-video-we-begin-at-the-end-adaptation-1236971066/",
+"s": "Variety"
+},
+{
+"t": "Colin Farrell To Headline ‘We Begin At The End’ Drama Series At Prime Video",
+"u": "https://deadline.com/2026/12/colin-farrell-we-begin-at-the-end-drama-series-prime-video-1237247016/",
+"s": "Deadline"
+},
+{
+"t": "‘The Lincoln Lawyer’ Creator Officially Leaves Netflix Series Behind for New Prime Video Adaptation",
+"u": "https://collider.com/the-lincoln-lawyer-creator-officially-leaves-netflix-series-behind-for-new-prime-video-adaptation/",
+"s": "Collider"
+}
+],
+"n": 500
+},
+{
+"t": "las vegas raiders football",
+"trafico": "500+",
+"fecha": "2026-12-15T15:10+01:00",
+"noticias": [
+{
+"t": "Bills 40-37 Packers (Dec 13, 2026) Final Score",
+"u": "https://www.espn.com/nfl/game/_/gameId/401873122/bills-packers",
+"s": "ESPN"
+},
+{
+"t": "Broncos vs. Raiders Bold Predictions: Pat Bryant Breakout, Brock Bowers Rebound",
+"u": "https://sports.yahoo.com/general/videos/broncos-vs-raiders-bold-predictions-150544480.html",
+"s": "Yahoo Sports"
+},
+{
+"t": "Broncos vs Raiders picks, predictions, odds for NFL Week 15 Sunday",
+"u": "https://www.azcentral.com/story/sports/nfl/2026/12/14/denver-broncos-las-vegas-raiders-picks-predictions-odds-nfl-week-15/90759672007/",
+"s": "azcentral.com and The Arizona Republic"
+}
+],
+"n": 500
+},
+{
+"t": "palworld side by side update",
+"trafico": "5000+",
+"fecha": "2026-12-15T15:00+01:00",
+"noticias": [
+{
+"t": "Recruit Tower Bosses in Palworld 1.1, Coming Tomorrow, Along With Epic Games Store Launch",
+"u": "https://www.mmorpg.com/news/recruit-tower-bosses-in-palworld-11-coming-tomorrow-along-with-epic-games-store-launch-2000139494",
+"s": "MMORPG.com"
+},
+{
+"t": "Palworld’s Side by Side update adds extreme difficulty, new items, base updates, and tower boss companions",
+"u": "https://massivelyop.com/2026/12/15/palworlds-side-by-side-update-adds-extreme-difficulty-new-items-base-updates-and-tower-boss-companions/",
+"s": "Massively Overpowered"
+},
+{
+"t": "The brilliant 'Pokémon with guns' game Palworld is completely free to play for a limited time",
+"u": "https://www.polygon.com/palworld-free-weekend-steam-december-2026/",
+"s": "Polygon.com"
+}
+],
+"n": 5000
+}
+]
+},
+"GB": {
+"geo": "GB",
+"url": "https://trends.google.com/trending/rss?geo=GB",
+"ok": true,
+"items": [
+{
+"t": "tom sykes darts",
+"trafico": "500+",
+"fecha": "2026-12-15T16:20+01:00",
+"noticias": [
+{
+"t": "Ryan Searle plays in World Darts Championship this afternoon",
+"u": "https://www.wellington-today.co.uk/sport/darts/london-somerset-wellington-darts-981067",
+"s": "Wellington Weekly News"
+},
+{
+"t": "Castleford Tigers fan Tom Sykes admits 'weird feeling' ahead of World Darts Championship debut v Ryan Searle",
+"u": "https://www.yorkshireeveningpost.co.uk/sport/rugby-league/castleford-tigers-fan-tom-sykes-admits-weird-feeling-ahead-of-world-darts-championship-debut-v-ryan-searle-9504638",
+"s": "Yorkshire Evening Post"
+},
+{
+"t": "PDC World Championship: Ryan Searle vs Tom Sykes",
+"u": "https://decrypt.co/predict/pdc-world-championship-ryan-searle-vs-tom-sykes--pxdti",
+"s": "Decrypt"
+}
+],
+"n": 500
+},
+{
+"t": "landlords",
+"trafico": "200+",
+"fecha": "2026-12-15T16:20+01:00",
+"noticias": [
+{
+"t": "New Property Register guide launched as study finds gaps in landlord records",
+"u": "https://www.landlordzone.co.uk/news/new-property-register-guide-launched-as-study-finds-gaps-in-landlord-records",
+"s": "LandlordZONE"
+},
+{
+"t": "Landlords must sign up to government database starting from today - and face £7,000 fines if they don't",
+"u": "https://www.thisismoney.co.uk/money/buytolet/article-16367855/Landlords-sign-government-database-starting-today-face-7-000-fines-dont.html",
+"s": "This is Money"
+},
+{
+"t": "PRS Database launches today amid warnings it will widen divide in rental sector",
+"u": "https://www.property118.com/prs-database-launches-today-amid-warnings-it-will-widen-divide-in-rental-sector/",
+"s": "Property118"
+}
+],
+"n": 200
+},
+{
+"t": "ryan searle",
+"trafico": "10000+",
+"fecha": "2026-12-15T16:20+01:00",
+"noticias": [
+{
+"t": "Michael Smith delivers vintage darts display to set up PDC worlds clash with Anderson",
+"u": "https://www.theguardian.com/sport/2026/dec/14/pdc-world-darts-michael-smith-rob-cross-muramatsu",
+"s": "The Guardian"
+},
+{
+"t": "World Darts Championship results: Michael Smith and Rob Cross through to second round",
+"u": "https://www.bbc.co.uk/sport/darts/articles/c6lywe7e012po",
+"s": "BBC"
+},
+{
+"t": "World Darts Championship: Michael Smith rolls back the years to ease past Brody Klinge",
+"u": "https://www.espn.co.uk/darts/story/_/id/50783829/world-darts-championship-michael-smith",
+"s": "ESPN"
+}
+],
+"n": 10000
+},
+{
+"t": "portsmouth ferry port migrants concealed",
+"trafico": "500+",
+"fecha": "2026-12-15T16:20+01:00",
+"noticias": [
+{
+"t": "Migrants caught hiding under cabbages",
+"u": "https://www.telegraph.co.uk/news/2026/12/15/migrants-caught-portsmouth-ferry-port-hiding-under-cabbages/",
+"s": "The Telegraph"
+},
+{
+"t": "Two arrested after 20 migrants found in vans at ferry port",
+"u": "https://www.dailyecho.co.uk/news/26819097.two-arrested-20-migrants-found-vans-portsmouth-port/",
+"s": "Daily Echo"
+},
+{
+"t": "Chaos as 20 migrants found sneaking into UK in back of vans in major UK city",
+"u": "https://www.express.co.uk/news/uk/2274339/chaos-20-migrants-sneaking-into-UK-back-of-vans",
+"s": "Daily Express"
+}
+],
+"n": 500
+},
+{
+"t": "jamaal lascelles",
+"trafico": "100+",
+"fecha": "2026-12-15T16:20+01:00",
+"noticias": [
+{
+"t": "Latest. Jamaal Lascelles announces retirement",
+"u": "https://www.newcastleunited.com/en/news/jamaal-lascelles-announces-retirement",
+"s": "Newcastle United"
+},
+{
+"t": "Ex-Newcastle captain Jamaal Lascelles retires at 33 and instantly lands new job",
+"u": "https://www.thesun.co.uk/sport/41395717/newcastle-captain-jamaal-lascelles-retires-33-new-job/",
+"s": "The Sun"
+},
+{
+"t": "Jamaal Lascelles has now announced retirement from playing to take up new role",
+"u": "https://www.themag.co.uk/2026/12/jamaal-lascelles-newcastle-united-retirement/",
+"s": "The Mag"
+}
+],
+"n": 100
+},
+{
+"t": "leading candidate replace fred vasseur",
+"trafico": "2000+",
+"fecha": "2026-12-15T16:10+01:00",
+"noticias": [
+{
+"t": "Lewis Hamilton releases statement following Fred Vasseur's departure as Ferrari team principal",
+"u": "https://www.skysports.com/f1/news/13624093/lewis-hamilton-releases-statement-following-fred-vasseurs-departure-as-ferrari-team-principal",
+"s": "Sky Sports"
+},
+{
+"t": "‘Sharing this chapter has meant a lot’ – Hamilton shares heartfelt reaction as Vasseur leaves Ferrari",
+"u": "https://www.formula1.com/en/latest/article/sharing-this-chapter-has-meant-a-lot-hamilton-shares-heartfelt-reaction-as-vasseur-leaves-ferrari.2dPD1GIhromY2zogaUtYtJ",
+"s": "Formula 1"
+},
+{
+"t": "Ferrari need new direction after Vasseur exit but the way ahead is far from clear",
+"u": "https://www.theguardian.com/sport/2026/dec/15/ferrari-need-new-direction-fred-vasseur-exit-lewis-hamilton-charles-leclerc-formula-one-f1",
+"s": "The Guardian"
+}
+],
+"n": 2000
+},
+{
+"t": "2027 footwear predictions amal clooney",
+"trafico": "100+",
+"fecha": "2026-12-15T16:00+01:00",
+"noticias": [
+{
+"t": "Amal Clooney is already wearing the shoes that will be everywhere in 2027",
+"u": "https://vogueadria.com/amal-clooney-shoes/",
+"s": "Vogue Adria"
+},
+{
+"t": "Amal Clooney Wears Two-Toned Lanvin Heels In Rome With George Clooney",
+"u": "https://wwd.com/footwear-news/shoe-trends/amal-clooney-lanvin-serenade-slingbacks-george-clooney-rome-1239493331/",
+"s": "WWD"
+},
+{
+"t": "2027 Footwear Predictions: Amal Clooney Makes the Case for Two-Tone Slingbacks",
+"u": "https://aktualita.co/en/culture-lifestyle/2027-footwear-predictions-amal-clooney-slingbacks",
+"s": "Aktualita.co"
+}
+],
+"n": 100
+},
+{
+"t": "al-hazem vs al qadsiah",
+"trafico": "200+",
+"fecha": "2026-12-15T15:50+01:00",
+"noticias": [
+{
+"t": "Al Hazem vs Al Qadsiah: Saudi Pro League stats & head-to-head",
+"u": "https://www.bbc.co.uk/sport/football/live/cwzr5x03d8n7t",
+"s": "BBC"
+},
+{
+"t": "Al Hazem vs Al-Qadisiya goals prediction: about 3.2 goals expected",
+"u": "https://m.dongqiudi.com/en/news/412127",
+"s": "懂球帝"
+},
+{
+"t": "Al Hazem - Al Qadsiah Live - Saudi Arabian Premier League: Football Scores & Highlights - 15/12/2026",
+"u": "https://www.tntsports.co.uk/football/saudi-arabian-premier-league/2026-2027/al-hazem-al-qadsiah_mtc21923719/live.shtml",
+"s": "TNT Sports"
+}
+],
+"n": 200
+},
+{
+"t": "kevin o'leary",
+"trafico": "200+",
+"fecha": "2026-12-15T15:40+01:00",
+"noticias": [
+{
+"t": "Kevin O'Leary tells Americans earning $140,000 to expect a two-bedroom home, not a 3,500-square-foot one",
+"u": "https://fortune.com/2026/12/15/kevin-oleary-americans-smaller-homes-mortgage-rates-ai/",
+"s": "Fortune"
+},
+{
+"t": "How much house can you afford on $140,000 at 7% mortgage rates? The math behind O'Leary's advice",
+"u": "https://www.nacionale.com/en/articles/how-much-house-can-you-afford-on-140000-salary-7-percent-mortgage-rates",
+"s": "Nacionale"
+},
+{
+"t": "Mr. Wonderful: AI kill switch could kill the American Dream",
+"u": "https://www.newsnationnow.com/prime/mr-wonderful-ai-kill-switch-could-kill-the-american-dream/",
+"s": "NewsNation"
+}
+],
+"n": 200
+},
+{
+"t": "eastenders denise fox alternative reality",
+"trafico": "500+",
+"fecha": "2026-12-15T15:40+01:00",
+"noticias": [
+{
+"t": "EastEnders airs tragic alternative reality for Denise Fox and shock unannounced return in early BBC iPlayer release",
+"u": "https://www.radiotimes.com/tv/soaps/eastenders/eastenders-tragic-alternative-reality-denise-fox-unannounced-return-teddy-mitchell-bbc-iplayer-newsupdate/",
+"s": "Radio Times"
+},
+{
+"t": "EastEnders airs two returns for Denise and Ravi episode in early iPlayer release",
+"u": "https://www.digitalspy.com/soaps/eastenders/a74702159/eastenders-spoilers-two-returns-denise-ravi-episode-iplayer/",
+"s": "Digital Spy"
+},
+{
+"t": "Two EastEnders returns confirmed as stars unexpectedly reprise roles",
+"u": "https://metro.co.uk/2026/12/15/two-eastenders-returns-confirmed-stars-unexpectedly-reprise-roles-29850344/",
+"s": "Metro.co.uk"
+}
+],
+"n": 500
+}
+]
+},
+"FR": {
+"geo": "FR",
+"url": "https://trends.google.com/trending/rss?geo=FR",
+"ok": true,
+"items": [
+{
+"t": "vianex market",
+"trafico": "200+",
+"fecha": "2026-12-15T16:40+01:00",
+"noticias": [
+{
+"t": "Incendie : un supermarché détruit et des magasins fermés",
+"u": "https://www.tf1.fr/tf1/jt-13h/videos/incendie-un-supermarche-detruit-et-des-magasins-fermes_xt-20261214-7346.html",
+"s": "TF1+"
+},
+{
+"t": "Nord-Pas-de-Calais : un supermarché détruit par un incendie, 29 personnes au chômage technique",
+"u": "https://www.nordlittoral.fr/306886/article/2026-12-14/nord-pas-de-calais-un-supermarche-detruit-par-un-incendie-29-personnes-au",
+"s": "Nord Littoral"
+},
+{
+"t": "️ Des commerçants fortement touchés par l'incendie d'un supermarché voisin à Liévin",
+"u": "https://www.lavoixdunord.fr/videos/artois/des-commerants-fortement-touches-par-lincendie-dun-supermarche-voisin-a-lievin?param01=3fll83u¶m02=01499695¶m03=6",
+"s": "La Voix du Nord"
+}
+],
+"n": 200
+},
+{
+"t": "final four",
+"trafico": "200+",
+"fecha": "2026-12-15T16:40+01:00",
+"noticias": [
+{
+"t": "“CO’Met est vraiment un très bel outil” : Orléans pourrait accueillir le final four de la Betclic Élite en 2028",
+"u": "https://www.larep.fr/orleans-45000/sports/comet-est-vraiment-un-tres-bel-outil-orleans-pourrait-accueillir-le-final-four-de-la-betclic-elite-en-2028_15109926/",
+"s": "La République du Centre"
+},
+{
+"t": "Un Final Four de la Betclic Elite en 2028 à Paris ou Orléans",
+"u": "https://www.basketeurope.com/un-final-four-de-la-betclic-elite-en-2028-a-paris-ou-orleans/",
+"s": "BasketEurope.com"
+},
+{
+"t": "Un Final Four à partir de la saison prochaine",
+"u": "https://www.eurosport.fr/basketball/betclic-elite/2026-2027/basket-betclic-elite-le-championnat-de-france-adopte-le-final-four-a-partir-de-la-saison-2027-2028_sto23364029/story.shtml",
+"s": "Eurosport"
+}
+],
+"n": 200
+},
+{
+"t": "vente sfr",
+"trafico": "2000+",
+"fecha": "2026-12-15T16:30+01:00",
+"noticias": [
+{
+"t": "Vente de SFR : les syndicats de l’opérateur donnent leur feu vert aux repreneurs Bouygues Telecom, Free et Orange",
+"u": "https://www.lefigaro.fr/secteur/high-tech/vente-de-sfr-les-syndicats-de-l-operateur-donnent-leur-feu-vert-aux-repreneurs-bouygues-telecom-free-et-orange-20261215",
+"s": "Le Figaro"
+},
+{
+"t": "Thomas Reynaud (DG d'Iliad) : \"Il n'est pas question que cette opération de rachat de SFR se traduise par une",
+"u": "https://www.boursorama.com/videos/actualites/thomas-reynaud-dg-d-iliad-il-n-est-pas-question-que-cette-operation-de-rachat-de-sfr-se-traduise-par-une-envolee-des-prix-8b797e7cb8aeb9c6447dfff6cf4455ec",
+"s": "Boursorama"
+},
+{
+"t": "Le rachat de SFR par Orange, Bouygues Telecom et Free pourrait voir son calendrier s'étirer",
+"u": "https://investir.lesechos.fr/conseils-boursiers/conseils-actions/le-rachat-de-sfr-par-orange-bouygues-telecom-et-free-pourrait-voir-son-calendrier-setirer-2267064",
+"s": "Les Echos"
+}
+],
+"n": 2000
+},
+{
+"t": "el cordobes",
+"trafico": "200+",
+"fecha": "2026-12-15T16:30+01:00",
+"noticias": [
+{
+"t": "Manuel Díaz, 'El Cordobés', y Virginia Troconis nos desvelan su próximo reto deportivo en familia: \"Es una máquina infernal\"",
+"u": "https://www.hola.com/actualidad/20261214940855/manuel-diaz-el-cordobes-virginia-troconis-nos-desvelan-reto-deportivo-familia-maquina-infernal/",
+"s": "HOLA"
+},
+{
+"t": "Manuel Díaz, 'El Cordobés', y Virginia Troconis, sobre el fuerte vínculo de sus hijos: \"Quedan en Madrid y han ido de viaje los tres\"",
+"u": "https://www.hola.com/actualidad/20261213940208/manuel-diaz-el-cordobes-virginia-troconis-vinculo-tres-hijos-quedan-madrid-han-ido-viaje/",
+"s": "HOLA"
+},
+{
+"t": "El espejo del alma: Virginia Troconis, 25 años contrarreloj",
+"u": "https://www.larazon.es/gente/famosos/espejo-alma-virginia-troconis-25-anos-contrarreloj_202612126b1cb980086add055fe99c4d.html",
+"s": "La Razón"
+}
+],
+"n": 200
+},
+{
+"t": "star trek",
+"trafico": "100+",
+"fecha": "2026-12-15T16:30+01:00",
+"noticias": [
+{
+"t": "‘Star Trek’s Next Frontier: New Series For HBO – The Dish",
+"u": "https://deadline.com/2026/12/star-trek-series-hbo-development-1237248859/",
+"s": "Deadline"
+},
+{
+"t": "‘Star Trek’ Boss Alex Kurtzman to Exit CBS Studios Overall Deal at End of 2026",
+"u": "https://variety.com/2026/tv/news/star-trek-alex-kurtzman-exit-cbs-studios-deal-end-2026-1236974074/",
+"s": "Variety"
+},
+{
+"t": "Skydance: Star Trek is HBO Material, and Kurtzman Era Officially Ends",
+"u": "https://trekmovie.com/2026/12/14/paramount-leadership-star-trek-is-hbo-material-and-kurtzman-era-officially-ends/",
+"s": "TrekMovie.com"
+}
+],
+"n": 100
+},
+{
+"t": "sébastien lecornu",
+"trafico": "2000+",
+"fecha": "2026-12-15T16:20+01:00",
+"noticias": [
+{
+"t": "La France insoumise n'a d'\"injonction\" à recevoir de personne sur l'antisémitisme, répond Clémence Guetté à Marine Tondelier",
+"u": "https://www.franceinfo.fr/politique/la-france-insoumise/nous-menons-cette-campagne-sans-avoir-a-recevoir-d-injonction-de-personne-repond-la-deputee-lfi-clemence-guette-apres-l-avertissement-de-marine-tondelier-sur-l-antisemitisme_8329872.html",
+"s": "franceinfo"
+},
+{
+"t": "Jean-Luc Mélenchon répond à Marine Tondelier qui estime qu'il n'a \"plus le droit à l'erreur\" sur la question de l'antisémitisme",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-jean-luc-melenchon-repond-a-marine-tondelier-qui-estime-qu-il-n-a-plus-le-droit-a-l-erreur-sur-la-question-de-l-antisemitisme_VN-202612150520.html",
+"s": "BFM"
+},
+{
+"t": "LFI accueille fraîchement la mise en garde de Tondelier sur l'antisémitisme",
+"u": "https://actu.orange.fr/politique/lfi-accueille-fraichement-la-mise-en-garde-de-tondelier-sur-l-antisemitisme-CNT000002uhedP.html",
+"s": "Orange Actualités"
+}
+],
+"n": 2000
+},
+{
+"t": "salon-de-provence",
+"trafico": "200+",
+"fecha": "2026-12-15T16:20+01:00",
+"noticias": [
+{
+"t": "Un homme se présente avec une fausse ceinture explosive à la Sécu de Salon de Provence",
+"u": "https://www.lefigaro.fr/marseille/un-homme-se-presente-avec-une-fausse-ceinture-explosive-a-la-secu-de-salon-de-provence-20261215",
+"s": "Le Figaro"
+},
+{
+"t": "Un homme interpellé à Salon-de-Provence après avoir menacé de commettre un attentat avec une fausse ceinture explosive",
+"u": "https://www.bfmtv.com/marseille/faits-divers/un-homme-interpelle-a-salon-de-provence-apres-avoir-menace-de-commettre-un-attentat-avec-une-fausse-ceinture-explosive_AN-202612150482.html",
+"s": "BFM"
+},
+{
+"t": "Salon-de-Provence : CPAM évacuée, l’homme à la fausse ceinture explosive en garde à vue",
+"u": "https://stephanelarue.com/salon-de-provence-cpam-evacuee-lhomme-a-la-fausse-ceinture-explosive-en-garde-a-vue/",
+"s": "Stéphane Larue News"
+}
+],
+"n": 200
+},
+{
+"t": "paternité",
+"trafico": "1000+",
+"fecha": "2026-12-15T16:10+01:00",
+"noticias": [
+{
+"t": "Il apprend sa paternité pendant sa période d'essai : l'entreprise le licencie, mais le tribunal la condamne à lui verser 7 500 euros",
+"u": "https://www.lindependant.fr/2026/12/15/il-apprend-sa-paternite-pendant-sa-periode-dessai-lentreprise-le-licencie-mais-le-tribunal-la-condamne-a-lui-verser-7-500-euros-13704331.php",
+"s": "L'Indépendant"
+},
+{
+"t": "Paternité, mensonges et héritages : Rachid el-Daïf sonde les tabous libanais",
+"u": "https://www.lorientlejour.com/article/1557424/paternite-mensonges-et-heritages-rachid-el-daif-sonde-les-tabous-libanais.html",
+"s": "L'Orient-Le Jour"
+}
+],
+"n": 1000
+},
+{
+"t": "démographie",
+"trafico": "200+",
+"fecha": "2026-12-15T16:10+01:00",
+"noticias": [
+{
+"t": "Plus de morts que de naissances, moins de divorces, une natalité qui ne baisse plus aussi vite... L'Ined dresse le bilan démographique de la France en 2025",
+"u": "https://www.franceinfo.fr/societe/plus-de-morts-que-de-naissances-moins-de-divorces-une-baisse-demographique-stagnante-l-ined-dresse-le-bilan-de-l-annee-2025_8330232.html",
+"s": "franceinfo"
+},
+{
+"t": "Démographie : pour la première fois en France, les moins de 20 ans et les plus de 65 ans sont aussi nombreux",
+"u": "https://www.liberation.fr/societe/demographie-pour-la-premiere-fois-en-france-les-moins-de-20-ans-et-les-plus-de-65-ans-sont-aussi-nombreux-20261215_V4SD25P4X5GYTEHKWSNBZVRLO4/",
+"s": "Libération"
+},
+{
+"t": "« On est peut-être à la fin d'un cycle de baisse » de la natalité : les leçons de 80 ans d'une transition démographique historique",
+"u": "https://www.lesechos.fr/economie-france/conjoncture/on-est-peut-etre-a-la-fin-dun-cycle-de-baisse-de-la-natalite-les-lecons-de-80-ans-dune-transition-demographique-historique-2267997",
+"s": "Les Echos"
+}
+],
+"n": 200
+},
+{
+"t": "directeur commercial",
+"trafico": "500+",
+"fecha": "2026-12-15T16:00+01:00",
+"noticias": [
+{
+"t": "De directeur commercial à SDF : après une belle carrière et \"plus de 600 000 euros d’impôts sur le revenu\" payés, Pascal raconte sa descente aux enfers",
+"u": "https://www.midilibre.fr/2026/12/15/de-directeur-commercial-a-sdf-apres-une-belle-carriere-et-plus-de-600-000-euros-dimpots-sur-le-revenu-payes-pascal-raconte-sa-descente-aux-enfers-13704289.php",
+"s": "Midi Libre"
+},
+{
+"t": "TÉMOIGNAGE. Expulsé, handicapé et sans-abri malgré 35 ans de carrière : comment Pascal, 58 ans, un ancien directeur commercial, a fini à la rue",
+"u": "https://www.ladepeche.fr/2026/12/15/temoignage-expulse-handicape-et-sans-abri-malgre-35-ans-de-carriere-comment-pascal-58-ans-un-ancien-directeur-commercial-a-fini-a-la-rue-13699045.php",
+"s": "ladepeche.fr"
+},
+{
+"t": "\"Des familles avec des nourrissons à la rue\" : hébergements d'urgence saturés à Toulouse, une association recherche des habitants pour loger des SDF cet hiver",
+"u": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/des-familles-avec-des-nourrissons-a-la-rue-hebergements-d-urgence-satures-a-toulouse-une-association-recherche-des-habitants-pour-loger-des-sdf-cet-hiver-3462908.html",
+"s": "France 3 Régions"
+}
+],
+"n": 500
+}
+]
+},
+"DE": {
+"geo": "DE",
+"url": "https://trends.google.com/trending/rss?geo=DE",
+"ok": true,
+"items": [
+{
+"t": "einwanderung",
+"trafico": "200+",
+"fecha": "2026-12-15T16:30+01:00",
+"noticias": [
+{
+"t": "Großbritannien senkt Einwanderung auf Rekordtief „Wirtschaftlich hat dieser Rückgang seinen Preis“",
+"u": "https://www.tagesspiegel.de/internationales/grossbritannien-senkt-einwanderung-auf-rekordtief-wirtschaftlich-hat-dieser-ruckgang-seinen-preis-16386924.html",
+"s": "Tagesspiegel"
+},
+{
+"t": "Kushnir übernimmt zusammengelegtes Ministerium für Einwanderung und Diaspora",
+"u": "https://www.juedische-allgemeine.de/israel/kushnir-uebernimmt-zusammengelegtes-ministerium-fuer-einwanderung-und-diaspora/",
+"s": "Jüdische Allgemeine"
+},
+{
+"t": "Neuer Minister für Aliyah und Integration verspricht, die Beziehungen zur jüdischen Diaspora zu stärken und Antisemitismus zu bekämpfen",
+"u": "https://allisraelnews.com/de/neuer-minister-fur-aliyah-und-integration-verspricht-die-beziehungen-zur-judischen-diaspora-zu-starken-und-antisemitismus-zu-bekampfen",
+"s": "All Israel News"
+}
+],
+"n": 200
+},
+{
+"t": "gta vi xbox",
+"trafico": "1000+",
+"fecha": "2026-12-15T16:30+01:00",
+"noticias": [
+{
+"t": "»GTA 6«: Microsoft bestraft Xbox-Spieler wegen »T**s Ass Drug Money«-Achievements",
+"u": "https://www.spiegel.de/netzwelt/games/gta-6-microsoft-bestraft-xbox-spieler-wegen-t-s-ass-drug-money-achievement-a-d7155fb5-451b-4f73-ae4a-a2b80b88ee53",
+"s": "Spiegel"
+},
+{
+"t": "Rockstar Games: Microsoft sperrt Xbox-Spieler für vulgären Erfolg in GTA 6",
+"u": "https://www.golem.de/news/rockstar-games-microsoft-sperrt-xbox-spieler-fuer-vulgaeren-erfolg-in-gta-6-2612-216338.html",
+"s": "Golem.de"
+},
+{
+"t": "Microsoft hebt Xbox-Sperren nach GTA-6-Erfolg auf",
+"u": "https://www.notebookcheck.com/Microsoft-hebt-Xbox-Sperren-nach-GTA-6-Erfolg-auf.1478782.0.html",
+"s": "Notebookcheck"
+}
+],
+"n": 1000
+},
+{
+"t": "al hazm – al qadisiyah",
+"trafico": "100+",
+"fecha": "2026-12-15T16:30+01:00",
+"noticias": [
+{
+"t": "Al Hazem vs Al Qadsiah: Saudi Pro League stats & head-to-head",
+"u": "https://www.bbc.com/sport/football/live/cwzr5x03d8n7t",
+"s": "BBC"
+},
+{
+"t": "Al Hazem vs Al-Qadisiya goals prediction: about 3.2 goals expected",
+"u": "https://m.dongqiudi.com/en/news/412127",
+"s": "懂球帝"
+},
+{
+"t": "Al Hazem vs Al Qadsiah Preview & Prediction",
+"u": "https://www.thestatszone.com/al-hazem-vs-al-qadsiah-preview-prediction-250805",
+"s": "The Stats Zone"
+}
+],
+"n": 100
+},
+{
+"t": "ryan searle",
+"trafico": "100+",
+"fecha": "2026-12-15T16:30+01:00",
+"noticias": [
+{
+"t": "Darts-WM 2027: Ryan Searle leidet an unheilbarer Augenerkrankung - so wurde er trotzdem zum Star",
+"u": "https://ran.joyn.de/sports/darts/darts-wm/darts-wm2027-ryan-searle-leidet-an-unheilbarer-augenerkrankung-so-wurde-er-dennoch-zum-darts-profi-226630",
+"s": "Joyn"
+},
+{
+"t": "„Selbst wenn es nur darum geht, die PDC in eine schwierige Lage zu bringen“ – Ryan Searle peilt den nächsten WM-Coup und eine Einladung zur Premier League an",
+"u": "https://dartsnews.de/pdc/selbst-wenn-es-nur-darum-geht-die-pdc-in-eine-schwierige-lage-zu-bringen-ryan-searle-peilt-den-nachsten-wm-coup-und-eine-einladung-zur-premier-league-an",
+"s": "Dartsnews.de"
+},
+{
+"t": "Ryan begins his World Championship campaign",
+"u": "https://www.aroundwellington.co.uk/ryan-begins-world-championship-campaign/",
+"s": "Around Wellington"
+}
+],
+"n": 100
+},
+{
+"t": "tom sykes",
+"trafico": "100+",
+"fecha": "2026-12-15T16:30+01:00",
+"noticias": [
+{
+"t": "For King Charles, Harry’s betrayal is still raw (and Camilla calls him Boss)",
+"u": "https://www.thetimes.com/uk/royal-family/article/king-charles-really-thinks-by-palace-insiders-bhpqw036f",
+"s": "The Times"
+},
+{
+"t": "Prince Harry Reportedly Met King Charles at Balmoral in October. Now His Christmas Plans Are Making Headlines",
+"u": "https://graziamagazine.com/articles/prince-harry-reportedly-met-king-charles-at-balmoral-in-october-now-his-christmas-plans-are-making-headlines-ga1/",
+"s": "Grazia"
+},
+{
+"t": "Harry and Meghan Expose the King’s Kindness as Weakness",
+"u": "https://www.thedailybeast.com/harry-and-meghan-expose-king-charles-kindness-as-weakness",
+"s": "The Daily Beast"
+}
+],
+"n": 100
+},
+{
+"t": "jürgen klopp",
+"trafico": "5000+",
+"fecha": "2026-12-15T16:20+01:00",
+"noticias": [
+{
+"t": "Weltpremiere: Howard Carpendale und Sohn Wayne in herzergreifendem Duett - Nur dieses eine Mal",
+"u": "https://www.mdr.de/meine-schlagerwelt/weltpremiere-howard-carpendale-und-sohn-wayne-in-herzergreifendem-duett,howard-wayne-carpendale-102.html",
+"s": "MDR.de"
+},
+{
+"t": "Jürgen Klopp überrascht mit Großspende bei \"Ein Herz für Kinder\"",
+"u": "https://www.t-online.de/sport/fussball/nationalmannschaft-deutschland/id_101574454/-ein-herz-fuer-kinder-bundestrainer-juergen-klopp-spendet-20000-euro.html",
+"s": "T-Online"
+},
+{
+"t": "\"Ein Herz für Kinder\" sammelt Rekordsumme an Spenden",
+"u": "https://www.zdfheute.de/panorama/spendengala-kinder-hilfe-promis-rekord-100.html",
+"s": "ZDFheute"
+}
+],
+"n": 5000
+},
+{
+"t": "abschiebung",
+"trafico": "500+",
+"fecha": "2026-12-15T16:20+01:00",
+"noticias": [
+{
+"t": "Debatte um Abschiebung von Rügener Familie: „Integrierte Asylbewerber müssen bleiben dürfen“",
+"u": "https://www.ostsee-zeitung.de/mecklenburg-vorpommern/debatte-um-abschiebung-von-ruegener-familie-integrierte-asylbewerber-muessen-bleiben-duerfen-HAGZU3EYEBA3JNNRXSFVJQ5QKQ.html",
+"s": "Ostsee Zeitung"
+},
+{
+"t": "Weihnachten mit der Seemannsmission + Rügener kämpfen um befreundete Familie + Sandmalerei im Unterricht",
+"u": "https://www.ostsee-zeitung.de/lokales/vorpommern-ruegen/ruegen/weihnachten-mit-der-seemannsmission-ruegener-kaempfen-um-befreundete-familie-sandmalerei-im-P2HYI6UUFJFNHOZL327QYOVP6U.html",
+"s": "Ostsee Zeitung"
+},
+{
+"t": "Sassnitz: Ex-Polizist engagiert sich bei Seemannsmission im „Rügen-Anker“",
+"u": "https://www.ostsee-zeitung.de/lokales/vorpommern-ruegen/ruegen/sassnitz-ex-polizist-engagiert-sich-bei-seemannsmission-im-ruegen-anker-DCDXCUJHUVAIBKAXLA7QRQBCXA.html",
+"s": "Ostsee Zeitung"
+}
+],
+"n": 500
+},
+{
+"t": "stadionsingen hannover 2026",
+"trafico": "100+",
+"fecha": "2026-12-15T16:20+01:00",
+"noticias": [
+{
+"t": "Einlass, Anreise und Programm: Alle wichtigen Infos zum Stadionsingen in der Heinz von Heiden Arena",
+"u": "https://www.hannover96.de/newscenter/news/details/new6b1fd0ae36f00954241963-einlass-anreise-und-programm-alle-wichtigen-infos-zum-stadionsingen-in-der-heinz-von-heiden-arena.html",
+"s": "Hannover 96"
+},
+{
+"t": "Weihnachtssingen: Hier können Sie sich gemeinsam auf das Fest einstimmen",
+"u": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/weihnachtssingen-in-niedersachsen-hier-finden-veranstaltungen-statt,weihnachtssingen-212.html",
+"s": "NDR.de"
+},
+{
+"t": "Neues Brauchtum: Wie besinnlich ist Weihnachtssingen im Stadion?",
+"u": "https://rp-online.de/politik/deutschland/zehntausende-gehen-in-den-wochen-vor-weihnachten-zum-singen-ins-stadion_aid-160070715",
+"s": "RP Online"
+}
+],
+"n": 100
+},
+{
+"t": "giovanni zarrella",
+"trafico": "500+",
+"fecha": "2026-12-15T16:10+01:00",
+"noticias": [
+{
+"t": "Wechselt Sohn von TV-Star Giovanni Zarella bald zu einem italienischen Top-Klub?",
+"u": "https://www.rtl.de/sport/wechselt-sohn-von-tv-star-giovanni-zarella-bald-zu-einem-italienischen-top-klub-id31648836.html",
+"s": "RTL.de"
+},
+{
+"t": "Giovanni Zarrella: Klubs aus Italien heiß auf seinen Sohn Gabriel",
+"u": "https://www.bild.de/sport/fussball/giovanni-zarrella-klubs-aus-italien-heiss-auf-seinen-sohn-gabriel-6b21153504944194581bda88",
+"s": "BILD"
+},
+{
+"t": "Zarrella-Sohn offenbar bei mehreren italienischen Klubs im Fokus",
+"u": "https://web.de/magazine/sport/fussball/bundesliga/zarrella-sohn-offenbar-mehreren-italienischen-klubs-fokus-43054992",
+"s": "WEB.DE"
+}
+],
+"n": 500
+},
+{
+"t": "portugal",
+"trafico": "200+",
+"fecha": "2026-12-15T16:10+01:00",
+"noticias": [
+{
+"t": "OCDE ainda não vê impacto da IA nos níveis de emprego",
+"u": "https://www.jornaldenegocios.pt/economia/detalhe/ocde-ainda-nao-ve-impacto-da-ia-nos-niveis-de-emprego",
+"s": "Jornal de Negócios"
+},
+{
+"t": "Inteligência artificial já é usada com «alguma frequência» por 84% dos cidadãos inquiridos em Portugal",
+"u": "https://www.pcguia.pt/2026/12/inteligencia-artificial-ja-e-usada-com-alguma-frequencia-por-84-dos-cidadaos-inquiridos-em-portugal-revela-estudo/",
+"s": "PCGuia"
+},
+{
+"t": "IA chega a mais empresas europeias, mas Portugal continua a perder terreno",
+"u": "https://eco.sapo.pt/2026/12/15/ia-chega-a-mais-empresas-europeias-mas-portugal-continua-a-perder-terreno/",
+"s": "ECO"
+}
+],
+"n": 200
+}
+]
+},
+"IT": {
+"geo": "IT",
+"url": "https://trends.google.com/trending/rss?geo=IT",
+"ok": true,
+"items": [
+{
+"t": "meghan duchessa di sussex",
+"trafico": "200+",
+"fecha": "2026-12-15T16:20+01:00",
+"noticias": [
+{
+"t": "Meghan Markle mostra per la prima volta un angolo della nuova casa dei Sussex nel Regno Unito",
+"u": "https://www.elle.com/it/showbiz/celebrities/a74618783/meghan-markle-principe-harry-nuova-casa-regno-unito-video/",
+"s": "ELLE"
+},
+{
+"t": "Meghan Markle e il mistero dell’ultimo look romano (risolto a pranzo con Pierpaolo Piccioli)",
+"u": "https://www.marieclaire.it/moda/look-star/a74677146/meghan-markle-foto-oggi-roma-stile-look-cardigan/",
+"s": "Marie Claire"
+},
+{
+"t": "Le vacanze romane (e solitarie) di Meghan Markle con il cappotto corto di Zara da meno di 60€",
+"u": "https://www.elle.com/it/moda/street-style/a74626476/meghan-markle-cappotto-zara-vacanze-roma-look-inverno-2026/",
+"s": "ELLE"
+}
+],
+"n": 200
+},
+{
+"t": "val senales",
+"trafico": "1000+",
+"fecha": "2026-12-15T16:20+01:00",
+"noticias": [
+{
+"t": "Val Senales, bambino di 11 anni muore sulle piste da sci",
+"u": "https://www.repubblica.it/cronaca/2026/12/15/news/val_senales_bambino_muore_incidente_sci-425797309/",
+"s": "la Repubblica"
+},
+{
+"t": "Tragedia in Val Senales, undicenne muore in un incidente sugli sci",
+"u": "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/tragedia-in-val-senales-undicenne-muore-in-un-incidente-sugli-sci_e3e14503-f6e7-4905-b72c-eb94e27d5d27.html",
+"s": "ANSA"
+},
+{
+"t": "Val Senales, bambino di 11 anni muore dopo un incidente sugli sci",
+"u": "https://www.gazzetta.it/cronaca-attualita/15-12-2026/incidente-sugli-sci-in-val-senales-morto-un-bambino-di-11-anni.shtml",
+"s": "La Gazzetta dello Sport"
+}
+],
+"n": 1000
+},
+{
+"t": "mh370",
+"trafico": "200+",
+"fecha": "2026-12-15T16:20+01:00",
+"noticias": [
+{
+"t": "MH370 Vanished With 239 People in 2014. A Cluster of Barnacles Could Finally Show Us Where It Is.",
+"u": "https://www.popularmechanics.com/flight/a74653048/mh370-barnacle-shells/",
+"s": "Popular Mechanics"
+},
+{
+"t": "It Found Shackleton’s Lost Ship. Now It’s Hunting for Flight MH370.",
+"u": "https://www.wsj.com/world/asia/it-found-shackletons-lost-ship-now-its-hunting-for-flight-mh370-c3f6ba7b",
+"s": "WSJ"
+},
+{
+"t": "Why Indian Ocean search for Malaysia Airlines flight MH370 matters",
+"u": "https://www.bbc.com/news/articles/c6x29kex5ly4o",
+"s": "BBC"
+}
+],
+"n": 200
+},
+{
+"t": "previsioni meteo natale roma",
+"trafico": "200+",
+"fecha": "2026-12-15T16:10+01:00",
+"noticias": [
+{
+"t": "SOS freddo, ecco cosa fare",
+"u": "https://www.tv2000.it/ilmiomedico/video/sos-freddo-ecco-cosa-fare/",
+"s": "Tv2000"
+},
+{
+"t": "Meteo Roma, gelo all'alba e sole per tre giorni. Da giovedì però cambia tutto",
+"u": "https://www.romatoday.it/cronaca/meteo-roma-settimana-14-20-dicembre-2026.html",
+"s": "RomaToday"
+},
+{
+"t": "Freddo a Roma, quanto dura? Le gelate notturne e le minime vicine allo zero: ecco quando cambia tutto",
+"u": "https://www.ilmessaggero.it/schede/freddo_roma_neve_quanto_dura_previsioni_meteo-9950540.html",
+"s": "Il Messaggero"
+}
+],
+"n": 200
+},
+{
+"t": "italian sea group",
+"trafico": "200+",
+"fecha": "2026-12-15T16:00+01:00",
+"noticias": [
+{
+"t": "The Italian Sea group nella nebbia: slittano la vendita e il pagamento degli stipendi. Sciopero in arrivo",
+"u": "https://www.t24economia.it/imprese-mercati/the-italian-sea-group-nella-nebbia-slittano-la-vendita-e-il-pagamento-degli-stipendi-sciopero-in-arrivo",
+"s": "T24 Economia"
+},
+{
+"t": "Tisg, c’è il via libera del tribunale. Il cantiere può passare a Sri Global. Tavolo in Regione prima di Natale",
+"u": "https://www.lanazione.it/massa-carrara/cronaca/tisg-ce-il-via-libera-cc1e990c",
+"s": "La Nazione"
+},
+{
+"t": "The Italian Sea Group, sì del cda alla cessione diretta a Gallazzi e Vacchi, previo deposito di 275 mln euro entro cinque giorni",
+"u": "https://bebeez.it/crisi-rilanci/the-italian-sea-group-si-del-cda-alla-cessione-diretta-a-gallazzi-e-vacchi-previo-deposito-di-275-mln-euro-entro-cinque-giorni/",
+"s": "BeBeez"
+}
+],
+"n": 200
+},
+{
+"t": "bernie ecclestone",
+"trafico": "100+",
+"fecha": "2026-12-15T15:50+01:00",
+"noticias": [
+{
+"t": "Ferrari need new direction after Vasseur exit but the way ahead is far from clear",
+"u": "https://www.theguardian.com/sport/2026/dec/15/ferrari-need-new-direction-fred-vasseur-exit-lewis-hamilton-charles-leclerc-formula-one-f1",
+"s": "The Guardian"
+},
+{
+"t": "Fred Vasseur: Lewis Hamilton and Charles Leclerc will be 'shocked' by Ferrari team principal's sudden exit, says Martin Brundle",
+"u": "https://www.skysports.com/f1/news/13623926/fred-vasseur-lewis-hamilton-and-charles-leclerc-will-be-shocked-by-ferrari-team-principals-sudden-exit-says-martin-brundle",
+"s": "Sky Sports"
+},
+{
+"t": "Who could be the candidates to replace Fred Vasseur as Ferrari F1 team principal?",
+"u": "https://www.motorsport.com/f1/news/who-could-be-the-candidates-to-replace-fred-vasseur-as-ferrari-f1-team-principal/10882752/",
+"s": "Motorsport.com"
+}
+],
+"n": 100
+},
+{
+"t": "ludovica uomini e donne 2026 eta",
+"trafico": "1000+",
+"fecha": "2026-12-15T15:40+01:00",
+"noticias": [
+{
+"t": "Ludovica e Giacomo dopo l’esterna - Uomini e donne Clip | Witty TV",
+"u": "https://www.wittytv.it/uomini-e-donne/ludovica-e-giacomo-dopo-lesterna/",
+"s": "Witty TV"
+},
+{
+"t": "\"Uomini e Donne\", Giacomo ci prova con una dama del Trono Over: \"Mi hai colpito parecchio\"",
+"u": "https://www.tgcom24.mediaset.it/televisione/uomini-e-donne-giacomo-dama-over_120137382-202602k.shtml",
+"s": "Tgcom24"
+},
+{
+"t": "Uomini e Donne, svolta nel trono di Giacomo: scatta il bacio con una delle corteggiatrici",
+"u": "https://www.cosmopolitan.com/it/star/televisione/a74703922/uomini-e-donne-anticipazioni-14-dicembre-trono-giacomo-bacio-martina/",
+"s": "Cosmopolitan"
+}
+],
+"n": 1000
+},
+{
+"t": "giacomo uomini e donne",
+"trafico": "200+",
+"fecha": "2026-12-15T15:40+01:00",
+"noticias": [],
+"n": 200
+},
+{
+"t": "amministratore",
+"trafico": "1000+",
+"fecha": "2026-12-15T15:30+01:00",
+"noticias": [
+{
+"t": "Spese condominiali anticipate dal singolo condomino: quando spetta il rimborso?",
+"u": "https://giuricivile.it/rimborso-spese-condominiali-urgenza/",
+"s": "GiuriCivile.it"
+},
+{
+"t": "Il condominio può riscuotere con decreto ingiuntivo le quote per rimborsare le anticipazioni dell'amministratore",
+"u": "https://www.condominioweb.com/condominio-riscuotere-decreto-ingiuntivo-quote-per-rimborsare-anticipazioni-amministratore.26005",
+"s": "Condominio web"
+},
+{
+"t": "Compensi dell'amministratore di condominio: l'assemblea può approvarli insieme alla nomina senza uno specifico punto all'ordine del giorno?",
+"u": "https://www.studiocataldi.it/articoli/1000914-compensi-dell-amministratore-di-condominio-l-assemblea-puo-approvarli-insieme-alla-nomina-senza-uno-specifico-punto-all-ordine-del-giorno",
+"s": "Studio Cataldi"
+}
+],
+"n": 1000
+},
+{
+"t": "eni",
+"trafico": "500+",
+"fecha": "2026-12-15T15:30+01:00",
+"noticias": [
+{
+"t": "Al via il progetto di Eni in Argentina",
+"u": "https://www.repubblica.it/dossier/economia/top-story/2026/12/14/news/al_via_il_progetto_di_eni_in_argentina-425795315/",
+"s": "la Repubblica"
+},
+{
+"t": "Nell'abisso di Vaca Muerta e oltre. La caccia di Eni a gas e petrolio a ogni latitudine",
+"u": "https://www.huffingtonpost.it/economia/2026/12/15/news/leldorado_di_vaca_muertaco_dallargentina_di_milei_al_venezuela_post-maduro_la_caccia_di_eni_allestero-23718302/",
+"s": "HuffPost Italia"
+},
+{
+"t": "Cnbc: per Descalzi il metano dominerà il mercato ancora a lungo",
+"u": "https://www.epochtimes.it/cnbc-per-descalzi-il-metano-dominera-il-mercato-ancora-a-lungo-268170.html",
+"s": "The Epoch Times Italia -"
+}
+],
+"n": 500
+}
+]
+},
+"PT": {
+"geo": "PT",
+"url": "https://trends.google.com/trending/rss?geo=PT",
+"ok": true,
+"items": [
+{
+"t": "polícia",
+"trafico": "5000+",
+"fecha": "2026-12-15T15:00+01:00",
+"noticias": [
+{
+"t": "Suspeitos de integrar organização criminosa são presos em Palmas",
+"u": "https://g1.globo.com/to/tocantins/noticia/2026/12/14/suspeitos-de-integrar-organizacao-criminosa-sao-presos-em-palmas.ghtml",
+"s": "G1"
+},
+{
+"t": "PF atua na prisão de investigado por integrar grupo criminoso — Polícia Federal",
+"u": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/em-acao-conjunta-pf-captura-foragido-suspeito-de-integrar-organizacao-criminosa",
+"s": "Governo Federal"
+},
+{
+"t": "Operação Sudeste Seguro: Polícia Civil desarticula organização criminosa investigada por tráfico de drogas e homicídios",
+"u": "https://ocoletivo.com.br/operacao-sudeste-seguro-policia-civil-desarticula-organizacao-criminosa-investigada-por-trafico-de-drogas-e-homicidios/",
+"s": "JORNAL O COLETIVO"
+}
+],
+"n": 5000
+},
+{
+"t": "charles iii",
+"trafico": "200+",
+"fecha": "2026-12-15T15:00+01:00",
+"noticias": [
+{
+"t": "Appelez-les \"Sir\" et \"Lady\" Beckham : David et Victoria, anoblis par Charles III, qu'est-ce que ça signifie",
+"u": "https://www.marieclaire.fr/celebrites/actu-people/appelez-lady-beckham-david-victoria-anoblis-charles-signifie-01a26f41-a0b5-7d42-bb67-5f7b4e99488c",
+"s": "Marie Claire"
+},
+{
+"t": "Meghan Markle et le prince Harry devraient retourner en Californie cette semaine",
+"u": "https://issues.fr/meghan-markle-et-le-prince-harry-devraient-retourner-en-californie-cette-semaine/",
+"s": "Issues.fr"
+},
+{
+"t": "Charles III \"ouvert\" à revoir Harry pour les fêtes de Noël : le prince retrouvera-t-il le reste de la famille royale",
+"u": "https://www.voici.fr/royaute/charles-iii-ouvert-a-revoir-harry-pour-les-fetes-de-noel-le-prince-retrouvera-t-il-le-reste-de-la-famille-royale-832686",
+"s": "Voici"
+}
+],
+"n": 200
+},
+{
+"t": "samuel umtiti",
+"trafico": "100+",
+"fecha": "2026-12-15T15:00+01:00",
+"noticias": [
+{
+"t": "De vencer o Mundial à depressão: «Diziam que o Messi não renovava por minha culpa»",
+"u": "https://www.abola.pt/noticias/de-vencer-o-mundial-a-depressao-diziam-que-o-messi-nao-renovava-por-minha-culpa-2026121509533938036",
+"s": "A Bola"
+},
+{
+"t": "Umtiti revela que passou por depressão no Barcelona: «Senti-me sozinho»",
+"u": "https://sapo.pt/artigo/umtiti-revela-que-passou-por-depressao-no-barcelona-senti-me-sozinho-6b2122b6cbea75d6ed97915a",
+"s": "SAPO"
+},
+{
+"t": "\"Foi uma longa depressão. Diziam que Messi não podia renovar por minha causa\"",
+"u": "https://www.ojogo.pt/internacional/artigo/foi-uma-longa-depressao-diziam-que-messi-nao-podia-renovar-por-minha-causa/18159065",
+"s": "O Jogo"
+}
+],
+"n": 100
+},
+{
+"t": "pedro henriques",
+"trafico": "500+",
+"fecha": "2026-12-15T14:30+01:00",
+"noticias": [
+{
+"t": "Penálti? Golo bem invalidado? Pedro Henriques analisa arbitragem do Benfica-SC Braga",
+"u": "https://www.abola.pt/noticias/cinco-golos-e-todos-legais-a-analise-de-pedro-henriques-a-arbitragem-do-benfica-sc-braga-2026121500031458297",
+"s": "A Bola"
+},
+{
+"t": "Benfica-Braga: há dois penáltis a favor da águias?",
+"u": "https://www.jn.pt/desporto/artigo/benfica-braga-ha-dois-penaltis-na-area-a-favor-da-aguias/18158989",
+"s": "Jornal de Notícias"
+},
+{
+"t": "Pavlidis celebrou o segundo do Benfica, mas lance foi anulado por fora de jogo de 14 centímetros",
+"u": "https://www.record.pt/multimedia/videos/detalhe/pavlidis-celebrou-o-segundo-do-benfica-mas-lance-foi-anulado-por-fora-de-jogo-de-14-centimetros",
+"s": "Record"
+}
+],
+"n": 500
+},
+{
+"t": "sábado",
+"trafico": "200+",
+"fecha": "2026-12-15T14:10+01:00",
+"noticias": [
+{
+"t": "Abadiño inaugurará este sábado su nuevo Gazteleku en Muntsaratz",
+"u": "https://www.deia.eus/bizkaia/2026/12/15/abadino-inaugurara-sabado-nuevo-gazteleku-11858228.html",
+"s": "Deia"
+},
+{
+"t": "Nadal al Carrer llena València de música coral navideña",
+"u": "https://www.visitvalencia.com/agenda-valencia/nadal-al-carrer-llena-valencia-de-musica-coral-navidena",
+"s": "Visit Valencia"
+},
+{
+"t": "Veinte corales llenarán este sábado el centro histórico de Valencia de música y «espíritu navideño»",
+"u": "https://www.eldebate.com/espana/comunidad-valenciana/20261215/veinte-corales-llenaran-este-sabado-centro-historico-valencia-musica-espiritu-navideno_491826.html",
+"s": "El Debate"
+}
+],
+"n": 200
+},
+{
+"t": "viatura",
+"trafico": "10000+",
+"fecha": "2026-12-15T14:00+01:00",
+"noticias": [
+{
+"t": "Doze detidos por suspeitas de corrupção em centros de inspeção automóvel",
+"u": "https://www.dn.pt/sociedade/pj-faz-buscas-por-suspeitas-de-corrupo-em-centros-de-inspeo-automvel",
+"s": "Diário de Notícias"
+},
+{
+"t": "Aprovar inspecção de uma viatura com problemas podia custar até 100 euros em luvas",
+"u": "https://www.publico.pt/2026/12/14/sociedade/noticia/aprovar-inspeccao-viatura-problemas-custar-ate-100-euros-luvas-2198251",
+"s": "Público"
+},
+{
+"t": "Cinco manifestantes identificados",
+"u": "https://www.rtp.pt/noticias/pais/cinco-manifestantes-identificados_v1785394",
+"s": "RTP"
+}
+],
+"n": 10000
+},
+{
+"t": "herbert diess",
+"trafico": "2000+",
+"fecha": "2026-12-15T14:00+01:00",
+"noticias": [
+{
+"t": "„Viele chinesische Autos in fünf Jahren wertlos!“",
+"u": "https://www.krone.at/4413009",
+"s": "Kronen Zeitung"
+},
+{
+"t": "Der ehemalige Volkswagen-Chef warnt vor einem großen Risiko beim Kauf chinesischer Elektrofahrzeuge.",
+"u": "https://www.vietnam.vn/de/cuu-ceo-volkswagen-canh-bao-mot-nguy-co-lon-khi-mua-xe-dien-trung-quoc",
+"s": "Vietnam.vn"
+},
+{
+"t": "Ich war Auto-Manager in China – was ich dort sah, beeindruckte und schockierte mich zugleich",
+"u": "https://www.businessinsider.de/wirtschaft/ich-war-auto-manager-in-china-was-ich-sah-begeisterte-und-schockierte-mich/qfxvd4l/",
+"s": "Business Insider Deutschland"
+}
+],
+"n": 2000
+},
+{
+"t": "maria cerqueira gomes",
+"trafico": "500+",
+"fecha": "2026-12-15T14:00+01:00",
+"noticias": [
+{
+"t": "Maria Cerqueira Gomes é criticada por caraterística física e responde à letra: \"Quero ser eu\"",
+"u": "https://sic.pt/sic-caras/passadeira-vermelha/2026-12-14-video-maria-cerqueira-gomes-e-criticada-por-carateristica-fisica-e-responde-a-letra-quero-ser-eu-31e0dc8e",
+"s": "SIC"
+},
+{
+"t": "Maria Cerqueira Gomes é chamada de \"dentuças\" e responde com todos os dentes que tem na boca",
+"u": "https://www.flash.pt/celebridades/nacional/detalhe/maria-cerqueira-gomes-e-chamada-de-dentucas-e-responde-com-todos-os-dentes-que-tem-na-boca",
+"s": "Flash.pt"
+},
+{
+"t": "Criticada pela aparência! Apresentadora não se cala e reage: “Conseguem imaginar…”",
+"u": "https://sapo.pt/artigo/criticada-pela-aparencia-apresentadora-nao-se-cala-e-reage-conseguem-imaginar-6b17ea9f7663c142d7e4de58",
+"s": "SAPO"
+}
+],
+"n": 500
+},
+{
+"t": "grand theft auto vi",
+"trafico": "1000+",
+"fecha": "2026-12-15T14:00+01:00",
+"noticias": [
+{
+"t": "From Vice City streets to Los Angeles showrooms: Inside the real-life classic cars inspiring GTA 6",
+"u": "https://hollywoodtimes.net/from-vice-city-streets-to-los-angeles-showrooms-inside-the-real-life-classic-cars-inspiring-gta-6/",
+"s": "Hollywood Times"
+},
+{
+"t": "GTA 6 Cut Vehicles Revealed",
+"u": "https://comicbook.com/gaming/news/gta-6-cut-vehicles-revealed/",
+"s": "ComicBook.com"
+},
+{
+"t": "GTA 6 Cars in Real Life: The Ferrari and Fords Behind Grand Theft Auto VI",
+"u": "https://theweeklydriver.com/gta-6-cars-real-life/",
+"s": "The Weekly Driver"
+}
+],
+"n": 1000
+},
+{
+"t": "meo arena",
+"trafico": "100+",
+"fecha": "2026-12-15T13:20+01:00",
+"noticias": [
+{
+"t": "Paulo Gonzo celebra 50 anos de carreira com concerto na Meo Arena: “Quero convidar todos os artistas com quem me cruzei nestes anos”",
+"u": "https://expresso.pt/blitz/agenda/2026-12-15-paulo-gonzo-celebra-50-anos-de-carreira-com-concerto-na-meo-arena-quero-convidar-todos-os-artistas-com-quem-me-cruzei-nestes-anos-f2964009",
+"s": "Expresso"
+},
+{
+"t": "Dos blues a “Jardins Proibidos”. Paulo Gonzo celebra 50 anos na MEO Arena",
+"u": "https://www.nit.pt/cultura/musica/dos-blues-a-jardins-proibidos-paulo-gonzo-celebra-50-anos-na-meo-arena",
+"s": "NiT New in Town"
+},
+{
+"t": "Paulo Gonzo celebra 50 anos de carreira com concerto especial na MEO Arena. Saiba quando",
+"u": "https://sapo.pt/artigo/paulo-gonzo-celebra-50-anos-de-carreira-com-concerto-especial-na-meo-arena-saiba-quando-6b2117bd7663c142d783dd09",
+"s": "SAPO"
+}
+],
+"n": 100
+}
+]
+},
+"MX": {
+"geo": "MX",
+"url": "https://trends.google.com/trending/rss?geo=MX",
+"ok": true,
+"items": [
+{
+"t": "broxel",
+"trafico": "100+",
+"fecha": "2026-12-15T16:30+01:00",
+"noticias": [
+{
+"t": "Le dan contratos a Broxel por 13 mmdp a pesar de alertas",
+"u": "https://www.eluniversal.com.mx/nacion/le-dan-contratos-a-broxel-por-13-mmdp-a-pesar-de-alertas-es-para-vales-de-despensa-en-dependencias-federales/",
+"s": "El Universal"
+},
+{
+"t": "Hacienda vuelve a otorgar a Broxel un contrato por hasta 13 mil 712 millones de pesos para vales de despensa de trabajadores federales pese a investigaciones por pagos en exceso y alertas de la Secretaría Anticorrupción",
+"u": "https://www.elimparcial.com/mexico/2026/12/15/hacienda-otorga-a-broxel-un-contrato-por-13-mil-712-millones-de-pesos-para-vales-de-despensa-de-trabajadores-federales-pese-a-investigaciones-por-pagos-en-exceso-y-alertas-de-la-secretaria-anticorrupcion/",
+"s": "El Imparcial"
+},
+{
+"t": "Secretaría de Salud definirá contrato de hasta 344 mdp para tarjetas electrónicas",
+"u": "https://www.infobae.com/mexico/2026/12/11/secretaria-de-salud-definira-contrato-de-hasta-344-mdp-para-tarjetas-electronicas/",
+"s": "Infobae"
+}
+],
+"n": 100
+},
+{
+"t": "real zaragoza",
+"trafico": "100+",
+"fecha": "2026-12-15T16:20+01:00",
+"noticias": [
+{
+"t": "Barcelona: Flick pone freno a Pedri y Espart y anuncia rotaciones para la Copa",
+"u": "https://www.espn.com.mx/futbol/espana/nota/_/id/17639900/barcelona-hansi-flick-pedri-espart-copa-rey-rotaciones",
+"s": "ESPN México"
+},
+{
+"t": "Real Zaragoza vs. Barcelona: ¿A qué hora y dónde ver EN VIVO partido 16vos de Final Copa del Rey HOY?",
+"u": "https://www.mediotiempo.com/copa-del-rey/real-zaragoza-vs-barcelona-a-que-hora-y-donde-ver-partido-16vos-de-final-copa-del-rey-2026",
+"s": "Mediotiempo"
+},
+{
+"t": "Hansi Flick no quiere sorpresas en la Copa",
+"u": "https://www.marca.com/mx/futbol/la-liga/2026/12/14/hansi-flick-quiere-sorpresas-copa.html",
+"s": "MARCA"
+}
+],
+"n": 100
+},
+{
+"t": "al qadsiah",
+"trafico": "200+",
+"fecha": "2026-12-15T16:00+01:00",
+"noticias": [
+{
+"t": "Al Hazem vs Al-Qadisiya Odds: 1X2 (6.65 / 5.13 / 1.34), Asian Handicap & Over/Under | Saudi Pro League",
+"u": "https://m.dongqiudi.com/en/odds/54533708",
+"s": "懂球帝"
+},
+{
+"t": "Al Hazem vs Al-Qadisiya head-to-head: Al-Qadisiya have won all 3 meetings",
+"u": "https://m.dongqiudi.com/en/news/412172",
+"s": "懂球帝"
+},
+{
+"t": "Al-Hazem – Al-Qadsiah – live · stream · lineups | Saudi Pro League | All Football",
+"u": "https://m.dongqiudi.com/en/live/4599678",
+"s": "懂球帝"
+}
+],
+"n": 200
+},
+{
+"t": "megacable",
+"trafico": "500+",
+"fecha": "2026-12-15T15:50+01:00",
+"noticias": [
+{
+"t": "Explora Megacable adquisiciones en 2027 tras su fibra",
+"u": "https://www.reforma.com/explora-megacable-adquisiciones-en-2027-tras-su-fibra/ar3333309",
+"s": "Reforma"
+},
+{
+"t": "Megacable está abierta a comprar competidores",
+"u": "https://antenasanluis.mx/megacable-explora-adquisiciones-2027-fibra/",
+"s": "Antena San Luis"
+},
+{
+"t": "Mexicana Megacable abierta a adquisiciones–incluida la suya propia",
+"u": "https://www.bnamericas.com/es/noticias/mexicana-megacable-abierta-a-adquisicionesincluida-la-suya-propia",
+"s": "BNamericas"
+}
+],
+"n": 500
+},
+{
+"t": "disney",
+"trafico": "200+",
+"fecha": "2026-12-15T15:50+01:00",
+"noticias": [
+{
+"t": "TikTok on Disney+ Launches With Creator Content Inspired by Marvel Studios' 'Avengers: Doomsday'",
+"u": "https://thewaltdisneycompany.com/news/tiktok-on-disney-plus-launch/",
+"s": "The Walt Disney Company"
+},
+{
+"t": "Disney Just Launched Major Additions to Disney Plus Streaming Service",
+"u": "https://mickeyvisit.com/disney-major-addition-disney-plus-streaming-service-december-14-2026/",
+"s": "Mickey Visit"
+},
+{
+"t": "Disney+ Adds TikTok Fan Videos to Its Verts Feed This Week",
+"u": "https://www.yahoo.com/entertainment/movies/articles/disney-adds-tiktok-fan-videos-215000098.html",
+"s": "Yahoo"
+}
+],
+"n": 200
+},
+{
+"t": "el bebeto",
+"trafico": "500+",
+"fecha": "2026-12-15T15:30+01:00",
+"noticias": [
+{
+"t": "Atacan a balazos el autobús del cantante El Bebeto en Puebla, México",
+"u": "https://www.telemundo.com/shows/hoy-dia/famosos/video/atacan-a-balazos-el-autobus-del-cantante-el-bebeto-en-puebla-mexico-tmvo13254794",
+"s": "Telemundo"
+},
+{
+"t": "Balean camión de El Bebeto tras show en Cholula; reportan dos lesionados",
+"u": "https://elpopular.mx/secciones/seguridad/2026/12/15/balean-camion-de-el-bebeto-tras-show-en-cholula-reportan-dos-lesionados",
+"s": "El Popular, periodismo con causa"
+},
+{
+"t": "El Bebeto sufre ataque armado a su autobús en Periférico Ecológico de Cuautlancingo, Puebla",
+"u": "https://www.marca.com/mx/trending/celebrities/2026/12/15/bebeto-sufre-ataque-armado-autobus-periferico-ecologico-cuautlancingo-puebla-video.html",
+"s": "MARCA"
+}
+],
+"n": 500
+},
+{
+"t": "al-hazm - al qadisiya",
+"trafico": "10000+",
+"fecha": "2026-12-15T15:20+01:00",
+"noticias": [
+{
+"t": "Julián Quiñones madruga con golazo en la Saudi Pro League y rompe su mala racha: Resumen Al-Hazm vs Al Qadisiya",
+"u": "https://www.marca.com/mx/futbol/mexicanos-mundo/cronica/2026/12/15/julian-quinones-madruga-golazo-saudi-pro-league-rompe-mala-racha-resumen-hazm-vs-qadisiya.html",
+"s": "MARCA"
+},
+{
+"t": "Al Hazm vs Al Qadisiya en vivo; la hora para ver a Julián Quiñones en la Liga Saudí",
+"u": "https://www.tvazteca.com/aztecadeportes/al-hazm-vs-al-qadisiya-en-vivo-la-hora-para-ver-a-julian-quinones-en-la-liga-saudi/",
+"s": "TV Azteca"
+},
+{
+"t": "Al Hazem vs. Al-Qadsiah: a qué hora y dónde ver el partido de Julián Quiñones por la Saudi Pro League",
+"u": "https://juanfutbol.com/futbol-internacional/al-hazem-vs-al-qadsiah-a-que-hora-y-donde-ver-el-partido-por-la-saudi-pro-league",
+"s": "Juanfutbol"
+}
+],
+"n": 10000
+},
+{
+"t": "david faitelson",
+"trafico": "500+",
+"fecha": "2026-12-15T15:20+01:00",
+"noticias": [
+{
+"t": "¡Qué bueno que el duopolio no tuvo juegos de vuelta! - Balance de la jornada",
+"u": "https://www.jornada.com.mx/noticia/2026/12/14/columnas/que-bueno-que-el-duopolio-no-tuvo-juegos-de-vuelta-balance-de-la-jornada",
+"s": "La Jornada"
+},
+{
+"t": "De la televisión al streaming: la batalla multimillonaria por el control del deporte mundial",
+"u": "https://www.mediotiempo.com/opinion/javier-balseca/los-dineros-del-deporte/television-streaming-batalla-multimillonaria-control-deporte-mundial",
+"s": "Mediotiempo"
+},
+{
+"t": "Los anuncios de apuestas deportivas se adueñan de la pantalla en la final de fútbol",
+"u": "https://elpais.com/mexico/2026-12-13/los-anuncios-de-apuestas-deportivas-se-aduenan-de-la-pantalla-en-la-final-de-futbol.html",
+"s": "EL PAÍS"
+}
+],
+"n": 500
+},
+{
+"t": "metro",
+"trafico": "100+",
+"fecha": "2026-12-15T15:20+01:00",
+"noticias": [
+{
+"t": "8 hospitalized after Metro bus slams into power pole in Los Angeles",
+"u": "https://ktla.com/news/local-news/metro-bus-crash-silver-lake-los-angeles/",
+"s": "KTLA"
+},
+{
+"t": "At least 12 people hurt after Metro bus crashes into utility pole in Silver Lake",
+"u": "https://abc7.com/post/8-people-hurt-metro-bus-crashes-utility-pole-silver-lake-los-angeles/20164985/",
+"s": "ABC7 Los Angeles"
+},
+{
+"t": "Several hurt after Metro bus crashes into power pole in Silver Lake",
+"u": "https://www.nbclosangeles.com/news/local/several-hurt-after-metro-bus-crashes-into-power-pole-in-silver-lake/3983025/",
+"s": "NBC Los Angeles"
+}
+],
+"n": 100
+},
+{
+"t": "temperatura cd juarez",
+"trafico": "100+",
+"fecha": "2026-12-15T14:50+01:00",
+"noticias": [
+{
+"t": "Van múltiples choques en toda la ciudad por pavimento congelado",
+"u": "https://puentelibre.mx/local/ciudadjuarez-transito-vialidad-congelamiento-choques-14-diciembre-2026/",
+"s": "Puente Libre"
+},
+{
+"t": "Temperatura máxima llegará solo a 10 grados centígrados",
+"u": "https://diario.mx/juarez/2026/dec/15/temperatura-maxima-llegara-solo-a-10-grados-centigrados-1153207.html",
+"s": "El Diario"
+},
+{
+"t": "Mañana, bajón de temperatura en Juárez y Chihuahua capital",
+"u": "https://www.tiempo.com.mx/local/manana-bajon-de-temperatura-en-juarez-y-chihuahua-capital-diciembre-2026/",
+"s": "Tiempo La Noticia Digital"
+}
+],
+"n": 100
+}
+]
+},
+"AR": {
+"geo": "AR",
+"url": "https://trends.google.com/trending/rss?geo=AR",
+"ok": true,
+"items": [
+{
+"t": "negra vernaci",
+"trafico": "100+",
+"fecha": "2026-12-15T16:30+01:00",
+"noticias": [
+{
+"t": "El particular accidente de La Negra Vernaci en MasterChef que llevó a Wanda Nara a recordar un mal momento familiar",
+"u": "https://www.infobae.com/teleshow/2026/12/15/el-particular-accidente-de-edith-hermida-en-masterchef-que-llevo-a-wanda-nara-a-recordar-un-mal-momento-familiar/",
+"s": "Infobae"
+},
+{
+"t": "Por qué Wanda Nara cree que romper una botella de aceite trae desgracia",
+"u": "https://www.ciudad.com.ar/espectaculos/2026/12/15/wanda-nara-revelo-la-maldicion-que-persigue-a-su-familia-cuando-se-rompe-una-botella-de-aceite/",
+"s": "Ciudad Magazine"
+},
+{
+"t": "El inesperado accidente de la Negra Vernaci en MasterChef que llevó a Wanda Nara a recordar un episodio familiar",
+"u": "https://www.lanacion.com.ar/espectaculos/el-inesperado-accidente-de-la-negra-vernaci-en-masterchef-que-llevo-a-wanda-nara-a-recordar-un-nid15122026/",
+"s": "La Nación"
+}
+],
+"n": 100
+},
+{
+"t": "transporte público",
+"trafico": "500+",
+"fecha": "2026-12-15T16:30+01:00",
+"noticias": [
+{
+"t": "SAETA rechazó la reducción de frecuencias de colectivos y exigió el servicio normal",
+"u": "https://www.eltribuno.com/salta/2026-12-14-22-10-0-saeta-rechazo-la-reduccion-de-frecuencias-de-colectivos-y-exigio-el-servicio-normal",
+"s": "El Tribuno"
+},
+{
+"t": "Conflicto en el transporte de Salta: Reducen las frecuencias de colectivos desde este martes por falta de combustible",
+"u": "https://www.gentedesalta.com/economia/conflicto-transporte-salta-reducen-frecuencias-colectivos-martes-falta-combustible-n15022",
+"s": "Gente de Salta"
+},
+{
+"t": "La UTA espera que el conflicto de SAETA no afecte el pago de los aguinaldos a los choferes",
+"u": "https://nuevodiariodesalta.com.ar/la-uta-espera-que-el-conflicto-de-saeta-no-afecte-el-pago-de-los-aguinaldos-a-los-choferes/",
+"s": "Nuevo Diario de Salta"
+}
+],
+"n": 500
+},
+{
+"t": "iphone",
+"trafico": "1000+",
+"fecha": "2026-12-15T16:30+01:00",
+"noticias": [
+{
+"t": "Apple’s New Health App Determines How Well We’re Aging. I Gave It a Try.",
+"u": "https://www.wsj.com/tech/personal-tech/apple-health-app-aging-update-cedb2484",
+"s": "WSJ"
+},
+{
+"t": "Apple expands Siri AI to be even more helpful with 27.3 software updates",
+"u": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+"s": "Apple"
+},
+{
+"t": "I Took Apple’s New ‘Health Age’ Test in iOS 27.3 and It Was Brutally Honest",
+"u": "https://www.cnet.com/tech/i-took-apples-new-health-age-test-in-ios-27-3-and-it-was-brutally-honest/",
+"s": "CNET"
+}
+],
+"n": 1000
+},
+{
+"t": "revalorización de las pensiones en españa",
+"trafico": "100+",
+"fecha": "2026-12-15T16:20+01:00",
+"noticias": [
+{
+"t": "El Gobierno aprueba subir un 3,5% las pensiones contributivas para 2027 y eleva hasta un 14,2% las mínimas",
+"u": "https://www.infobae.com/america/agencias/2026/12/15/el-gobierno-aprueba-subir-un-35-las-pensiones-contributivas-para-2027-y-eleva-hasta-un-142-las-minimas/",
+"s": "Infobae"
+},
+{
+"t": "Las pensiones subirán un 3,5% en 2027 tras confirmar el INE una inflación del 4% en noviembre",
+"u": "https://elpais.com/economia/2026-12-15/las-pensiones-subiran-un-35-en-2027-tras-confirmar-el-ine-una-inflacion-del-4-en-noviembre.html",
+"s": "EL PAÍS"
+},
+{
+"t": "El Gobierno español aprueba subir un 3,5 % las pensiones para 2027",
+"u": "https://es.euronews.com/2026/12/15/gobierno-funciones-espana-aprueba-una-subida-general-35-para-pensiones-pensiones-2027",
+"s": "Euronews.com"
+}
+],
+"n": 100
+},
+{
+"t": "aeropuerto internacional john f kennedy",
+"trafico": "100+",
+"fecha": "2026-12-15T16:00+01:00",
+"noticias": [
+{
+"t": "Dos aviones chocaron en la pista del aeropuerto JFK de Nueva York: hay tres heridos",
+"u": "https://www.infobae.com/estados-unidos/2026/12/15/dos-aviones-chocaron-en-tierra-en-el-aeropuerto-jfk-de-nueva-york-hay-tres-heridos/",
+"s": "Infobae"
+},
+{
+"t": "Susto en Nueva York: tres heridos al chocar dos aviones en el aeropuerto JFK",
+"u": "https://www.clarin.com/mundo/susto-nueva-york-heridos-chocar-aviones-aeropuerto-jkf_0_iSMTILOLop.html",
+"s": "Clarin.com"
+},
+{
+"t": "Dos aviones con 310 pasajeros chocaron en el aeropuerto de Nueva York, en Estados Unidos, mientras uno era remolcado: hay al menos tres heridos",
+"u": "https://www.eltiempo.com/mundo/eeuu-y-canada/dos-aviones-con-310-pasajeros-chocaron-por-la-cola-en-un-aeropuerto-de-nueva-york-mientras-uno-era-remolcado-hay-tres-heridos-leves-3609410",
+"s": "El Tiempo"
+}
+],
+"n": 100
+},
+{
+"t": "ferrocarril",
+"trafico": "100+",
+"fecha": "2026-12-15T16:00+01:00",
+"noticias": [
+{
+"t": "CEOE apunta a un desfase de 20.000 millones en mantenimiento e inversiones en ferrocarril",
+"u": "https://www.infobae.com/espana/agencias/2026/12/15/ceoe-apunta-a-un-desfase-de-20000-millones-en-mantenimiento-e-inversiones-en-ferrocarril/",
+"s": "Infobae"
+},
+{
+"t": "La Unión Internacional de Ferrocarriles advierte del aumento de las roturas de carril en invierno: España es el quinto país europeo con más roturas",
+"u": "https://cadenaser.com/nacional/2026/12/07/la-union-internacional-de-ferrocarriles-advierte-del-aumento-de-las-roturas-de-carril-en-invierno-espana-es-el-quinto-pais-europeo-con-mas-roturas-cadena-ser/",
+"s": "Cadena SER"
+},
+{
+"t": "Garamendi cifra en 20.000 millones el déficit ferroviario",
+"u": "https://www.eldiasoria.es/noticia/zc940da12-8f4c-4e03-b0e55cbc9a399223/202612/garamendi-cifra-en-20-000-millones-el-deficit-ferroviario",
+"s": "El Día de Soria"
+}
+],
+"n": 100
+},
+{
+"t": "cenat",
+"trafico": "200+",
+"fecha": "2026-12-15T15:50+01:00",
+"noticias": [
+{
+"t": "‘Avengers: Doomsday’ Cast React to Kai Cenat’s Livestream: Sebastian Stan Says It Felt Like a ‘Party or a Funeral’ as Anthony Mackie Admits He ‘Didn’t Know What the Hell Was Going On’",
+"u": "https://variety.com/2026/film/news/avengers-doomsday-cast-kai-cenat-livestream-backlash-1236974082/",
+"s": "Variety"
+},
+{
+"t": "Marvel’s ‘Avengers’ Influencer Gamble Backfired. Founders Can Avoid the Same Mistake",
+"u": "https://www.inc.com/ashley-couto/marvel-avengers-kai-cenat-influencer-twitch-stream-startup-founders/91451181",
+"s": "Inc.com"
+},
+{
+"t": "Yeah, Kai Cenat Screamed at the Avengers Cast",
+"u": "https://www.vulture.com/article/kai-cenat-avengers-doomsday-shut-up.html",
+"s": "Vulture"
+}
+],
+"n": 200
+},
+{
+"t": "skydive",
+"trafico": "200+",
+"fecha": "2026-12-15T14:50+01:00",
+"noticias": [
+{
+"t": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+"u": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+"s": "TechCrunch"
+},
+{
+"t": "Sam Altman Thinks OpenAI Just Had Its iPhone Moment",
+"u": "https://gizmodo.com/sam-altman-thinks-openai-just-had-its-iphone-moment-2000852534",
+"s": "Gizmodo"
+},
+{
+"t": "Is OpenAI's New Blockbuster Really That Expensive at the Equivalent of 286 Yuan Per Hour?",
+"u": "https://eu.36kr.com/en/p/4113369868633858",
+"s": "36Kr"
+}
+],
+"n": 200
+},
+{
+"t": "ipc noviembre 2026",
+"trafico": "200+",
+"fecha": "2026-12-15T14:50+01:00",
+"noticias": [
+{
+"t": "Hoy se conoce el dato de inflación de noviembre: qué número esperan las consultoras",
+"u": "https://www.infobae.com/economia/2026/12/15/hoy-se-conoce-el-dato-de-inflacion-de-noviembre-que-numero-esperan-las-consultoras/",
+"s": "Infobae"
+},
+{
+"t": "El INDEC da a conocer la inflación de noviembre, que podría ser la más baja del año",
+"u": "https://www.ambito.com/inflacion-noviembre-2026",
+"s": "Ambito"
+},
+{
+"t": "Inflación de noviembre 2026: el INDEC publica el IPC del mes pasado",
+"u": "https://www.cronista.com/economia-politica/el-indec-publica-la-inflacion-de-noviembre-que-numero-proyectan-las-consultoras/",
+"s": "El Cronista"
+}
+],
+"n": 200
+},
+{
+"t": "luis ventura",
+"trafico": "500+",
+"fecha": "2026-12-15T14:40+01:00",
+"noticias": [
+{
+"t": "Internaron a Antonio, el hijo de Luis Ventura y Fabiana Liuzzi, tras sufrir una crisis de 40 minutos: “Comenzó con pequeños episodios”",
+"u": "https://www.infobae.com/teleshow/2026/12/15/internaron-a-antonio-el-hijo-de-luis-ventura-y-fabiana-liuzzi-tras-sufrir-una-crisis-de-40-minutos-comenzo-con-pequenos-episodios/",
+"s": "Infobae"
+},
+{
+"t": "Preocupación por Antonito, el hijo de Luis Ventura: Fabiana Liuzzi contó qué pasó y lanzó un fuerte descargo",
+"u": "https://www.ciudad.com.ar/espectaculos/2026/12/15/antonito-el-hijo-de-luis-ventura-y-fabiana-liuzzi-fue-internado-nuevamente-el-desesperado-mensaje-de-su-mama/",
+"s": "Ciudad Magazine"
+},
+{
+"t": "Volvieron a internar a Antonio, el hijo de 12 años de Luis Ventura y Fabiana Liuzzi",
+"u": "https://tn.com.ar/show/famosos/2026/12/15/volvieron-a-internar-a-antonio-el-hijo-de-12-anos-de-luis-ventura-y-fabiana-liuzzi/",
+"s": "TN"
+}
+],
+"n": 500
+}
+]
+},
+"BR": {
+"geo": "BR",
+"url": "https://trends.google.com/trending/rss?geo=BR",
+"ok": true,
+"items": [
+{
+"t": "meteorologia",
+"trafico": "10000+",
+"fecha": "2026-12-15T16:30+01:00",
+"noticias": [
+{
+"t": "Estação de trem é interditada após chuva em Porto Alegre",
+"u": "https://g1.globo.com/rs/rio-grande-do-sul/video/estacao-de-trem-e-interditada-apos-chuva-em-porto-alegre-15332202.ghtml",
+"s": "G1"
+},
+{
+"t": "Defesa Civil estadual alerta para risco muito alto de destelhamento nas proximidades de Rio dos Índios",
+"u": "https://estado.rs.gov.br/defesa-civil-estadual-alerta-para-risco-muito-alto-de-destelhamento-nas-proximidades-de-rio-dos-indios",
+"s": "Portal do Estado do Rio Grande do Sul"
+},
+{
+"t": "Após tempestade, Melo avalia eficácia do sistema de drenagem",
+"u": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/apos-tempestade-melo-avalia-eficacia-do-sistema-de-drenagem-1.1773028",
+"s": "Correio do Povo"
+}
+],
+"n": 10000
+},
+{
+"t": "do bronx",
+"trafico": "200+",
+"fecha": "2026-12-15T16:30+01:00",
+"noticias": [
+{
+"t": "Empresário de Diego Lopes explica estratégia 'fogo contra fogo' para vencer Charles do Bronx: 'É excelente em tudo, mas...'",
+"u": "https://www.espn.com.br/mma/ufc/artigo/_/id/17641627/ufc-335-empresario-de-diego-lopes-explica-estrategia-fogo-contra-fogo-para-vencer-charles-do-bronx",
+"s": "ESPN Brasil"
+},
+{
+"t": "Diego Lopes nocauteia Do Bronx, manda liberar cerveja e banca festa no bairro onde nasceu, em Manaus",
+"u": "https://ge.globo.com/am/noticia/2026/12/13/diego-lopes-nocauteia-do-bronx-manda-liberar-cerveja-e-banca-festa-no-bairro-onde-nasceu-em-manaus.ghtml",
+"s": "ge"
+},
+{
+"t": "Desdobramentos do UFC 335: Diego Lopes, Alex Poatan e mais",
+"u": "https://www.ufc.com.br/news/desdobramentos-ufc-335-diego-lopes-alex-poatan-damian-pinas",
+"s": "UFC.com.br"
+}
+],
+"n": 200
+},
+{
+"t": "hyperos 4.1",
+"trafico": "200+",
+"fecha": "2026-12-15T16:30+01:00",
+"noticias": [
+{
+"t": "Xiaomi já está testando a HyperOS 4.1 em mais de 40 celulares e tablets; veja a lista",
+"u": "https://www.oficinadanet.com.br/xiaomi/74918-xiaomi-hyperos-4-1-lista-celulares-compativeis-android-17",
+"s": "Oficina da Net"
+},
+{
+"t": "Xiaomi 18 com HyperOS 4: nova interface entre beleza e performance",
+"u": "https://www.edivaldobrito.com.br/xiaomi-18-com-hyperos-4-nova-interface-entre-beleza-e-performance/",
+"s": "Blog do Edivaldo"
+},
+{
+"t": "Xiaomi libera atualização de dezembro para o HyperOS 4 Launcher; veja o que muda",
+"u": "https://www.tudocelular.com/seguranca/noticias/n269226/xiaomi-libera-atualizacao-de-dezembro-no-hyperos-4.html",
+"s": "TudoCelular.com"
+}
+],
+"n": 200
+},
+{
+"t": "sensação térmica",
+"trafico": "5000+",
+"fecha": "2026-12-15T16:30+01:00",
+"noticias": [
+{
+"t": "Defesa Civil emite 56 alertas no estado e prevê chuva forte em todas as regiões de São Paulo nesta terça-feira (15)",
+"u": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-alerta-para-chuva-forte-em-todas-as-regioes-do-estado-de-sao-paulo-nesta-terca-feira-15/",
+"s": "agenciasp.sp.gov.br"
+},
+{
+"t": "Previsão do tempo de hoje (15): frente fria chega a SP e traz temporais a partir da tarde",
+"u": "https://vejasp.abril.com.br/cidades/previsao-do-tempo-de-hoje-15-frente-fria-chega-a-sp-e-traz-temporais-a-partir-da-tarde/",
+"s": "VEJA SÃO PAULO"
+},
+{
+"t": "São Paulo deve ter calor de 33°C e pancadas de chuva à tarde nesta terça (15)",
+"u": "https://www1.folha.uol.com.br/cotidiano/2026/12/sao-paulo-deve-ter-calor-de-33c-e-pancadas-de-chuva-a-tarde-nesta-terca-15.shtml",
+"s": "Folha de S.Paulo"
+}
+],
+"n": 5000
+},
+{
+"t": "narnia",
+"trafico": "100+",
+"fecha": "2026-12-15T16:30+01:00",
+"noticias": [
+{
+"t": "Meryl Streep Roars to Life as Aslan in New Trailer for Greta Gerwig’s Narnia: The Magician’s Nephew",
+"u": "https://people.com/meryl-streep-narnia-the-magicians-nephew-trailer-12381908",
+"s": "People.com"
+},
+{
+"t": "Bowie, Rabanne, and Teddy Boys: Inside the Costumes—and the Beauty—of Greta Gerwig’s Narnia",
+"u": "https://www.vogue.com/article/greta-gerwig-narnia-magicians-nephew-costumes-makeup",
+"s": "Vogue"
+},
+{
+"t": "Netflix Releases New Behind-the-Scenes Video for Greta Gerwig’s Narnia",
+"u": "https://www.narniaweb.com/2026/12/netflix-releases-new-behind-the-scenes-look-at-greta-gerwigs-narnia/",
+"s": "NarniaWeb"
+}
+],
+"n": 100
+},
+{
+"t": "josé antonio marina",
+"trafico": "100+",
+"fecha": "2026-12-15T16:30+01:00",
+"noticias": [
+{
+"t": "O que a busca pela felicidade esconde na educação dos jovens? Filósofo de 87 anos aponta um erro e defende uma lição que passa pelas frustrações da vida",
+"u": "https://www.em.com.br/trends/2026/12/7554499-o-que-a-busca-pela-felicidade-esconde-na-educacao-dos-jovens-filosofo-de-87-anos-aponta-um-erro-e-defende-uma-licao-que-passa-pelas-frustracoes-da-vida.html",
+"s": "Estado de Minas"
+},
+{
+"t": "José Antonio Marina, filósofo de 87 anos: \"O maior erro foi dizer aos jovens que só a felicidade deles importa\"",
+"u": "https://www.minhavida.com.br/materias/materia-30377",
+"s": "Minha Vida Saúde"
+},
+{
+"t": "Filósofo José Antonio Marina critica exigência exclusiva de felicidade na criação dos jovens",
+"u": "https://fatopaulista.com.br/filosofo-jose-antonio-marina-critica-exigencia-exclusiva-de-felicidade/",
+"s": "Fato Paulista"
+}
+],
+"n": 100
+},
+{
+"t": "bruno praxedes",
+"trafico": "200+",
+"fecha": "2026-12-15T16:20+01:00",
+"noticias": [
+{
+"t": "Inter negocia o retorno de meia vendido em 2021 por mais de 35 milhões de reais",
+"u": "https://gauchazh.clicrbs.com.br/colunistas/vaguinha/noticia/2026/12/inter-negocia-o-retorno-de-meia-vendido-em-2021-por-mais-de-35-milhoes-de-reais-cmxorbueu00ij0189l25ooe7u.html",
+"s": "GZH"
+},
+{
+"t": "Inter avalia repatriar meio-campista que deixou o clube em 2021",
+"u": "https://somoscolorados.com/inter-avalia-repatriar-meio-campista-que-deixou-o-clube-em-2021",
+"s": "Portal Somos Colorados"
+}
+],
+"n": 200
+},
+{
+"t": "cyberpunk 2077",
+"trafico": "200+",
+"fecha": "2026-12-15T16:20+01:00",
+"noticias": [
+{
+"t": "Cyberpunk 2077: estúdio não tem planos de nova expansão",
+"u": "https://flowgames.gg/cyberpunk-2077-estudio-nao-tem-planos-nova-expansao/",
+"s": "Flow Games"
+},
+{
+"t": "Produtora sobre possível segunda expansão de Cyberpunk 2077",
+"u": "https://www.eurogamer.pt/segunda-expansao-de-cyberpunk-2077-nao-esta-nos-planos",
+"s": "Eurogamer.pt"
+},
+{
+"t": "Estúdio reforça: Cyberpunk 2077 não terá nova expansão",
+"u": "https://meups.com.br/noticias/estudio-reforca-cyberpunk-2077-nao-tera-nova-expansao/",
+"s": "MeuPlayStation"
+}
+],
+"n": 200
+},
+{
+"t": "temperatura rio de janeiro",
+"trafico": "100+",
+"fecha": "2026-12-15T16:20+01:00",
+"noticias": [
+{
+"t": "Rio de Janeiro pode chegar a 40°C nesta terça-feira (15)",
+"u": "https://www1.folha.uol.com.br/cotidiano/2026/12/rio-de-janeiro-pode-chegar-a-40c-nesta-terca-feira-15.shtml",
+"s": "Folha de S.Paulo"
+},
+{
+"t": "VÍDEO: água, toalhinha e sombrinha: cariocas contam como driblam o calorão no Rio",
+"u": "https://cbn.globo.com/rio-de-janeiro/noticia/2026/12/15/agua-toalhinha-e-sombrinha-cariocas-contam-como-driblam-o-calorao-no-rio.ghtml",
+"s": "CBN"
+},
+{
+"t": "Temperatura no Rio pode chegar a 40 graus nesta semana. Confira a previsão",
+"u": "https://vejario.abril.com.br/cidade/temperatura-40-graus-previsao/",
+"s": "VEJA RIO"
+}
+],
+"n": 100
+},
+{
+"t": "provão paulista",
+"trafico": "200+",
+"fecha": "2026-12-15T16:20+01:00",
+"noticias": [
+{
+"t": "Provão Paulista 2026: quantos acertos são necessários para concorrer à USP, à Unesp e à Unicamp?",
+"u": "https://guiadoestudante.abril.com.br/universidades/provao-paulista-2026-quantos-acertos-concorrer-usp-unesp-unicamp/",
+"s": "Guia do Estudante"
+},
+{
+"t": "Educação de SP divulga gabarito do Provão Paulista; confira próximas etapas",
+"u": "https://www.agenciasp.sp.gov.br/educacao/educacao-de-sp-divulga-gabarito-do-provao-paulista-confira-proximas-etapas/",
+"s": "agenciasp.sp.gov.br"
+},
+{
+"t": "Provão Paulista 2026 tem resultado dos recursos em 14 de dezembro",
+"u": "https://spdiario.com.br/noticias/noticias-de-sp/provao-paulista-2026.html",
+"s": "Diário de São Paulo"
+}
+],
+"n": 200
+}
+]
+},
+"IN": {
+"geo": "IN",
+"url": "https://trends.google.com/trending/rss?geo=IN",
+"ok": true,
+"items": [
+{
+"t": "जैक एडवर्ड्स",
+"trafico": "500+",
+"fecha": "2026-12-15T16:30+01:00",
+"noticias": [
+{
+"t": "26 साल के खिलाड़ी ने BBL में मचाया ऐसा कोहराम कि SRH को होगा अफसोस, CSK की मौज",
+"u": "https://www.jagran.com/cricket/match-report-big-bash-league-csk-star-and-ex-srh-player-jack-edwards-perfoms-as-sydney-sixers-beat-brisbane-heat-by-56-runs-40469804.html",
+"s": "Jagran"
+},
+{
+"t": "55 रन, 3 विकेट, CSK ने जिस ऑस्ट्रेलियाई खिलाड़ी को SRH से लिया उसने 15 गेंद में ठोका अर्धशतक",
+"u": "https://www.abplive.com/sports/cricket/jack-edwards-csk-player-shine-in-bbl-big-bash-league-15-ball-half-century-55-runs-in-18-balls-took-3-wickets-3227561",
+"s": "ABP News"
+},
+{
+"t": "सबसे तेज फिफ्टी और 3 विकेट, BBL में चमका ये कप्तान, CSK भी होगी बहुत खुश",
+"u": "https://www.tv9hindi.com/photo-gallery/cricket-photos/jack-edwards-fastest-fifty-bbl-2026-sydney-sixers-vs-brisbane-heat-traded-to-csk-3993769.html",
+"s": "TV9 Hindi"
+}
+],
+"n": 500
+},
+{
+"t": "సాక్షి",
+"trafico": "200+",
+"fecha": "2026-12-15T16:20+01:00",
+"noticias": [],
+"n": 200
+},
+{
+"t": "ഗൗതം ഗംഭീര്",
+"trafico": "500+",
+"fecha": "2026-12-15T16:10+01:00",
+"noticias": [
+{
+"t": "ബിസിസിഐ ‘വിലക്ക്’ ആരാധകർക്ക് ബാധകമല്ലല്ലോ! ‘ഗോ ബാക്, ഗംഭീർ’ മുദ്രാവാദ്യം, നിർത്താതെ കൂക്കുവിളി– വിഡിയോ",
+"u": "https://www.manoramaonline.com/sports/cricket/2026/12/14/go-back-gambhir-chants-angry-fans-india-loss-ind-vs-sl-1st-odi-visakhapatnam.html",
+"s": "Manorama Online"
+},
+{
+"t": "ഈ കളി പോരല്ലോ GG...; പാളുന്ന ഫോര്‍മുലകള്‍; ഇങ്ങനെ പോയാല്‍ ലോകകപ്പ് മോഹം എന്താകും?",
+"u": "https://www.manoramanews.com/sports/cricket/2026/12/15/gautam-gambhir-face-growing-scrutiny-after-india-loss-sri-lanka.html",
+"s": "Manorama News"
+},
+{
+"t": "ഗംഭീർ കൈനീട്ടിയിട്ടും ‘മൈൻഡ്’ ചെയ്യാതെ സിറാജ്; വിഡിയോ വൈറൽ, ക്രിക്കറ്റ് ലോകത്ത് പുതിയ ചർച്ച",
+"u": "https://www.manoramaonline.com/sports/cricket/2026/12/15/mohammed-siraj-ignores-gautam-gambhir-s-handshake-sparks-rift-speculation-viral-video.html",
+"s": "Manorama Online"
+}
+],
+"n": 500
+},
+{
+"t": "liam livingstone",
+"trafico": "1000+",
+"fecha": "2026-12-15T16:00+01:00",
+"noticias": [
+{
+"t": "Liam Livingstone set to snub CSK IPL deal for PSL: reports",
+"u": "https://sportstar.thehindu.com/cricket/ipl/ipl-news/liam-livingstone-psl-deal-csk-trade-ipl-2027-auction-england-lucrative-contract/article71818911.ece",
+"s": "Sportstar"
+},
+{
+"t": "IPL Vs PSL Player Deals Live Updates: Pathirana Rejects Huge Offer From Pakistan Super League",
+"u": "https://www.news18.com/cricket/ipl-vs-psl-player-deals-live-updates-india-pakistan-fighting-hard-to-sign-same-overseas-players-liveblog-ws-l-10468007.html",
+"s": "News18"
+},
+{
+"t": "IPL Vs PSL: CSKs Liam Livingstone Joins Mitchell Marsh And Kusal Mendis In Choosing Pakistan League Ahead Of",
+"u": "https://www.freepressjournal.in/sports/ipl-vs-psl-csks-liam-livingstone-joins-mitchell-marsh-and-kusal-mendis-in-choosing-pakistan-league-ahead-of-ipl-2027-auction",
+"s": "Free Press Journal"
+}
+],
+"n": 1000
+},
+{
+"t": "magistrate",
+"trafico": "200+",
+"fecha": "2026-12-15T15:50+01:00",
+"noticias": [
+{
+"t": "Supreme Court Grills Magistrate For Denying Bail In Defiance Of Its Order",
+"u": "https://www.livelaw.in/top-stories/supreme-court-grills-magistrate-for-denying-bail-in-defiance-of-its-order-562521",
+"s": "Live Law"
+},
+{
+"t": "SC reprimands judicial officer in Bihar who sent accused to jail despite bail by apex court",
+"u": "https://theprint.in/india/sc-reprimands-judicial-officer-in-bihar-who-sent-accused-to-jail-despite-bail-by-apex-court/3126285/",
+"s": "ThePrint"
+},
+{
+"t": "SC Raps Bihar Judge For Sending Accused To Jail Despite Bail Order",
+"u": "https://www.deccanchronicle.com/legalnews/sc-raps-bihar-judge-for-sending-accused-to-jail-despite-bail-order-2013922",
+"s": "Deccan Chronicle"
+}
+],
+"n": 200
+},
+{
+"t": "ದಕ್ಷಿಣ ಕನ್ನಡ",
+"trafico": "200+",
+"fecha": "2026-12-15T15:40+01:00",
+"noticias": [
+{
+"t": "ದಕ್ಷಿಣ ಕನ್ನಡ ಹೆಸರು ಬದಲಾವಣೆ: ‘ಮಂಗಳೂರು ಜಿಲ್ಲೆ’ ಹೆಸರಿಗೆ 128 ಜನ ಬೆಂಬಲ, ಸರ್ಕಾರದ ಅಂಗಳಕ್ಕೆ ಪ್ರಸ್ತಾವನೆ!",
+"u": "https://kannada.asianetnews.com/karnataka-districts/dakshina-kannada-renaming-mangaluru-district-proposal-awaits-cabinet-decision-gdp/articleshow-pxmimz3",
+"s": "Asianet News Kannada"
+},
+{
+"t": "ದ.ಕ.ದ ಹೆಸರು ಶೀಘ್ರ ಘೋಷಣೆ : ಮಂಗಳೂರು ಪರ 128, ದಕ್ಷಿಣ ಕನ್ನಡ ಪರ 76 ಅಭಿಪ್ರಾಯ",
+"u": "https://udayavani.com/dakshina-kannada-news/name-of-dk-to-be-announced-soon-128-opinions-in-favor-of-mangaluru-76-in-favor-of-dakshina-kannada-117220?lang=kn",
+"s": "Udayavani"
+},
+{
+"t": "23 ಲಕ್ಷ ಜನದಲ್ಲಿ ದಕ್ಷಿಣ ಕನ್ನಡದ ಹೆಸರಿಗಾಗಿ ಬಂದಿದ್ದು ಎಷ್ಟು ಪತ್ರ? ಜನಾಭಿಪ್ರಾಯ ಸಂಗ್ರಹ ಮುಕ್ತಾಯ; ಸರ್ಕಾರದ ಮುಂದಿದೆ ಕೇವಲ 204 ಮನವಿ!",
+"u": "https://kannada.news18.com/news/mangaluru/dakshina-kannada-district-name-change-mangalore-204-objections-dakshina-kannada-shk-abn-local18-ws-bk-2543549.html",
+"s": "News18 Kannada"
+}
+],
+"n": 200
+},
+{
+"t": "वाराणसी",
+"trafico": "500+",
+"fecha": "2026-12-15T15:20+01:00",
+"noticias": [
+{
+"t": "Rajat Sharma's Blog | अटकलें खत्म, अमित शाह लड़वाएँगे यूपी चुनाव",
+"u": "https://www.indiatv.in/india/national/rajat-sharma-blog-speculations-over-amit-shah-will-lead-up-campaign-2026-12-15-1259847",
+"s": "India TV Hindi"
+},
+{
+"t": "'सपा सरकार में तुष्टिकरण की पराकाष्ठा थी...', अमित शाह ने अखिलेश यादव पर साधा निशाना",
+"u": "https://www.aajtak.in/india/politics/video/amit-shah-targets-akhilesh-yadav-and-vows-bjp-victory-in-up-2027-elections-ytvd-2722337-2026-12-15",
+"s": "AajTak"
+},
+{
+"t": "2027 में प्रचंड बहुमत के लिए अभी से जुटें कार्यकर्ता, मतगणना तक आराम का अधिकार नहीं : अमित शाह",
+"u": "https://www.jagran.com/uttar-pradesh/varanasi-city-amit-shah-urges-bjp-workers-for-2027-up-election-victory-40469770.html",
+"s": "Jagran"
+}
+],
+"n": 500
+},
+{
+"t": "अनिल कपूर",
+"trafico": "200+",
+"fecha": "2026-12-15T15:20+01:00",
+"noticias": [
+{
+"t": "शाहरुख खान की 'किंग' में अनिल कपूर का दिखा खूंखार अंदाज, लुक ने खींचा ध्यान, फैंस हुए फिदा",
+"u": "https://www.indiatv.in/entertainment/bollywood/anil-kapoor-menacing-bald-look-in-shah-rukh-khan-king-trailer-leaves-fans-stunned-2026-12-15-1259886",
+"s": "India TV Hindi"
+},
+{
+"t": "Abhishek Bachchan King Look: 'तेरा मुझसे है पहले का नाता कोई', शाहरुख खान से दो-दो हाथ करेंगे अभिषेक बच्चन, सूट-बूट और किलर अवतार ने उड़ाए होश!",
+"u": "https://www.aajtak.in/entertainment/bollywood-news/story/king-trailer-abhishek-bachchan-two-villain-looks-shah-rukh-khan-fight-tmovg-dskc-2722493-2026-12-15",
+"s": "AajTak"
+},
+{
+"t": "‘किंग’ का ट्रेलर जारी: बेटी सुहाना के साथ एक्शन और प्रतिशोध की कहानी में नजर आएंगे शाहरुख खान",
+"u": "https://hindi.theprint.in/india/king-trailer-released-shah-rukh-khan-to-star-in-action-and-revenge-tale-with-daughter-suhana-2/1086462/",
+"s": "ThePrint Hindi"
+}
+],
+"n": 200
+},
+{
+"t": "ananya pandey",
+"trafico": "200+",
+"fecha": "2026-12-15T15:20+01:00",
+"noticias": [
+{
+"t": "'So Many Virtues In Bae I Wish I Possessed'",
+"u": "https://www.rediff.com/movies/report/ananya-panday-so-many-virtues-in-bae-i-wish-i-possessed/20261215.htm",
+"s": "Rediff.com"
+},
+{
+"t": "Photos: Ananya Panday, Gurfateh Pirzada and Vihaan Samat snapped promoting Call Me Bae Season 2",
+"u": "https://www.bollywoodhungama.com/news/parties-and-events/photos-ananya-panday-gurfateh-pirzada-and-vihaan-samat-snapped-promoting-call-me-bae-season-2/",
+"s": "Bollywood Hungama"
+},
+{
+"t": "Abhijay Sharma And AKASA Bring Bae’s Love Story To Life With ‘Mileya’ From Call Me Bae Season 2",
+"u": "https://bollyspice.com/abhijay-sharma-and-akasa-bring-baes-love-story-to-life-with-mileya-from-call-me-bae-season-2/",
+"s": "BollySpice"
+}
+],
+"n": 200
+},
+{
+"t": "al-hazem vs al qadsiah",
+"trafico": "2000+",
+"fecha": "2026-12-15T15:10+01:00",
+"noticias": [
+{
+"t": "WATCH HERE! Al Hazem vs Al Qadsiah Saudi Pro League Matchday 16: Live stream, team news, kickoff time",
+"u": "https://www.goal.com/en-ca/news/live-stream-online-tv-where-to-watch-al-hazem-v-al-qadsiah/bltf89f4bc3a265491e",
+"s": "Goal.com"
+},
+{
+"t": "Al Hazem vs Al-Qadisiya goals prediction: about 3.2 goals expected",
+"u": "https://m.dongqiudi.com/en/news/412127",
+"s": "懂球帝"
+},
+{
+"t": "Al Hazem vs Al Qadsiah Preview & Prediction",
+"u": "https://www.thestatszone.com/al-hazem-vs-al-qadsiah-preview-prediction-250805",
+"s": "The Stats Zone"
+}
+],
+"n": 2000
+}
+]
+},
+"JP": {
+"geo": "JP",
+"url": "https://trends.google.com/trending/rss?geo=JP",
+"ok": true,
+"items": [
+{
+"t": "ウォーキングデッド",
+"trafico": "1000+",
+"fecha": "2026-12-15T16:40+01:00",
+"noticias": [
+{
+"t": "「ウォーキング・デッド」東京舞台のアニメ版が制作中！（シネマトゥデイ）",
+"u": "https://news.yahoo.co.jp/articles/a34a25d45882d8c2adb217d781a62e3ef26ea50e",
+"s": "Yahoo!ニュース"
+},
+{
+"t": "『ウォーキング・デッド：デッド・シティ』シーズン3で終了…あの人のスピンオフが進行中！",
+"u": "https://dramanavi.net/articles/344776",
+"s": "海外ドラマNAVI"
+},
+{
+"t": "『ウォーキング・デッド』が東京舞台のアニメに、ニーガンは西部劇風スピンオフへ AMCが新世代の獲得狙う",
+"u": "https://ja.martincid.com/tv-shows-ja/the-walking-dead-anime-tokyo-negan-western-amc-ja/",
+"s": "Martin Cid Magazine"
+}
+],
+"n": 1000
+},
+{
+"t": "夜の音",
+"trafico": "5000+",
+"fecha": "2026-12-15T16:30+01:00",
+"noticias": [
+{
+"t": "先輩Snow Manに続くか？新星アイドル「KEY TO LIT」（キテレツ）が東南アジアで人気〈まさかの理由〉（ダイヤモンド・オンライン）",
+"u": "https://news.yahoo.co.jp/articles/c9e0c1799a27fed2d636669384d6e596714a806f",
+"s": "Yahoo!ニュース"
+},
+{
+"t": "KEY TO LIT「史上最高傑作と呼ばれるグループになりたい」 大先輩・嵐への特別な思い",
+"u": "https://www.oricon.co.jp/news/2499676/full/",
+"s": "オリコンニュース"
+},
+{
+"t": "KEY TO LIT、結成からデビューまでを振り返る 「ファンの皆さんを増やしていくために」変化したこと（2026年12月15日掲載）",
+"u": "https://news.ntv.co.jp/category/culture/5c2e1a22922c4720931cf1a11dae11fb?p=2",
+"s": "日テレNEWS NNN"
+}
+],
+"n": 5000
+},
+{
+"t": "天気予報 雪",
+"trafico": "500+",
+"fecha": "2026-12-15T16:20+01:00",
+"noticias": [
+{
+"t": "【大荒れのおそれ】気象庁週間天気予報（15⽇～21⽇）北日本では低気圧の発達程度で「大荒れの可能性」19日にかけての雨と風のシミュレーション＆東京、大阪など各都市30日までの天気予報",
+"u": "https://newsdig.tbs.co.jp/articles/-/3155845",
+"s": "TBS NEWS DIG"
+},
+{
+"t": "寒すぎるけど「貴重な晴天」、明日から低気圧が連続襲来…再び南岸低気圧も：気象予報士解説（植松愛実） - エキスパート",
+"u": "https://news.yahoo.co.jp/expert/articles/d1e29a6608eba092c8ad7a51da4e9b09e420fa74",
+"s": "Yahoo!ニュース"
+},
+{
+"t": "九州南部大雨北海道は大雪 きょう関東では寒さ強まる 北部の山沿いで雪も",
+"u": "https://news.tv-asahi.co.jp/news_society/articles/000555002.html",
+"s": "テレ朝NEWS"
+}
+],
+"n": 500
+},
+{
+"t": "砂川リチャード",
+"trafico": "500+",
+"fecha": "2026-12-15T16:00+01:00",
+"noticias": [
+{
+"t": "「奥さんめちゃくちゃ美しいな」巨人・リチャードと元アイドル妻の幸せいっぱい結婚式、披露宴に大反響「ＨＫＴのメンバーも来てくれて・・・」ＳＮＳ「こんな日が来るなんて」「すごく愛されてる」",
+"u": "https://sportsbull.jp/p/2475893/",
+"s": "スポーツブル"
+},
+{
+"t": "「奥さんめちゃくちゃ美しいな」巨人・リチャードと元アイドル妻の幸せいっぱい結婚式、披露宴に大反響「HKTのメンバーも来てくれて・・・」SNS「こんな日が来るなんて」「すごく愛されてる」",
+"u": "https://portal.uqmobile.jp/detail/1/6/12/10244_12_r_20261215_1797340696987965",
+"s": "UQライフ"
+},
+{
+"t": "「奥さんめちゃくちゃ美しいな」巨人・リチャードと元アイドル妻の幸せいっぱい結婚式、披露宴に大反響「ＨＫＴのメンバーも来てくれて・・・」ＳＮＳ「こんな日が来るなんて」「すごく愛されてる」",
+"u": "https://www.daily.co.jp/baseball/2026/12/15/0021140215.shtml",
+"s": "デイリースポーツ"
+}
+],
+"n": 500
+},
+{
+"t": "島田裕巳",
+"trafico": "100+",
+"fecha": "2026-12-15T15:40+01:00",
+"noticias": [
+{
+"t": "麻生太郎の姪だけ皇族費が倍増…小林よしのり×島田裕巳｢藤原氏の末裔を名乗る一族と皇室の近すぎる関係｣",
+"u": "https://news.yahoo.co.jp/articles/5f2c23b38395a6ad50db5b12451480c6b324248c",
+"s": "Yahoo!ニュース"
+},
+{
+"t": "麻生太郎の姪だけ皇族費が倍増…小林よしのり×島田裕巳｢藤原氏の末裔を名乗る一族と皇室の近すぎる関係｣",
+"u": "https://president.jp/articles/-/123934?page=1",
+"s": "PRESIDENT Online（プレジデントオンライン）"
+},
+{
+"t": "麻生太郎の姪だけ皇族費が倍増…小林よしのり×島田裕巳｢藤原氏の末裔を名乗る一族と皇室の近すぎる関係｣",
+"u": "https://newspicks.com/news/18122752/?ref=pickstream_2035",
+"s": "NewsPicks"
+}
+],
+"n": 100
+},
+{
+"t": "小野田大臣",
+"trafico": "5000+",
+"fecha": "2026-12-15T15:30+01:00",
+"noticias": [
+{
+"t": "小野田大臣、真顔で95秒フリーズ？ 記者の持論に「何度も言いますけど、要望の場ではございません」と一蹴（ABEMA TIMES）",
+"u": "https://news.yahoo.co.jp/articles/72c392e745a31a10100a333403f145e9eb676012",
+"s": "Yahoo!ニュース"
+},
+{
+"t": "小野田経済安保大臣閣議後会見 記者の質問に「要望の場ではないので…」",
+"u": "https://abema.tv/video/episode/89-93_s10_p63854",
+"s": "ABEMA"
+},
+{
+"t": "小野田大臣「すいません、私、しゃべってます」 記者の“割り込み”にピシャリの瞬間",
+"u": "https://article.auone.jp/df77455b-b73d-40c7-9863-156cce18861e",
+"s": "au Webポータル"
+}
+],
+"n": 5000
+},
+{
+"t": "ドリスピ",
+"trafico": "200+",
+"fecha": "2026-12-15T15:30+01:00",
+"noticias": [
+{
+"t": "バンダイナムコ「ドリスピ」サービス終了を発表 来年2月 約13年の歴史に幕（スポニチアネックス）",
+"u": "https://news.yahoo.co.jp/articles/10449c8fe0060c73ff10be12248bab8da5efd224",
+"s": "Yahoo!ニュース"
+},
+{
+"t": "バンナムのスマホ向けドリフトレーシングゲーム「ドリフトスピリッツ」、2027年2月15日をもってサービス終了",
+"u": "https://game.watch.impress.co.jp/docs/news/2165019.html",
+"s": "GAME Watch"
+},
+{
+"t": "ドリフトスピリッツ公式X(@drispi_info）から",
+"u": "https://www.sponichi.co.jp/entertainment/news/2026/12/15/gazo/20261215s10041000164000p.html",
+"s": "スポニチ Sponichi Annex"
+}
+],
+"n": 200
+},
+{
+"t": "ゴジラ 入場 特典 第 二 弾",
+"trafico": "100+",
+"fecha": "2026-12-15T15:30+01:00",
+"noticias": [
+{
+"t": "『ゴジラ-0.0』入場者特典第2弾はゴジラVSキングギドラ 白組描き下ろしのアートボード（オリコン）",
+"u": "https://news.yahoo.co.jp/articles/9dc7a8395641e243c583342b94f0e003f76f2d48",
+"s": "Yahoo!ニュース"
+},
+{
+"t": "「大スタア ゴジラ」 ゴジラ－0.0 ざむざむさんの映画レビュー（感想・評価）",
+"u": "https://eiga.com/movie/102826/review/07329126/",
+"s": "映画.com"
+},
+{
+"t": "ゴジラ迎撃作戦「ゴジラ-0.0特別展」開催記念！特別フード 「新たな絶望 ゴジラ-0.0カレー」",
+"u": "https://article.auone.jp/8ca4ff5c-afb3-4e32-abd1-6d2621dce97a",
+"s": "au Webポータル"
+}
+],
+"n": 100
+},
+{
+"t": "南田 南田 弁護士 は 天才 肌",
+"trafico": "100+",
+"fecha": "2026-12-15T15:20+01:00",
+"noticias": [
+{
+"t": "【南田南弁護士は天才肌】湊人の姉ちゃん役 女優にネット見覚え「どこかで見た」朝ドラで重要人物の一人だった！「セツさん」「村上穂乃佳だ」（スポーツ報知）",
+"u": "https://news.yahoo.co.jp/articles/caa66f63fc96a1fa9b03e58bb3ee81401e8a5584",
+"s": "Yahoo!ニュース"
+},
+{
+"t": "『電影少女』桂正和、パンツ一枚の美女描きネットざわつく「どういう状況」",
+"u": "https://www.oricon.co.jp/news/2499752/photo/3/",
+"s": "オリコンニュース"
+},
+{
+"t": "【実際の投稿】「風薫るの夕凪やん」村上穂乃佳、『南田南弁護士』出演時のオフショ「あー思い出した」",
+"u": "https://www.chunichi.co.jp/article/1353639",
+"s": "中日新聞Web"
+}
+],
+"n": 100
+},
+{
+"t": "萩本欽一",
+"trafico": "100+",
+"fecha": "2026-12-15T15:10+01:00",
+"noticias": [
+{
+"t": "萩本欽一 自身の葬儀で弔辞を読む人物を指名 「今のところ」と名を挙げたファミリーメンバーとは？（スポニチアネックス）",
+"u": "https://news.yahoo.co.jp/articles/8f293c4627d3aa2cf37916ed8d8d9a4267b30c67",
+"s": "Yahoo!ニュース"
+},
+{
+"t": "萩本欽一 自身の葬儀で弔辞を読む人物を指名 「今のところ」と名を挙げたファミリーメンバーとは？ (2026年12月15日掲載)",
+"u": "https://news.livedoor.com/topics/detail/33066748/",
+"s": "ライブドアニュース"
+},
+{
+"t": "85歳・萩本欽一が「探すのに50年かかった」という人物 「私の求めていた笑いができる」と絶賛",
+"u": "https://www.sponichi.co.jp/entertainment/news/2026/12/15/kiji/20261215s00041000178000c.html",
+"s": "スポニチ Sponichi Annex"
+}
+],
+"n": 100
+}
+]
+}
+},
+"wikipedia": {
+"es": {
+"lang": "es",
+"ok": true,
+"items": [
+{
+"t": "Pasqual Maragall",
+"v": 76540,
+"movil": 0.83,
+"u": "https://es.wikipedia.org/wiki/Pasqual_Maragall"
+},
+{
+"t": "Joel Huiqui",
+"v": 58829,
+"movil": 0.94,
+"u": "https://es.wikipedia.org/wiki/Joel_Huiqui"
+},
+{
+"t": "Andrés Gudiño",
+"v": 40144,
+"movil": 0.94,
+"u": "https://es.wikipedia.org/wiki/Andrés_Gudiño"
+},
+{
+"t": "Club de Fútbol Cruz Azul",
+"v": 28235,
+"movil": 0.86,
+"u": "https://es.wikipedia.org/wiki/Club_de_Fútbol_Cruz_Azul"
+},
+{
+"t": "Lee Majors",
+"v": 26938,
+"movil": 0.84,
+"u": "https://es.wikipedia.org/wiki/Lee_Majors"
+},
+{
+"t": "Primera División de México",
+"v": 25918,
+"movil": 0.81,
+"u": "https://es.wikipedia.org/wiki/Primera_División_de_México"
+},
+{
+"t": "Asesinato de JonBenét Ramsey",
+"v": 25059,
+"movil": 0.91,
+"u": "https://es.wikipedia.org/wiki/Asesinato_de_JonBenét_Ramsey"
+},
+{
+"t": "G20",
+"v": 22007,
+"movil": 0.75,
+"u": "https://es.wikipedia.org/wiki/G20"
+},
+{
+"t": "Javier González Ferrari",
+"v": 16694,
+"movil": 0.88,
+"u": "https://es.wikipedia.org/wiki/Javier_González_Ferrari"
+},
+{
+"t": "Diana Garrigosa Laspeñas",
+"v": 14818,
+"movil": 0.9,
+"u": "https://es.wikipedia.org/wiki/Diana_Garrigosa_Laspeñas"
+},
+{
+"t": "Roberto Alvarado",
+"v": 14588,
+"movil": 0.91,
+"u": "https://es.wikipedia.org/wiki/Roberto_Alvarado"
+},
+{
+"t": "Copa Libertadores 2027",
+"v": 12875,
+"movil": 0.64,
+"u": "https://es.wikipedia.org/wiki/Copa_Libertadores_2027"
+},
+{
+"t": "Daniel Ortega",
+"v": 12511,
+"movil": 0.9,
+"u": "https://es.wikipedia.org/wiki/Daniel_Ortega"
+},
+{
+"t": "Dani Martín",
+"v": 12337,
+"movil": 0.95,
+"u": "https://es.wikipedia.org/wiki/Dani_Martín"
+},
+{
+"t": "Deen Castronovo",
+"v": 11836,
+"movil": 0.87,
+"u": "https://es.wikipedia.org/wiki/Deen_Castronovo"
+},
+{
+"t": "Gabriel Milito",
+"v": 10145,
+"movil": 0.9,
+"u": "https://es.wikipedia.org/wiki/Gabriel_Milito"
+},
+{
+"t": "Pornografía",
+"v": 9003,
+"movil": 0.96,
+"u": "https://es.wikipedia.org/wiki/Pornografía"
+},
+{
+"t": "Los Calis",
+"v": 8997,
+"movil": 0.84,
+"u": "https://es.wikipedia.org/wiki/Los_Calis"
+},
+{
+"t": "Ernest Maragall",
+"v": 8364,
+"movil": 0.83,
+"u": "https://es.wikipedia.org/wiki/Ernest_Maragall"
+},
+{
+"t": "Alma Ezcurra",
+"v": 8230,
+"movil": 0.81,
+"u": "https://es.wikipedia.org/wiki/Alma_Ezcurra"
+},
+{
+"t": "Alan Mozo",
+"v": 8167,
+"movil": 0.93,
+"u": "https://es.wikipedia.org/wiki/Alan_Mozo"
+},
+{
+"t": "Blanca Suárez",
+"v": 8106,
+"movil": 0.91,
+"u": "https://es.wikipedia.org/wiki/Blanca_Suárez"
+},
+{
+"t": "Club Deportivo Guadalajara (México)",
+"v": 8000,
+"movil": 0.84,
+"u": "https://es.wikipedia.org/wiki/Club_Deportivo_Guadalajara_(México)"
+},
+{
+"t": "Avengers: Doomsday",
+"v": 7787,
+"movil": 0.75,
+"u": "https://es.wikipedia.org/wiki/Avengers:_Doomsday"
+},
+{
+"t": "Farrah Fawcett",
+"v": 7551,
+"movil": 0.86,
+"u": "https://es.wikipedia.org/wiki/Farrah_Fawcett"
+}
+],
+"descartados_bots": [],
+"dia": "2026-12-14",
+"url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/es.wikipedia/all-access/2026/12/14"
+},
+"en": {
+"lang": "en",
+"ok": true,
+"items": [
+{
+"t": "Lee Majors",
+"v": 385034,
+"movil": 0.75,
+"u": "https://en.wikipedia.org/wiki/Lee_Majors"
+},
+{
+"t": "Killing of JonBenét Ramsey",
+"v": 275118,
+"movil": 0.85,
+"u": "https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey"
+},
+{
+"t": "Avengers: Doomsday",
+"v": 193043,
+"movil": 0.67,
+"u": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+},
+{
+"t": ".xxx",
+"v": 164874,
+"movil": 0.98,
+"u": "https://en.wikipedia.org/wiki/.xxx"
+},
+{
+"t": "Deen Castronovo",
+"v": 162964,
+"movil": 0.75,
+"u": "https://en.wikipedia.org/wiki/Deen_Castronovo"
+},
+{
+"t": "Deaths in 2026",
+"v": 156043,
+"movil": 0.46,
+"u": "https://en.wikipedia.org/wiki/Deaths_in_2026"
+},
+{
+"t": "The Lord of the Rings: The Hunt for Gollum",
+"v": 130078,
+"movil": 0.57,
+"u": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Hunt_for_Gollum"
+},
+{
+"t": "Dick Van Dyke",
+"v": 119991,
+"movil": 0.82,
+"u": "https://en.wikipedia.org/wiki/Dick_Van_Dyke"
+},
+{
+"t": "Killing of Jacky Jie Cai Liang",
+"v": 119127,
+"movil": 0.72,
+"u": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
+},
+{
+"t": "G20",
+"v": 107176,
+"movil": 0.59,
+"u": "https://en.wikipedia.org/wiki/G20"
+},
+{
+"t": "Paul Martin",
+"v": 105055,
+"movil": 0.72,
+"u": "https://en.wikipedia.org/wiki/Paul_Martin"
+},
+{
+"t": "Patsy Ramsey",
+"v": 86761,
+"movil": 0.88,
+"u": "https://en.wikipedia.org/wiki/Patsy_Ramsey"
+},
+{
+"t": "Ramayana (2026 film)",
+"v": 84349,
+"movil": 0.87,
+"u": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)"
+},
+{
+"t": "John Bennett Ramsey",
+"v": 83376,
+"movil": 0.88,
+"u": "https://en.wikipedia.org/wiki/John_Bennett_Ramsey"
+},
+{
+"t": "Eetha",
+"v": 81542,
+"movil": 0.89,
+"u": "https://en.wikipedia.org/wiki/Eetha"
+},
+{
+"t": "Dario Amodei",
+"v": 80885,
+"movil": 0.68,
+"u": "https://en.wikipedia.org/wiki/Dario_Amodei"
+},
+{
+"t": "Farrah Fawcett",
+"v": 75179,
+"movil": 0.76,
+"u": "https://en.wikipedia.org/wiki/Farrah_Fawcett"
+},
+{
+"t": "Ansel Adams",
+"v": 67748,
+"movil": 0.85,
+"u": "https://en.wikipedia.org/wiki/Ansel_Adams"
+},
+{
+"t": "Dune: Part Three",
+"v": 67225,
+"movil": 0.62,
+"u": "https://en.wikipedia.org/wiki/Dune:_Part_Three"
+},
+{
+"t": "Gadi Eisenkot",
+"v": 67059,
+"movil": 0.62,
+"u": "https://en.wikipedia.org/wiki/Gadi_Eisenkot"
+},
+{
+"t": "Eamonn Holmes",
+"v": 65065,
+"movil": 0.82,
+"u": "https://en.wikipedia.org/wiki/Eamonn_Holmes"
+},
+{
+"t": "List of highest-grossing Indian films",
+"v": 63004,
+"movil": 0.85,
+"u": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films"
+},
+{
+"t": "Nithya Raman",
+"v": 60579,
+"movil": 0.76,
+"u": "https://en.wikipedia.org/wiki/Nithya_Raman"
+},
+{
+"t": "Jeff Bezos",
+"v": 59370,
+"movil": 0.82,
+"u": "https://en.wikipedia.org/wiki/Jeff_Bezos"
+},
+{
+"t": "Karen Velez",
+"v": 57776,
+"movil": 0.77,
+"u": "https://en.wikipedia.org/wiki/Karen_Velez"
+}
+],
+"descartados_bots": [],
+"dia": "2026-12-14",
+"url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/12/14"
+}
+}
+}
