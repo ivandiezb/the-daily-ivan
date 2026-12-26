@@ -1,0 +1,3118 @@
+{
+"fecha": "2026-12-25",
+"hora": "16:50",
+"google": {
+"ES": {
+"geo": "ES",
+"url": "https://trends.google.com/trending/rss?geo=ES",
+"ok": true,
+"items": [
+{
+"t": "errenteria",
+"trafico": "200+",
+"fecha": "2026-12-25T16:30+01:00",
+"noticias": [
+{
+"t": "Tenso arresto en una zona de ocio de Errenteria: la Ertzaintza recurre a las defensas ante un grupo que intentó liberar al detenido",
+"u": "https://www.diariovasco.com/gipuzkoa/tenso-arresto-zona-ocio-errenteria-ertzaintza-recurre-defensas-20261225134805-nt.html",
+"s": "El Diario Vasco"
+},
+{
+"t": "Un grupo de personas intenta liberar por la fuerza en Errenteria (Guipúzcoa) a un detenido por desobediencia",
+"u": "https://www.teleprensa.com/nacional-3/grupo-personas-intenta-liberar-fuerza-errenteria-guipuzcoa-detenido-desobediencia/202612251322192588619.html",
+"s": "Teleprensa"
+},
+{
+"t": "Un grupo intenta liberar a un detenido de la Ertzaintza junto a una discoteca de Errenteria",
+"u": "https://www.upday.com/es/actualidad/un-grupo-intenta-liberar-a-un-detenido-de-la-ertzaintza-junto-a-una-discoteca-de/k3d0k79",
+"s": "upday News"
+}
+],
+"n": 200
+},
+{
+"t": "victoria secret",
+"trafico": "200+",
+"fecha": "2026-12-25T16:30+01:00",
+"noticias": [
+{
+"t": "UPDATE: Chattanooga police investigating Hamilton Place Mall fight; say behavior is ‘unacceptable’",
+"u": "https://www.local3news.com/local-news/update-chattanooga-police-investigating-hamilton-place-mall-fight-say-behavior-is-unacceptable/article_f42d2e8b-ac3a-48bb-b71c-aee3b68d326f.html",
+"s": "Local 3 News"
+},
+{
+"t": "CPD continues investigation into Hamilton Place fight, works to hold suspects accountable",
+"u": "https://newschannel9.com/news/local/chattanooga-police-respond-to-fight-involving-multiple-women-at-hamilton-place",
+"s": "WTVC"
+},
+{
+"t": "Viral mall brawl in Chattanooga results in lifetime bans from property",
+"u": "https://www.wsmv.com/2026/12/23/viral-mall-brawl-chattanooga-results-lifetime-bans-property/",
+"s": "WSMV"
+}
+],
+"n": 200
+},
+{
+"t": "cartelera cine",
+"trafico": "500+",
+"fecha": "2026-12-25T16:10+01:00",
+"noticias": [
+{
+"t": "Cartelera de Navidad en Algeciras | Cine Yelmo",
+"u": "https://www.algecirasalminuto.es/cultura/cartelera-navidad-algeciras/",
+"s": "Algeciras Al Minuto"
+},
+{
+"t": "Dune 3, Jumanji: Mundo abierto, Angry Birds 3 y otras películas para disfrutar en el cine esta Navidad",
+"u": "https://www.expansion.com/fueradeserie/cultura/album/2026/12/25/cine-navidad-dune-3-jumanji-mundo-abierto-angry-birds-3-muchas-peliculas.html",
+"s": "Expansión"
+},
+{
+"t": "\"De película\" celebra la Navidad con cine familiar, de autor y un documental que ha roto la taquilla",
+"u": "https://www.rtve.es/play/audios/de-pelicula-en-radio-5/pelicula-radio-5-pelicula-celebra-navidad-cine-familiar-autor-documental-roto-taquilla-25-12-26/17370399/",
+"s": "RTVE.es"
+}
+],
+"n": 500
+},
+{
+"t": "año cero el nacimiento de cristo",
+"trafico": "100+",
+"fecha": "2026-12-25T16:10+01:00",
+"noticias": [
+{
+"t": "Año cero: El nacimiento de Cristo: La historia más grande mal contada (**)",
+"u": "https://www.elmundo.es/cultura/cine/2026/12/24/6b2d48c4fdddff183b8b4588.html",
+"s": "El Mundo"
+},
+{
+"t": "'Año cero: El nacimiento de Cristo', un amor más fuerte que la muerte",
+"u": "https://www.lavanguardia.com/cultura/20261225/11716552/ano-cero-nacimiento-cristo-amor-mas-fuerte-muerte.html",
+"s": "La Vanguardia"
+},
+{
+"t": "Herodes vuelve por Navidad en el nuevo taquillazo bíblico de Hollywood",
+"u": "https://www.rtve.es/noticias/20261223/herodes-vuelve-por-navidad-nuevo-taquillazo-biblico-hollywood/17365978.shtml",
+"s": "RTVE.es"
+}
+],
+"n": 100
+},
+{
+"t": "málaga",
+"trafico": "500+",
+"fecha": "2026-12-25T16:00+01:00",
+"noticias": [
+{
+"t": "El Málaga rebusca fondos para su límite salarial",
+"u": "https://www.marca.com/futbol/malaga/2026/12/25/malaga-rebusca-fondos-limite-salarial.html",
+"s": "MARCA"
+},
+{
+"t": "Fichajes Málaga CF: Palancas y aguinaldos de Navidad para Corona",
+"u": "https://www.malagahoy.es/malaga_cf/fichajes-malaga-cf-palancas-aguinaldos_0_2008812082.html",
+"s": "Málaga Hoy"
+},
+{
+"t": "El Málaga exprime sus cuentas para fichar",
+"u": "https://as.com/futbol/primera/el-malaga-exprime-sus-cuentas-para-fichar-f202612-n/",
+"s": "Diario AS"
+}
+],
+"n": 500
+},
+{
+"t": "misa",
+"trafico": "200+",
+"fecha": "2026-12-25T16:00+01:00",
+"noticias": [
+{
+"t": "Navidad en Sandringham: la comitiva más corta en un año muy largo para la familia real británica",
+"u": "https://elpais.com/gente/2026-12-25/navidad-en-sandringham-la-comitiva-mas-corta-en-un-ano-muy-largo-para-la-familia-real-britanica.html",
+"s": "EL PAÍS"
+},
+{
+"t": "La reina Camilla se cae a última hora de la misa navideña de Sandringham: una sonada ausencia por causa de fuerza mayor",
+"u": "https://www.hola.com/realeza/casa_inglesa/20261225942963/reina-camilla-ausente-misa-navidena-sandringham-causa-fuerza-mayor/",
+"s": "HOLA"
+},
+{
+"t": "Una Navidad sin Camilla (que se recupera de una gripe): Carlos III celebra con Guillermo, Kate y (no todos) sus nietos en Sandringham",
+"u": "https://www.revistavanityfair.es/articulos/una-navidad-sin-camilla-que-se-recupera-de-una-gripe-carlos-iii-celebra-con-guillermo-kate-y-sus-nietos-en-sandringham",
+"s": "Vanity Fair España"
+}
+],
+"n": 200
+},
+{
+"t": "carmen lomana",
+"trafico": "500+",
+"fecha": "2026-12-25T15:50+01:00",
+"noticias": [
+{
+"t": "Carmen Lomana (78 años): “¿Cuánto tiempo llevo que no me ha abrazado nadie, que no he hecho el amor?\"",
+"u": "https://www.vanitatis.elconfidencial.com/famosos/2026-12-25/carmen-lomana-reflexion-soledad-intimidad-1qrt_4493430/",
+"s": "Vanitatis"
+},
+{
+"t": "Carmen Lomana reivindica el deseo y la intimidad tras el duelo",
+"u": "https://beritajejaring.co.id/es/carmen-lomana-intimidad-vida-duelo",
+"s": "BeritaJejaring.co.id"
+},
+{
+"t": "Carmen Lomana (78 años): \"Yo ahora casi es cuando peor vivo, en comparación con cómo vivíamos Guillermo y yo\"",
+"u": "https://www.vanitatis.elconfidencial.com/famosos/2026-12-21/carmen-lomana-ahora-es-cuando-peor-vivo-recuerdos-fallecimiento-marido-reflexion-famosos-1qrt_4488291/",
+"s": "Vanitatis"
+}
+],
+"n": 500
+},
+{
+"t": "de qué murió george michael",
+"trafico": "200+",
+"fecha": "2026-12-25T15:50+01:00",
+"noticias": [
+{
+"t": "George Michael, 10 años de su propio 'Last Christmas': la triste paradoja del cantante que amaba la Navidad y murió un 25 de diciembre",
+"u": "https://www.hola.com/actualidad/20261225940805/george-michael-10-anyos-muerte-last-christmas/",
+"s": "HOLA"
+},
+{
+"t": "Diez años sin George Michael: la fortuna, la generosidad y las canciones del hombre que nos regaló la Navidad más bailada",
+"u": "https://www.vanitatis.elconfidencial.com/celebrities/2026-12-25/diez-anos-george-michael-fortuna-generosidad-navidad-mas-bailada_4492188/",
+"s": "Vanitatis"
+},
+{
+"t": "10 años sin George Michael en 10 fotos curiosas del icónico cantante",
+"u": "https://www.20minutos.es/gente/10-anos-sin-george-michael-10-fotos-curiosas-iconico-cantante_7074339_1.html",
+"s": "20 Minutos"
+}
+],
+"n": 200
+},
+{
+"t": "profesor",
+"trafico": "5000+",
+"fecha": "2026-12-25T15:40+01:00",
+"noticias": [
+{
+"t": "La defensa de un docente a los que dicen que la vida del profesor es demasiado buena: \"¿Por qué no opositas?\"",
+"u": "https://www.huffingtonpost.es/virales/la-defensa-docente-dicen-vida-profesor-demasiado-buena-por-que-opositas-f202612.html",
+"s": "El HuffPost"
+},
+{
+"t": "Procesados un profesor y una profesora de la Escuela Waldorf Munay de Zaragoza por delitos sexuales contra menores de entre 3 y 6 años",
+"u": "https://elpais.com/sociedad/2026-12-23/procesados-un-profesor-y-una-profesora-de-la-escuela-waldorf-munay-de-zaragoza-por-delitos-sexuales-contra-menores-de-entre-3-y-6-anos.html",
+"s": "EL PAÍS"
+},
+{
+"t": "Procesados dos trabajadores de la guardería Waldorf Munay de Zaragoza por presuntas agresiones sexuales a once menores",
+"u": "https://www.elperiodicodearagon.com/sucesos/sucesos-aragon/2026/12/23/procesados-trabajadores-guarderia-waldorf-munay-137788461.html",
+"s": "El Periódico de Aragón"
+}
+],
+"n": 5000
+},
+{
+"t": "nico paz",
+"trafico": "500+",
+"fecha": "2026-12-25T15:40+01:00",
+"noticias": [
+{
+"t": "Obsesión Nico Paz",
+"u": "https://as.com/futbol/internacional/obsesion-nico-paz-f202612-n/",
+"s": "Diario AS"
+},
+{
+"t": "¡Ojo Real Madrid! El Bayern Múnich acecha a Nico Paz",
+"u": "https://www.fichajes.com/a7096789806952832916-ojo-real-madrid-el-bayern-munich-acecha-a-nico-paz",
+"s": "Fichajes.com"
+},
+{
+"t": "Valores de mercado Serie A: Nico Paz, en el club de los 100 M€; Ramón no toca techo",
+"u": "https://www.transfermarkt.es/valores-de-mercado-serie-a-nico-paz-en-el-club-de-los-100-m-euro-ramon-no-toca-techo/view/news/492630",
+"s": "Transfermarkt"
+}
+],
+"n": 500
+}
+]
+},
+"US": {
+"geo": "US",
+"url": "https://trends.google.com/trending/rss?geo=US",
+"ok": true,
+"items": [
+{
+"t": "nieve",
+"trafico": "500+",
+"fecha": "2026-12-25T16:30+01:00",
+"noticias": [
+{
+"t": "Aquí tienes un repaso a las peores tormentas de nieve de la historia de Chicago",
+"u": "https://secretchicago.com/es/las-peores-tormentas-de-nieve-de-la-historia-de-chicago/",
+"s": "Secret Chicago"
+},
+{
+"t": "Clima hoy en EEUU, viernes 25 de diciembre 2026: Navidad con frío y nieve en Nueva York; heladas en Florida",
+"u": "https://www.univision.com/shows/la-voz-de-la-manana/clima-hoy-en-eeuu-viernes-25-de-diciembre-2026-frio-y-nieve-en-nueva-york-heladas-en-florida-video",
+"s": "Univision"
+},
+{
+"t": "New York tuvo una jornada de lluvia intensa y alta humedad durante este jueves 24 de diciembre",
+"u": "https://tn.com.ar/estados-unidos/clima/2026/12/24/como-estara-el-clima-en-new-york-este-jueves-24-de-diciembre/",
+"s": "TN"
+}
+],
+"n": 500
+},
+{
+"t": "harlan coben netflix thriller comparison",
+"trafico": "200+",
+"fecha": "2026-12-25T16:20+01:00",
+"noticias": [
+{
+"t": "Netflix's New Harlan Coben Replacement Thriller is Officially One of the Biggest Shows on Streaming With 660 Million Mins",
+"u": "https://www.imdb.com/news/ni66165869/?ref_=ttnw_art_perm",
+"s": "IMDb"
+},
+{
+"t": "Netflix's 8-Episode Psychological Thriller Beats Harlan Coben at His Own Game",
+"u": "https://collider.com/the-beast-in-me-netflix-psychological-thriller-beats-harlan-coben/",
+"s": "Collider"
+},
+{
+"t": "Netflix’s 8-Part Thriller Based On A Harlan Coben Bestseller Is The Perfect Weekend Binge",
+"u": "https://screenrant.com/stay-close-netflix-harlan-coben-bestselling-thriller-series-weekend-binge/",
+"s": "ScreenRant"
+}
+],
+"n": 200
+},
+{
+"t": "plymouth nh flooding",
+"trafico": "200+",
+"fecha": "2026-12-25T16:10+01:00",
+"noticias": [
+{
+"t": "Updates from first responders as NH residents prepare for flooding expected to peak into Christmas Day",
+"u": "https://www.wcax.com/2026/12/24/nh-residents-prepare-flooding-expected-peak-into-christmas-day/",
+"s": "WCAX"
+},
+{
+"t": "Saco River in Conway predicted to hit major flood stage",
+"u": "https://www.wmtw.com/article/saco-river-in-conway-predicted-to-hit-major-flood-stage/74793011",
+"s": "WMTW"
+},
+{
+"t": "UPDATE: Flood warning still in effect for much of Northern NH through Christmas Day",
+"u": "https://www.nhpr.org/nh-news/2026-12-24/nh-newhampshre-flooding-flood-pemigewasset-saco-suncook-rivers-dangerous-weather-christmas",
+"s": "New Hampshire Public Radio"
+}
+],
+"n": 200
+},
+{
+"t": "robert irwin",
+"trafico": "1000+",
+"fecha": "2026-12-25T16:00+01:00",
+"noticias": [
+{
+"t": "Australian celebrities Christmas: Kylie Minouge, Jules Neale, Robert Irwin all celebrate in style",
+"u": "https://thewest.com.au/entertainment/celebrity/australian-celebrities-christmas-kylie-minouge-jules-neale-robert-irwin-all-celebrate-in-style-c-23340462",
+"s": "The West Australian"
+}
+],
+"n": 1000
+},
+{
+"t": "reese witherspoon",
+"trafico": "200+",
+"fecha": "2026-12-25T16:00+01:00",
+"noticias": [
+{
+"t": "Quote Of The Day By Reese Witherspoon: 'My Mom Was Honest With Me And Said, You Need To...'",
+"u": "https://www.tvline.com/2336165/quote-of-the-day-reese-witherspoon-postpartum-depression/",
+"s": "TVLine"
+},
+{
+"t": "Reese Witherspoon Discusses Postpartum Depression and Mental Health",
+"u": "https://peradaban.id/en/reese-witherspoon-postpartum-depression",
+"s": "Peradaban.id"
+},
+{
+"t": "Reese Witherspoon Discusses Postpartum Depression Risks",
+"u": "https://www.limapagi.id/en/reese-witherspoon-postpartum-depression",
+"s": "Limapagi"
+}
+],
+"n": 200
+},
+{
+"t": "mookie betts",
+"trafico": "200+",
+"fecha": "2026-12-25T15:50+01:00",
+"noticias": [
+{
+"t": "Dodgers and Reds Agreed to a Trade After Mookie Betts' All-Star Season",
+"u": "https://athlonsports.com/mlb/los-angeles-dodgers/mookie-betts-dodgers-gavin-lux-trade-reds-2025-shortstop",
+"s": "Athlon Sports"
+},
+{
+"t": "Local News & Breaking News - Find out what’s happening in your neighborhood and across the country",
+"u": "https://www.newsbreak.com/nl/general-politics-military-1IPyBgJO",
+"s": "NewsBreak: Local News & Alerts"
+},
+{
+"t": "Dodgers Traded Gavin Lux After Moving Betts to Shortstop",
+"u": "https://cwibc.co.id/en/dodgers-lux-betts-shortstop-trade",
+"s": "cwibc.co.id"
+}
+],
+"n": 200
+},
+{
+"t": "clarence munyai",
+"trafico": "200+",
+"fecha": "2026-12-25T15:50+01:00",
+"noticias": [
+{
+"t": "South African sprinter Munyai dies aged 28",
+"u": "https://www.reuters.com/sports/south-african-sprinter-munyai-dies-aged-28-2026-12-25/",
+"s": "Reuters"
+},
+{
+"t": "UPDATE | South African sprint star Clarence Munyai dies",
+"u": "https://www.news24.com/southafrica/news/south-african-sprint-star-clarence-munyai-dies-20261225/",
+"s": "News24"
+},
+{
+"t": "Tragedy as 200m record holder, 28, dies suddenly leaving athletics in mourning",
+"u": "https://www.the-sun.com/sport/17495680/clarence-munyai-dead-athletics-south-africa/",
+"s": "The Sun"
+}
+],
+"n": 200
+},
+{
+"t": "toronto blue jays",
+"trafico": "500+",
+"fecha": "2026-12-25T15:40+01:00",
+"noticias": [
+{
+"t": "2027 ZiPS Projections: Toronto Blue Jays",
+"u": "https://blogs.fangraphs.com/2027-zips-projections-toronto-blue-jays/",
+"s": "FanGraphs"
+},
+{
+"t": "Toronto Blue Jays: Here How Projection Models Anticipate Team's Starting Rotation Performing",
+"u": "https://roundtable.io/sports/mlb/bluejays/news/toronto-blue-jays-here-how-projection-models-anticipate-teams-starting-rotation-performing",
+"s": "roundtable.io"
+},
+{
+"t": "Cody Ponce Faces Uncertainty for Fifth Starter Spot with Blue Jays",
+"u": "https://www.chosun.com/english/sports-en/2026/12/18/XET2QWBWHZCGFCBL3HUXZUFS7Y/",
+"s": "조선일보"
+}
+],
+"n": 500
+},
+{
+"t": "iphone 15",
+"trafico": "200+",
+"fecha": "2026-12-25T15:40+01:00",
+"noticias": [
+{
+"t": "Ultimate Gaming Phone iPhone 18 Pro vs 17 Pro",
+"u": "https://tech.yahoo.com/videos/ultimate-gaming-phone-iphone-18-170000403.html",
+"s": "Yahoo Tech"
+},
+{
+"t": "iPhone 12 vs iPhone 18 Pro: What Changes, What Still Fits",
+"u": "https://adigitalboom.com/guides/iphone-12-vs-iphone-18/",
+"s": "Digital Boom"
+},
+{
+"t": "iPhone 18 vs iPhone 18 Pro: Expected differences",
+"u": "https://www.phonearena.com/reviews/iPhone-18-vs-iPhone-18-Pro-Expected-differences_id8108",
+"s": "PhoneArena"
+}
+],
+"n": 200
+},
+{
+"t": "kelly ripa",
+"trafico": "200+",
+"fecha": "2026-12-25T15:40+01:00",
+"noticias": [
+{
+"t": "Kelly Ripa Reveals the ‘Arcane’ Soap Opera Rule for Intimate Bed Scenes: ‘Always Awkward’",
+"u": "https://parade.com/news/kelly-ripa-reveals-the-arcane-soap-opera-rule-for-intimate-bed-scenes-always-awkward",
+"s": "Parade Magazine"
+},
+{
+"t": "Kelly Ripa fell in love with Mark Consuelos on set — but their love scenes were 'always awkward'",
+"u": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/kelly-ripa-fell-love-mark-215316129.html",
+"s": "Yahoo"
+},
+{
+"t": "Kelly Ripa Remembers Filming ‘Awkward’ Love Scenes Before Intimacy Coordinators",
+"u": "https://closerweekly.com/kelly-ripa-remembers-filming-awkward-love-scenes-before-intimacy-coordinators/",
+"s": "closerweekly.com"
+}
+],
+"n": 200
+}
+]
+},
+"GB": {
+"geo": "GB",
+"url": "https://trends.google.com/trending/rss?geo=GB",
+"ok": true,
+"items": [
+{
+"t": "singer",
+"trafico": "500+",
+"fecha": "2026-12-25T16:30+01:00",
+"noticias": [
+{
+"t": "Singer Sam Garrett issues urgent plea after brother goes missing in Portugal",
+"u": "https://www.independent.co.uk/news/world/europe/sam-garrett-brother-missing-portugal-aljezur-b3108065.html",
+"s": "The Independent"
+},
+{
+"t": "Brother, 39, of Brit singer-songwriter is killed after being hit by lorry in Portugal near hols hotspot",
+"u": "https://www.thesun.co.uk/news/41501374/41501374/",
+"s": "The Sun"
+},
+{
+"t": "Brother of British singer-songwriter is killed by lorry in Portugal",
+"u": "https://www.dailymail.com/news/article-16393305/Brother-British-singer-songwriter-killed-lorry-Portugal.html",
+"s": "Daily Mail"
+}
+],
+"n": 500
+},
+{
+"t": "mauricio pochettino",
+"trafico": "500+",
+"fecha": "2026-12-25T16:20+01:00",
+"noticias": [
+{
+"t": "Confirmed: Our Boxing Day press conference",
+"u": "https://www.manutd.com/en/news/confirmed-our-boxing-day-press-conference-26-december-2026",
+"s": "Manchester United"
+},
+{
+"t": "Man Utd transfers: Mauricio Pochettino's struggling side face most significant transfer window ever - but do they have money to spend?",
+"u": "https://www.skysports.com/football/news/13626463/man-utd-transfers",
+"s": "Sky Sports"
+},
+{
+"t": "Mauricio Pochettino demands 'warriors' in Man United January transfer push",
+"u": "https://www.espn.co.uk/football/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
+"s": "ESPN"
+}
+],
+"n": 500
+},
+{
+"t": "jennifer grey",
+"trafico": "200+",
+"fecha": "2026-12-25T16:20+01:00",
+"noticias": [
+{
+"t": "Charlie Sheen Reveals Crush on Jennifer Grey During Red Dawn",
+"u": "https://cwibc.co.id/en/sheen-grey-red-dawn-crush",
+"s": "cwibc.co.id"
+},
+{
+"t": "Charlie Sheen Confesses to Having a ‘Really Big Crush' on Jennifer Grey While Filming ‘Red Dawn'",
+"u": "https://ca.style.yahoo.com/charlie-sheen-confesses-having-really-200152833.html",
+"s": "Yahoo Lifestyle Canada"
+},
+{
+"t": "Charlie Sheen Says He Had a Crush on Jennifer Grey During Red Dawn",
+"u": "https://gadget.qoo10.co.id/en/news/charlie-sheen-crush-jennifer-grey-red-dawn/",
+"s": "gadget.qoo10.co.id"
+}
+],
+"n": 200
+},
+{
+"t": "david walliams",
+"trafico": "100+",
+"fecha": "2026-12-25T16:20+01:00",
+"noticias": [
+{
+"t": "I always hated Little Britain – rot was at the heart of everything David Walliams did",
+"u": "https://www.independent.co.uk/voices/david-walliams-little-britain-girls-grooming-b3098294.html",
+"s": "The Independent"
+},
+{
+"t": "Comedian Lucy Beaumont to deliver Channel 4’s alternative Christmas message",
+"u": "https://www.theguardian.com/media/2026/dec/23/lucy-beaumont-channel-4-alternative-christmas-message-david-walliams",
+"s": "The Guardian"
+},
+{
+"t": "Lucy Beaumont her show have been ‘turned down’ since Walliams whistleblowing",
+"u": "https://www.independent.co.uk/arts-entertainment/tv/news/lucy-beaumont-david-walliams-tv-shows-b3106908.html",
+"s": "The Independent"
+}
+],
+"n": 100
+},
+{
+"t": "david attenborough",
+"trafico": "500+",
+"fecha": "2026-12-25T16:10+01:00",
+"noticias": [
+{
+"t": "10 great David Attenborough nature documentaries to watch now",
+"u": "https://www.mercurynews.com/2026/12/24/10-great-david-attenborough-nature-documentaries-to-watch-now/",
+"s": "The Mercury News"
+},
+{
+"t": "10 great David Attenborough nature documentaries to watch now",
+"u": "https://www.dailygazette.com/tribune/10-great-david-attenborough-nature-documentaries-to-watch-now/article_44b4abd0-8b99-534b-aa62-c844e9866ef7.html",
+"s": "The Daily Gazette"
+},
+{
+"t": "National Geographic Traveller Selects 10 David Attenborough Documentaries",
+"u": "https://beritajejaring.co.id/en/attenborough-nature-documentary-selection",
+"s": "BeritaJejaring.co.id"
+}
+],
+"n": 500
+},
+{
+"t": "daniel radcliffe",
+"trafico": "200+",
+"fecha": "2026-12-25T16:10+01:00",
+"noticias": [
+{
+"t": "Harry Potter fans praise 'classy' Daniel Radcliffe for shady dig at two former co-stars",
+"u": "https://metro.co.uk/2026/12/22/harry-potter-fans-praise-classy-daniel-radcliffe-shady-dig-two-former-co-stars-29859126/",
+"s": "Metro.co.uk"
+},
+{
+"t": "Daniel Radcliffe Says ‘I Don’t Want to Be’ Harry Potter Again: ‘I Just Don’t Have the Desire’ to Return for ‘Cursed Child’",
+"u": "https://variety.com/2026/film/news/daniel-radcliffe-rejects-harry-potter-return-cursed-child-1236981863/",
+"s": "Variety"
+},
+{
+"t": "Daniel Radcliffe doesn't \"have the desire\" to reprise his role as Harry Potter in Harry Potter and the Cursed Child, unlike some of his co-stars. Read more below.",
+"u": "https://www.facebook.com/deadline/posts/daniel-radcliffe-doesnt-have-the-desire-to-reprise-his-role-as-harry-potter-in-h/1531789725488029/",
+"s": "Facebook"
+}
+],
+"n": 200
+},
+{
+"t": "nfl schedule",
+"trafico": "200+",
+"fecha": "2026-12-25T16:10+01:00",
+"noticias": [
+{
+"t": "NFL news roundup: Jaguars QB Trevor Lawrence clears concussion protocol; Broncos LB Alex Singleton (ankle) to miss rest of regular season",
+"u": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-24",
+"s": "NFL.com"
+},
+{
+"t": "3 Most Important Things Jaguars' Liam Coen Said About Cowboys: Trevor Lawrence's Week",
+"u": "https://www.si.com/nfl/jaguars/onsi/3-most-important-things-jacksonville-liam-coen-said-about-cowboys-trevor-lawrence-s-week",
+"s": "Sports Illustrated"
+},
+{
+"t": "Trevor Lawrence clears protocol for Dallas trip as Bucs miss Irving and Anzalone again",
+"u": "https://www.fullaccessmagazine.com/2026/12/25/trevor-lawrence-clears-protocol-for-dallas-trip-as-bucs-miss-irving-and-anzalone-again/",
+"s": "Full Access Magazine"
+}
+],
+"n": 200
+},
+{
+"t": "idris elba",
+"trafico": "200+",
+"fecha": "2026-12-25T16:00+01:00",
+"noticias": [
+{
+"t": "King and Idris Elba take part in TikTok trend to tease documentary",
+"u": "https://www.telegraph.co.uk/royal-family/2026/12/22/king-idris-elba-tiktok-netflix-documentary/",
+"s": "The Telegraph"
+},
+{
+"t": "King Charles proves he learned from the best by embracing Queen Elizabeth's greatest skill",
+"u": "https://www.womanandhome.com/life/royal-news/king-charles-queen-elizabeth-greatest-skills-trend/",
+"s": "Woman & Home"
+},
+{
+"t": "King Charles Filming a Meme Video Was Not on My 2026 Bingo Card",
+"u": "https://www.purewow.com/news/king-charles-social-media-meme",
+"s": "PureWow"
+}
+],
+"n": 200
+},
+{
+"t": "strictly christmas special 2026",
+"trafico": "1000+",
+"fecha": "2026-12-25T16:00+01:00",
+"noticias": [
+{
+"t": "Strictly Come Dancing Christmas Special 2026 celebrities and pro dancers tease fun, festive, sparkly ballroom spectacular",
+"u": "https://www.bbc.co.uk/mediacentre/mediapacks/strictly-come-dancing-christmas-2026-celebrities",
+"s": "BBC"
+},
+{
+"t": "Lewis Cope opens up about balancing hard work and fun for the 'Strictly Come Dancing' 2026 Christmas Special",
+"u": "https://entertainment-focus.com/2026/12/24/lewis-cope-opens-up-about-balancing-hard-work-and-fun-for-the-strictly-come-dancing-2026-christmas-special/",
+"s": "Entertainment Focus"
+},
+{
+"t": "Picks Of The Day: Friday 25th December 2026, what to watch today",
+"u": "https://www.tvzoneuk.com/post/picksoftheday-fri25dec26",
+"s": "TV Zone UK"
+}
+],
+"n": 1000
+},
+{
+"t": "warwick davis",
+"trafico": "200+",
+"fecha": "2026-12-25T16:00+01:00",
+"noticias": [
+{
+"t": "Who is Warwick Davis? The Flitwick actor back for HBO's Harry Potter, from Star Wars to Willow",
+"u": "https://www.nacionale.com/en/articles/who-is-warwick-davis-flitwick-hbo-harry-potter-willow-star-wars-griphook",
+"s": "Nacionale"
+}
+],
+"n": 200
+}
+]
+},
+"FR": {
+"geo": "FR",
+"url": "https://trends.google.com/trending/rss?geo=FR",
+"ok": true,
+"items": [
+{
+"t": "stade toulousain",
+"trafico": "1000+",
+"fecha": "2026-12-25T16:30+01:00",
+"noticias": [
+{
+"t": "Stade Toulousain : le pilier Rodrigue Neti absent trois semaines",
+"u": "https://www.lequipe.fr/Rugby/Actualites/Stade-toulousain-le-pilier-rodrigue-neti-absent-trois-semaines/1753078",
+"s": "L'Équipe"
+},
+{
+"t": "Top 14 – Toulouse : Neti reviendra en 2027",
+"u": "https://www.rugby365.fr/toulouse-neti-reviendra-en-2027-10897169.html",
+"s": "Rugby365"
+},
+{
+"t": "Stade Toulousain : les nouvelles tombent pour Neti et Barassi, absent pour de longues semaines",
+"u": "https://www.quinzemondial.com/top-14/stade-toulousain-les-nouvelles-tombent-pour-neti-et-barassi-absent-pour-de-longues-semaines-832327",
+"s": "Quinze Mondial"
+}
+],
+"n": 1000
+},
+{
+"t": "sète",
+"trafico": "500+",
+"fecha": "2026-12-25T16:30+01:00",
+"noticias": [
+{
+"t": "Un incendie se déclare le jour de Noël dans un commerce de Sète : une vingtaine de personnes prises en charge par les pompiers",
+"u": "https://www.midilibre.fr/2026/12/25/un-incendie-se-declare-le-jour-de-noel-dans-un-commerce-de-sete-immeuble-evacue-les-pompiers-sont-sur-place-13719711.php",
+"s": "Midi Libre"
+},
+{
+"t": "Un magasin prend feu à Sète, une vingtaine de personnes évacuées",
+"u": "https://www.ici.fr/occitanie/herault-34/sete/un-magasin-prend-feu-a-sete-une-vingtaine-de-personnes-evacuees-8769285",
+"s": "ici.fr"
+},
+{
+"t": "Sète : un magasin informatique touché par un incendie le jour de Noël, une vingtaine de personnes évacuée",
+"u": "https://echo-des-tribunes.com/herault-tribune/articles/sete-un-magasin-informatique-touche-par-un-incendie-le-jour-de-noel-une-vingtaine-de-personnes-evacuee",
+"s": "Echo des Tribunes"
+}
+],
+"n": 500
+},
+{
+"t": "rtx 6080",
+"trafico": "200+",
+"fecha": "2026-12-25T16:30+01:00",
+"noticias": [
+{
+"t": "RTX 6080 : 20 Go, bus 320 bits, date et prix attendus",
+"u": "https://www.hardwarecooking.fr/rtx-6080-20-go-bus-320-bits-date-sortie-ces-2027/",
+"s": "HardwareCooking"
+},
+{
+"t": "La GeForce RTX 6090 aura une conception fondamentalement différente de celle de la GeForce RTX 5090.",
+"u": "https://fr.gamegpu.com/news/zhelezo/geforce-rtx-6090-poluchit-printsipialno-inoj-dizajn-po-sravneniyu-s-geforce-rtx-5090",
+"s": "GameGPU"
+},
+{
+"t": "GeForce RTX 6090 et 6080 dès 2027 ? Une fuite déjà contestée",
+"u": "https://www.generation-nt.com/actualites/geforce-rtx-6090-6080-2027-fuite-contestee-2086432",
+"s": "Génération NT"
+}
+],
+"n": 200
+},
+{
+"t": "les numériques",
+"trafico": "200+",
+"fecha": "2026-12-25T16:30+01:00",
+"noticias": [
+{
+"t": "C'est officiel : l'UE change les normes et à partir de février les appareils mobiles devront incorporer une fonction pour allonger leur vie utile",
+"u": "https://www.lesnumeriques.com/batterie-externe/c-est-officiel-l-ue-change-les-normes-et-a-partir-de-fevrier-les-appareils-mobiles-devront-incorporer-une-fonction-pour-allonger-leur-vie-utile-n269907.html",
+"s": "Les Numériques"
+},
+{
+"t": "Ce qui change avec les normes des appareils mobiles et leur durée de vie",
+"u": "https://www.20minutes.fr/high-tech/4271968-20261224-change-normes-appareils-mobiles-duree-vie-partir-fevrier-2027",
+"s": "20 Minutes"
+},
+{
+"t": "Les batteries des appareils devront être amovibles en Europe dès 2027, mais…",
+"u": "https://www.phonandroid.com/les-batteries-des-appareils-devront-etre-amovibles-en-europe-des-2027-mais.html",
+"s": "PhonAndroid"
+}
+],
+"n": 200
+},
+{
+"t": "mobland",
+"trafico": "200+",
+"fecha": "2026-12-25T16:30+01:00",
+"noticias": [
+{
+"t": "‘I’ll have my head up a turkey, pretending I’m not on TV!’ Janet McTeer on magic, monsters and coping with Harry Potter nerves",
+"u": "https://www.theguardian.com/tv-and-radio/2026/dec/18/janet-mcteer-harry-potter-tv-series-interview",
+"s": "The Guardian"
+},
+{
+"t": "What the cast of HBO’s Harry Potter have said about JK Rowling’s trans views",
+"u": "https://www.thepinknews.com/2026/12/24/what-the-cast-of-hbos-harry-potter-have-said-about-jk-rowlings-trans-views/",
+"s": "PinkNews"
+},
+{
+"t": "'Harry Potter' actress Janet McTeer says she is 'deeply supportive' of trans people",
+"u": "https://www.out.com/gay-tv-shows/harry-potter-janet-mcteer-trans-people",
+"s": "Out Magazine"
+}
+],
+"n": 200
+},
+{
+"t": "ederson",
+"trafico": "100+",
+"fecha": "2026-12-25T16:30+01:00",
+"noticias": [
+{
+"t": "OL, Nice : Ederson remporte une nouvelle bataille contre le cancer",
+"u": "https://www.footmercato.net/a2243956548873567885-ol-nice-ederson-remporte-une-nouvelle-bataille-contre-le-cancer",
+"s": "Foot Mercato"
+},
+{
+"t": "Ederson, ancien joueur de Nice et de l'OL, à nouveau en rémission d'un cancer",
+"u": "https://rmcsport.bfmtv.com/football/ligue-1/ederson-ancien-joueur-de-nice-et-de-l-ol-a-nouveau-en-remission-d-un-cancer_AV-202612250150.html",
+"s": "RMC Sport"
+},
+{
+"t": "OL : Ederson donne de bonnes nouvelles après son dernier cycle de chimiothérapie",
+"u": "https://www.butfootballclub.fr/1724397-ol-ederson-donne-de-bonnes-nouvelles-apres-son-dernier-cycle-de-chimiotherapie/",
+"s": "But! Football Club"
+}
+],
+"n": 100
+},
+{
+"t": "incendie strasbourg",
+"trafico": "100+",
+"fecha": "2026-12-25T16:30+01:00",
+"noticias": [
+{
+"t": "« C’est Noël aujourd’hui et mon appartement est en feu » : un incendie se déclare dans le quartier de l'Esplanade",
+"u": "https://www.dna.fr/faits-divers-justice/2026/12/25/c-est-noel-aujourd-hui-et-mon-appartement-est-en-feu-un-incendie-se-declare-dans-le-quartier-de-l-esplanade",
+"s": "Dernières Nouvelles D'Alsace (DNA)"
+},
+{
+"t": "Strasbourg : un important incendie est en cours dans le secteur Krutenau / Esplanade",
+"u": "https://pokaa.fr/2026/12/25/strasbourg-un-important-incendie-est-en-cours-dans-le-secteur-krutenau-esplanade/",
+"s": "Pokaa"
+},
+{
+"t": "Un incendie en cours dans le quartier de l'Esplanade à Strasbourg : un tir de feu d'artifice aurait embrasé la toiture",
+"u": "https://france3-regions.franceinfo.fr/grand-est/alsace/un-incendie-est-en-cours-dans-le-quartier-de-l-esplanade-a-strasbourg-un-tir-de-feu-d-artifice-aurait-embrase-la-toiture-3471581.html",
+"s": "France 3 Régions"
+}
+],
+"n": 100
+},
+{
+"t": "virements bancaires noël",
+"trafico": "500+",
+"fecha": "2026-12-25T16:20+01:00",
+"noticias": [
+{
+"t": "Virements bancaires suspendus : prenez vos précautions !",
+"u": "https://www.tf1.fr/tf1/jt-20h/videos/virements-bancaires-suspendus-prenez-vos-precautions_xt-20261224-0267.html",
+"s": "TF1+"
+},
+{
+"t": "Les dates à avoir en tête pour bien gérer ses virements bancaires de la fin d’année",
+"u": "https://www.huffingtonpost.fr/france/article/a-noel-et-au-nouvel-an-vous-avez-interet-a-anticiper-vos-virements-bancaires-clx1_376433.html",
+"s": "Le HuffPost"
+},
+{
+"t": "Crédit Mutuel, CIC : dès ce soir, plus aucun virement instantané ni Wero jusqu'au lundi 28 décembre",
+"u": "https://www.capital.fr/votre-argent/credit-mutuel-cic-des-ce-soir-plus-aucun-virement-instantane-ni-wero-jusqu-au-lundi-28-decembre-1532872",
+"s": "Capital.fr"
+}
+],
+"n": 500
+},
+{
+"t": "james bond film",
+"trafico": "100+",
+"fecha": "2026-12-25T16:20+01:00",
+"noticias": [
+{
+"t": "Margot Robbie Rumored for Villeneuve’s James Bond — Margaret Qualley Still Leads Bond Girl Odds",
+"u": "https://www.worldofreel.com/blog/2026/12/24/margot-robbie-rumored-for-villeneuves-james-bond-margaret-qualley-still-leads-bond-girl-odds",
+"s": "World of Reel"
+},
+{
+"t": "Margot Robbie Rumored In Talks For Robert Pattinson’s James Bond Movie",
+"u": "https://cosmicbook.news/margot-robbie-bond",
+"s": "Cosmic Book News"
+},
+{
+"t": "Margot Robbie's Bond girl rumours leave fans clashing",
+"u": "https://www.geo.tv/latest/696488-margot-robbies-bond-girl-rumours-leave-fans-clashing",
+"s": "Geo News"
+}
+],
+"n": 100
+},
+{
+"t": "mohamed salah noël",
+"trafico": "2000+",
+"fecha": "2026-12-25T16:10+01:00",
+"noticias": [
+{
+"t": "Fidèle à sa tradition, Mohamed Salah a publié sa photo de Noël qui fait souvent polémique",
+"u": "https://rmcsport.bfmtv.com/football/championnat-turquie/fidele-a-sa-tradition-mohamed-salah-a-publie-sa-photo-de-noel-qui-fait-souvent-polemique_AV-202612250120.html",
+"s": "RMC Sport"
+},
+{
+"t": "Mohamed Salah partage une photo de Noël avec sa famille",
+"u": "https://karlobag.eu/fr/sport/mohamed-salah-et-sa-famille-celebrent-noel-avec-une-photo-devenue-une-tradition-jvn37/",
+"s": "KarloBag.eu"
+},
+{
+"t": "Süper Lig: Mohamed Salah perpétue sa tradition annuelle et publie une photo de famille pour Noël",
+"u": "https://m.dongqiudi.com/fr/article/100104924",
+"s": "懂球帝"
+}
+],
+"n": 2000
+}
+]
+},
+"DE": {
+"geo": "DE",
+"url": "https://trends.google.com/trending/rss?geo=DE",
+"ok": true,
+"items": [
+{
+"t": "albert grønbæk",
+"trafico": "200+",
+"fecha": "2026-12-25T16:30+01:00",
+"noticias": [
+{
+"t": "Albert Grønbæk: HSV-Star verlobt sich mit Milliarden-Erbin",
+"u": "https://www.bild.de/unterhaltung/stars-und-leute/albert-grnbk-hsv-star-verlobt-sich-mit-milliarden-erbin-6b2e5ec7a11b8fcd31848b73",
+"s": "BILD"
+},
+{
+"t": "Bundesliga-Profi verlobt! Seine Zukünftige steckt ihn finanziell locker in die Tasche",
+"u": "https://www.tag24.de/sport/fussball/verein/hsv/glueck-in-der-liebe-albert-groenbaek-und-christine-brunsborg-machen-es-offiziell-3559744",
+"s": "TAG24"
+},
+{
+"t": "HSV-Profi Albert Grönbaek verkündet Verlobung mit millionenschwerer Jysk-Erbin",
+"u": "https://www.abendblatt.de/sport/hsv/article414023705/hsv-profi-albert-groenbaek-verkuendet-verlobung-mit-millionenschwerer-jysk-erbin.html",
+"s": "Hamburger Abendblatt"
+}
+],
+"n": 200
+},
+{
+"t": "hund",
+"trafico": "2000+",
+"fecha": "2026-12-25T16:20+01:00",
+"noticias": [
+{
+"t": "Können Hunde ihre Geschwister nach langer Zeit noch wiedererkennen?",
+"u": "https://www.bild.de/leben-wissen/haustiere/koennen-hunde-ihre-geschwister-nach-langer-zeit-noch-wiedererkennen-6b1a9a8d916d214ba02bba85",
+"s": "BILD"
+},
+{
+"t": "Einige Hunde können ihre Mutter auch zwei Jahre nach der Trennung am Geruch erkennen",
+"u": "https://www.upday.com/de/einige-hunde-konnen-ihre-mutter-auch-zwei-jahre-nach-der-trennung-am-geruch-erkennen/es0fyrc",
+"s": "upday News"
+},
+{
+"t": "Was Hunde und Katzen alles verschlucken – von Rouladen bis Weihnachtskugeln",
+"u": "https://www.shz.de/lokales/neumuenster/artikel/hund-verschluckt-acht-rouladen-kuriose-notfaelle-zu-weihnachten-51598859",
+"s": "shz"
+}
+],
+"n": 2000
+},
+{
+"t": "avengers doomsday tobey maguire",
+"trafico": "200+",
+"fecha": "2026-12-25T16:20+01:00",
+"noticias": [
+{
+"t": "Russo Brothers Share Every Detail About Spider-Man’s Surprise Appearance in Avengers: Doomsday",
+"u": "https://www.cbr.com/russo-brothers-share-every-spider-man-avengers-doomsday-detail/",
+"s": "Comic Book Resources"
+},
+{
+"t": "Avengers: Doomsday – Og Spider-Man Tobey Is Still Alive & Marvel May Have Already Given Us The Proof!",
+"u": "https://www.imdb.com/news/ni66167026/?ref_=int_nwr_2",
+"s": "IMDb"
+},
+{
+"t": "Is Tobey Maguire Returning in ‘Avengers: Secret Wars’? New Fan Theory Suggests Spider-Man Survived ‘Doomsday’",
+"u": "https://www.jubileecast.com/articles/42081/20261220/is-tobey-maguire-returning-in-avengers-secret-wars-new-fan-theory-suggests-spider-man-survived-doomsday.htm",
+"s": "JubileeCast"
+}
+],
+"n": 200
+},
+{
+"t": "frontalzusammenstoß",
+"trafico": "100+",
+"fecha": "2026-12-25T16:20+01:00",
+"noticias": [
+{
+"t": "Hebertshausen: Frau bei Frontalzusammenstoß lebensgefährlich verletzt",
+"u": "https://www.sueddeutsche.de/muenchen/dachau/polizei-hebertshausen-unfall-lebensgefahr-verletzt-li.3600972",
+"s": "SZ.de"
+},
+{
+"t": "Frau in Lebensgefahr: Heli landete auf Fahrbahn - Strecke war komplett gesperrt",
+"u": "https://www.nordbayern.de/polizeiberichte/frau-in-lebensgefahr-heli-landete-auf-fahrbahn-strecke-war-komplett-gesperrt-polizei-1.15405450",
+"s": "Nordbayern"
+},
+{
+"t": "Unfall im Landkreis Dachau: Frau bei Frontalzusammenstoß lebensgefährlich verletzt",
+"u": "https://www.stern.de/gesellschaft/regional/bayern/unfall-im-landkreis-dachau--frau-bei-frontalzusammenstoss-lebensgefaehrlich-verletzt-38741374.html",
+"s": "STERN.de"
+}
+],
+"n": 100
+},
+{
+"t": "dsds judith gestorben",
+"trafico": "5000+",
+"fecha": "2026-12-25T16:10+01:00",
+"noticias": [
+{
+"t": "Judith Lefeber: Ex-DSDS-Star mit nur 45 Jahren gestorben",
+"u": "https://www.bild.de/unterhaltung/stars-und-leute/judith-lefeber-ex-dsds-star-mit-nur-45-jahren-gestorben-6b2d12465a25007e0a36a4e2",
+"s": "BILD"
+},
+{
+"t": "Ex-DSDS-Teilnehmerin aus Rheda-Wiedenbrück stirbt plötzlich mit nur 45 Jahren",
+"u": "https://www.nw.de/lokal/kreis_guetersloh/rheda_wiedenbrueck/24492569_Ex-DSDS-Teilnehmerin-aus-Rheda-Wiedenbrueck-stirbt-ploetzlich-mit-nur-45-Jahren.html",
+"s": "Neue Westfälische"
+},
+{
+"t": "Frühere DSDS-Kandidatin Judith Lefeber aus Rheda-Wiedenbrück gestorben",
+"u": "https://www.die-glocke.de/kreis-guetersloh/rheda-wiedenbrueck/artikel/fruehere-dsds-kandidatin-judith-lefeber-aus-rheda-wiedenbrueck-gestorben-1798106103",
+"s": "Die Glocke"
+}
+],
+"n": 5000
+},
+{
+"t": "silvester",
+"trafico": "2000+",
+"fecha": "2026-12-25T16:10+01:00",
+"noticias": [
+{
+"t": "Silvester als Wendepunkt: Diese 4 Sternzeichen starten befreit ins Jahr 2027",
+"u": "https://www.bunte.de/family/leben/silvester-als-wendepunkt-diese-4-sternzeichen-starten-befreit-ins-jahr-2027_631ff1cc-2fee-4a52-855b-5849f72899c4.html",
+"s": "BUNTE.de"
+},
+{
+"t": "Cosmic Match Check: Dein Liebeshoroskop für die Woche vom 28. Dezember 2026 bis 03. Januar 2027",
+"u": "https://www.instyle.de/lifestyle/horoskop/liebeshoroskop-fuer-aktuelle-woche-vom-28-dezember-2026-bis-03-januar-2027",
+"s": "InStyle"
+},
+{
+"t": "Raunächte: Diese 4 Sternzeichen stehen 2027 vor einem großen Neuanfang",
+"u": "https://www.bild.de/leben-wissen/raunaechte-diese-4-sternzeichen-stehen-2027-vor-einem-grossen-neuanfang-6b2a26e59418357c2b2fc3f6",
+"s": "BILD"
+}
+],
+"n": 2000
+},
+{
+"t": "trump china chips",
+"trafico": "500+",
+"fecha": "2026-12-25T16:10+01:00",
+"noticias": [
+{
+"t": "China warns of global economic chaos over US chip law",
+"u": "https://www.bbc.com/news/articles/c9x22ny8pjpno",
+"s": "BBC"
+},
+{
+"t": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+"u": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+"s": "The Guardian"
+},
+{
+"t": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+"u": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+"s": "Reuters"
+}
+],
+"n": 500
+},
+{
+"t": "zhang zhizhen",
+"trafico": "500+",
+"fecha": "2026-12-25T16:00+01:00",
+"noticias": [
+{
+"t": "Anmeldefrist verstrichen: Tennis-Profi verpasst Australian Open",
+"u": "https://www.sport1.de/news/tennis/grand-slams/2026/12/australian-open-zhang-verpasst-turnier-wegen-agenten",
+"s": "SPORT1"
+},
+{
+"t": "Australian Open Blow as Former Top-31 Star Misses Entry Due to Agent’s Costly Error",
+"u": "https://www.newsbreak.com/essentially-sports-363861119/5090469017526-australian-open-blow-as-former-top-31-star-misses-entry-due-to-agent-s-costly-error",
+"s": "NewsBreak: Local News & Alerts"
+},
+{
+"t": "Zhang Zhizhen to miss Australian Open 2027 over agent error",
+"u": "https://karlobag.eu/en/sports/zhang-zhizhen-to-miss-the-2027-australian-open-after-his-agent-failed-to-meet-th-7wc06/",
+"s": "KarloBag.eu"
+}
+],
+"n": 500
+},
+{
+"t": "geldautomat",
+"trafico": "500+",
+"fecha": "2026-12-25T16:00+01:00",
+"noticias": [
+{
+"t": "Halberstadt: 78-Jährige am Geldautomaten beraubt",
+"u": "https://www.zeit.de/news/2026-12/25/78-jaehrige-am-geldautomaten-beraubt",
+"s": "DIE ZEIT"
+},
+{
+"t": "Heiligabend: 78-Jährige in der Bank ausgeraubt",
+"u": "https://www.mdr.de/nachrichten/sachsen-anhalt/magdeburg/harz/audio-raub-heilig-abend-geldautomat-seniorin-100.html",
+"s": "MDR.de"
+},
+{
+"t": "Überfall am Geldautomaten in Halberstadt: Unbekannter stößt Frau um und stiehlt Bargeld",
+"u": "https://www.tagesschau.de/inland/regional/sachsenanhalt/frau-raub-geldautomat,raub-geldautomat-100.html",
+"s": "tagesschau.de"
+}
+],
+"n": 500
+},
+{
+"t": "laura siegemund",
+"trafico": "100+",
+"fecha": "2026-12-25T16:00+01:00",
+"noticias": [
+{
+"t": "Deutscher Tennis-Star Siegemund verkündet frohe Botschaft",
+"u": "https://www.sport1.de/news/tennis/2026/12/tennisspielerin-siegemund-erwartet-erstes-kind",
+"s": "SPORT1"
+},
+{
+"t": "An Weihnachten: Deutscher Tennisstar verkündet Schwangerschaft",
+"u": "https://www.t-online.de/sport/mehr-sport/tennis/id_101592386/laura-siegemund-verkuendet-schwangerschaft-an-weihnachten-wunder-.html",
+"s": "T-Online"
+},
+{
+"t": "Siegemund erwartet Nachwuchs: „Das schönste Geschenk“",
+"u": "https://www.focus.de/sport/tennis/siegemund-erwartet-nachwuchs-das-schoenste-geschenk_a27017ea-b922-4d1b-8033-b62e5b38cac8.html",
+"s": "FOCUS online"
+}
+],
+"n": 100
+}
+]
+},
+"IT": {
+"geo": "IT",
+"url": "https://trends.google.com/trending/rss?geo=IT",
+"ok": true,
+"items": [
+{
+"t": "famiglia reale",
+"trafico": "200+",
+"fecha": "2026-12-25T16:30+01:00",
+"noticias": [
+{
+"t": "Il Natale dei Windsor, senza Camilla a letto con l'influenza. William, Kate e Re Carlo alla messa a Sandringham",
+"u": "https://www.corriere.it/esteri/26_dicembre_25/il-natale-dei-windsor-senza-camilla-a-letto-con-l-influenza-william-kate-e-re-carlo-alla-messa-a-sandringham-617d4887-5bff-423f-b813-fe6ccce4exlk.shtml",
+"s": "Corriere della Sera"
+},
+{
+"t": "Natale a Sandringham, Carlo III alla messa con la famiglia reale: Camilla assente per l'influenza",
+"u": "https://stream24.ilsole24ore.com/video/mondo/natale-sandringham-carlo-iii-messa-la-famiglia-reale-camilla-assente-l-influenza/AJ34o0wC",
+"s": "Il Sole 24 ORE"
+},
+{
+"t": "Natale a Sandringham: Carlo III, Harry lontano e il panettone di Massari",
+"u": "https://www.ilfattoquotidiano.it/2026/12/24/il-natale-di-carlo-camilla-william-e-kate-senza-harry-e-meghan-dal-panettone-di-iginio-massari-al-bizzarro-rituale-a-cui-dovranno-sottoporsi-gli-invitati/8612645/",
+"s": "Il Fatto Quotidiano"
+}
+],
+"n": 200
+},
+{
+"t": "lotteria",
+"trafico": "2000+",
+"fecha": "2026-12-25T16:20+01:00",
+"noticias": [
+{
+"t": "Gli operai dello stabilimento comprano un biglietto da 20 euro alla lotteria di Natale e vincono 580 milioni",
+"u": "https://europa.today.it/attualita/operai-michelin-vincono-lotteria-natale-580-milioni-biglietto-20-euro-spagna.html",
+"s": "Europa Today"
+},
+{
+"t": "Un'intera città vince El Gordo: 808 milioni ad Aranda de Duero",
+"u": "https://www.ilfattoquotidiano.it/2026/12/24/ognuno-di-noi-ha-sempre-pensato-vorrei-vivere-un-momento-del-genere-unintera-cittadina-gioca-20-euro-alla-lotteria-di-natale-e-vince-808-milioni-di-euro-lincredibile-vicenda-ad-aranda-de-du/8612487/",
+"s": "Il Fatto Quotidiano"
+},
+{
+"t": "«Serviranno a pagare il mutuo»: gruppo di operai vince 580 milioni di euro alla lotteria di Natale",
+"u": "https://www.ilmattino.it/schede/lotteria_natale_11076_aranda_duero_operai_michelin-la_festa-2-9969108.html",
+"s": "Il Mattino"
+}
+],
+"n": 2000
+},
+{
+"t": "marcus thuram",
+"trafico": "100+",
+"fecha": "2026-12-25T16:20+01:00",
+"noticias": [
+{
+"t": "Serie A top goalscorers of 2026 calendar year: Nobody comes close to Malen",
+"u": "https://sports.yahoo.com/soccer/articles/serie-top-goalscorers-2026-calendar-130000995.html",
+"s": "Yahoo Sports"
+},
+{
+"t": "From Malen to Esposito, the true number nine is back. Altobelli: “At last”. Giordano: “Defenders have got worse”",
+"u": "https://www.repubblica.it/en/sport/football/serie-a/2026/12/17/news/from_malen_to_pio_the_return_of_the_true_number_9_altobelli_at_last_giordano_defenders_have_got_worse-425802023/",
+"s": "la Repubblica"
+},
+{
+"t": "Marcus Thuram nel mirino della Premier League: la posizione dell'Inter e il punto sul rinnovo",
+"u": "https://www.calciomercato.com/notizie/marcus-thuram-nel-mirino-della-premier-league-la-posizione-dell-inter-e-il-punto-sul-rinnovo/blt822cea482b5830b9",
+"s": "Calciomercato"
+}
+],
+"n": 100
+},
+{
+"t": "coscrizione",
+"trafico": "200+",
+"fecha": "2026-12-25T16:10+01:00",
+"noticias": [
+{
+"t": "Putin firma un decreto sulla coscrizione militare nel 2027",
+"u": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/putin-firma-un-decreto-sulla-coscrizione-militare-nel-2027_98b138ae-951a-4b2e-a4f5-d06081e14df9.html",
+"s": "ANSA"
+},
+{
+"t": "Putin chiama alle armi 286 mila russi: come sta preparando il suo esercito per il 2027 e perché",
+"u": "https://www.lastampa.it/esteri/2026/12/25/news/putin_chiama_alle_armi_286_mila_russi_come_sta_preparando_il_suo_esercito_per_il_2027_e_perche-15836535/",
+"s": "La Stampa"
+},
+{
+"t": "Mosca richiama 286 mila coscritti nel 2027 con il decreto Putin",
+"u": "https://www.sbircialanotizia.it/articoli/2026/12/25/putin-decreto-coscrizione-militare-2027-286mila-w6p9c/",
+"s": "Sbircia la Notizia Magazine"
+}
+],
+"n": 200
+},
+{
+"t": "a13",
+"trafico": "200+",
+"fecha": "2026-12-25T16:10+01:00",
+"noticias": [
+{
+"t": "Woman, 24, dies in Christmas Eve tunnel crash in Canning Town",
+"u": "https://www.mylondon.news/news/east-london-news/woman-24-dies-christmas-eve-35103313",
+"s": "My London"
+},
+{
+"t": "Pictures show impact of A13 closure following fatal Christmas Eve crash",
+"u": "https://cedarnews.net/newstasks/1335402/pictures-show-impact-a13-closure-fatal-christmas/",
+"s": "cedarnews.net"
+},
+{
+"t": "Police seal off London flyover after Christmas Eve crash leaves one dead",
+"u": "https://www.london-now.co.uk/news/26846017.canning-town-flyover-person-dies-crash-road-shut/",
+"s": "London Now"
+}
+],
+"n": 200
+},
+{
+"t": "giochi gratis steam natale",
+"trafico": "200+",
+"fecha": "2026-12-25T16:10+01:00",
+"noticias": [
+{
+"t": "Steam ha altri 8 giochi gratis da scaricare per Natale",
+"u": "https://www.spaziogames.it/notizie/steam-ha-altri-8-giochi-gratis-da-scaricare-ora",
+"s": "SpazioGames"
+},
+{
+"t": "Saldi invernali di Steam fino al 4 gennaio: sconti su Resident Evil Requiem e giochi sotto i 10 euro",
+"u": "https://www.smartworld.it/news/saldi-invernali-steam-sconti-giochi-pc.html",
+"s": "SmartWorld"
+},
+{
+"t": "Steam Winter Sale: Mythwright propone sconti fino all'80% su TerraTech e altri giochi",
+"u": "https://www.kotaworld.it/games/7978-steam-winter-sale-mythwright-propone-sconti-fino-all80-su-terratech-e-altri-giochi",
+"s": "Kotaworld"
+}
+],
+"n": 200
+},
+{
+"t": "diletta leotta",
+"trafico": "500+",
+"fecha": "2026-12-25T16:00+01:00",
+"noticias": [
+{
+"t": "Diletta Leotta dice tutto: la telefonata di De Laurentiis, lo sfogo di Allegri, la Carrà, Serena Williams, Messi e Ronaldo",
+"u": "https://www.virgilio.it/sport/diletta-leotta-dice-tutto-la-telefonata-di-de-laurentiis-lo-sfogo-di-allegri-la-carra-serena-williams-messi-e-ronaldo-985695",
+"s": "Virgilio"
+},
+{
+"t": "Diletta Leotta: \"Stupita dalla telefonata di De Laurentiis dopo Atalanta-Napoli, capisco l'adrenalina di Allegri\"",
+"u": "https://www.calciomercato.com/notizie/diletta-leotta-stupita-dalla-telefonata-di-de-laurentiis-dopo-atalanta-napoli-capisco-l-adrenalina-di-allegri/blt62121673c7218e3e",
+"s": "Calciomercato"
+},
+{
+"t": "Diletta Leotta racconta i retroscena della telefonata di De Laurentiis: le parlavano in cuffia dalla regia",
+"u": "https://www.fanpage.it/sport/calcio/diletta-leotta-racconta-i-retroscena-della-telefonata-di-de-laurentiis-le-parlavano-in-cuffia-dalla-regia/",
+"s": "Fanpage"
+}
+],
+"n": 500
+},
+{
+"t": "ippica",
+"trafico": "100+",
+"fecha": "2026-12-25T16:00+01:00",
+"noticias": [
+{
+"t": "Calendario corse ippiche 2027: il Derby Italiano di galoppo torna a Roma, cresce il montepremi del trotto e si rafforzano i grandi eventi",
+"u": "https://www.grandeippicaitaliana.it/news/calendario-corse-ippiche-2027-il-derby-italiano-di-galoppo-torna-a-roma-cresce-il-montepremi-del-trotto-e-si-rafforzano-i-grandi-eventi/",
+"s": "Grande Ippica Italiana"
+},
+{
+"t": "Roma, riconoscimento di Zètema Progetto Cultura società di corse per l’annualità 2027: il decreto",
+"u": "https://www.grandeippicaitaliana.it/news/roma-riconoscimento-di-zetema-progetto-cultura-societa-di-corse-per-lannualita-2027-il-decreto/",
+"s": "Grande Ippica Italiana"
+},
+{
+"t": "ULTIMA DI GALOPPO DEL 2026 ALL’IPPODROMO SNAI SAN SIRO: LUNEDÌ 28 LA 66^ GIORNATA CON SEI CORSE A PARTIRE DALLE ORE 14:10 CON IN EVIDENZA GLI HANDICAP PER I PREMI SCUDERIA MIAMI, PREMIO SCUDERIA DELL’ELFO E S",
+"u": "https://www.ippodromisnai.it/ultima-di-galoppo-del-2026-allippodromo-snai-san-siro-lunedi-28-la-66-giornata-con-sei-corse-a-partire-dalle-ore-1410-con-in-evidenza-gli-handicap-per-i-premi-scuderia-miami-premio-scuder/",
+"s": "Ippodromi Snai"
+}
+],
+"n": 100
+},
+{
+"t": "carta d'identità cartacea italiana",
+"trafico": "5000+",
+"fecha": "2026-12-25T15:50+01:00",
+"noticias": [
+{
+"t": "Milleproroghe. Ecco tutte le misure per la sanità approvate in CdM: proroghe per personale, farmacie e non autosufficienza",
+"u": "https://www.quotidianosanita.it/governo-e-parlamento/milleproroghe-ecco-tutte-le-misure-per-la-sanit-approvate-in-cdm-proroghe-per-personale-farmacie-e-non-autosufficienza/",
+"s": "Quotidiano Sanità"
+},
+{
+"t": "La carta d’identità cartacea resterà valida fino alla fine del 2027",
+"u": "https://www.ilpost.it/2026/12/25/carta-didentita-cartacea-2027-proroga-scadenza/",
+"s": "Il Post"
+},
+{
+"t": "Contratti a tempo, ancora un rinvio: con la causale individuale nel 2027 possono durare fino a 24 mesi",
+"u": "https://www.repubblica.it/economia/2026/12/23/news/contratto_a_tempo_determinato_durata_24_mesi_causale_individuale_proroga-425822095/",
+"s": "la Repubblica"
+}
+],
+"n": 5000
+},
+{
+"t": "al montaz panettone",
+"trafico": "2000+",
+"fecha": "2026-12-25T15:20+01:00",
+"noticias": [
+{
+"t": "Dolci natalizi ritirati: escrementi di topo e allergeni nascosti",
+"u": "https://www.ilfattoquotidiano.it/2026/12/25/escrementi-di-topo-e-allergeni-non-dichiarati-scatta-lallerta-del-ministero-della-salute-per-il-panettone-eurospin-e-i-dolci-di-natale-al-montaz-ecco-tutti-i-marchi-e-i-lotti-richiamati/8612892/",
+"s": "Il Fatto Quotidiano"
+},
+{
+"t": "Panettoni artigianali, ravioli alla borragine e dolci richiamati",
+"u": "https://ilfattoalimentare.it/richiamo-panettoni-artiogianali-dolci-ravioli.html",
+"s": "Il Fatto Alimentare"
+},
+{
+"t": "Panettoni richiamati e dolci con escrementi di topi, i prodotti venduti a ridosso di Natale: gli avvisi del ministero della Salute",
+"u": "https://www.open.online/2026/12/25/natale-2026-panettoni-dolci-richiamati-elenco-lotti/",
+"s": "Open"
+}
+],
+"n": 2000
+}
+]
+},
+"PT": {
+"geo": "PT",
+"url": "https://trends.google.com/trending/rss?geo=PT",
+"ok": true,
+"items": [
+{
+"t": "coronavirus china",
+"trafico": "2000+",
+"fecha": "2026-12-25T16:10+01:00",
+"noticias": [
+{
+"t": "What to Know About the Mysterious New Coronavirus Cases in China",
+"u": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html",
+"s": "The New York Times"
+},
+{
+"t": "What to know about MERS cases in China after 1st cases reported in more than a decade",
+"u": "https://abcnews.com/Health/mers-cases-china-after-1st-cases-reported-decade/story?id=139088934",
+"s": "ABC News - Breaking News, Latest News and Videos"
+},
+{
+"t": "Statement of the WHO Technical Advisory Group on Virus Evolution (TAG-VE) on MERS-Coronavirus",
+"u": "https://www.who.int/news/item/24-12-2026-statement-of-the-who-technical-advisory-group-on-virus-evolution-(tag-ve)-on-mers-coronavirus",
+"s": "World Health Organization (WHO)"
+}
+],
+"n": 2000
+},
+{
+"t": "contacto",
+"trafico": "200+",
+"fecha": "2026-12-25T16:10+01:00",
+"noticias": [
+{
+"t": "Philippe Wilmes suspende mandato no conselho de administração da AMMD. O que muda?",
+"u": "https://www.contacto.lu/luxemburgo/philippe-wilmes-suspende-mandato-no-conselho-de-administracao-da-ammd.-o-que-muda/166741798.html",
+"s": "contacto.lu"
+},
+{
+"t": "Transfronteiriça francesa fazia duas horas de viagem por dia: “A creche no Luxemburgo é fantástica, mas…”",
+"u": "https://www.contacto.lu/fronteiras/transfronteirica-francesa-fazia-duas-horas-de-viagem-por-dia-a-creche-no-luxemburgo-e-fantastica-mas.../166667546.html",
+"s": "contacto.lu"
+},
+{
+"t": "Roubos em cemitérios continuam. Desta vez, foi o de Pétange",
+"u": "https://www.contacto.lu/luxemburgo/roubos-em-cemiterios-continuam.-desta-vez-foi-o-de-petange/166739521.html",
+"s": "contacto.lu"
+}
+],
+"n": 200
+},
+{
+"t": "abba",
+"trafico": "1000+",
+"fecha": "2026-12-25T16:00+01:00",
+"noticias": [
+{
+"t": "The Emily in Paris Season 6 Outfit Details You Must See",
+"u": "https://www.teenvogue.com/story/all-the-emily-in-paris-season-6-outfit-details",
+"s": "Teen Vogue"
+},
+{
+"t": "Gallery: The most memorable looks in ‘Emily in Paris’ history so far, from Lily Collins to Ashley Park and more",
+"u": "https://www.tatlerasia.com/style/fashion/most-memorable-looks-in-emily-in-paris-history",
+"s": "Tatler Asia"
+},
+{
+"t": "“We Had to Go Crazy”: ‘Emily in Paris’’s Costume Designer on the Show’s Grand Finale",
+"u": "https://www.vogue.com/article/emily-in-paris-season-six-costumes",
+"s": "Vogue"
+}
+],
+"n": 1000
+},
+{
+"t": "finlândia",
+"trafico": "2000+",
+"fecha": "2026-12-25T15:20+01:00",
+"noticias": [
+{
+"t": "Finlândia identifica míssil de cruzeiro russo no abate sobre o centro do país e descarta \"ato deliberado\"",
+"u": "https://www.dn.pt/internacional/finlndia-identifica-mssil-de-cruzeiro-russo-no-abate-sobre-o-centro-do-pas-e-descarta-ato-deliberado",
+"s": "Diário de Notícias"
+},
+{
+"t": "Presidente finlandês diz que objecto abatido na quarta-feira será míssil de cruzeiro russo, NATO condena incidente",
+"u": "https://www.publico.pt/2026/12/25/mundo/noticia/presidente-finlandes-objecto-abatido-quartafeira-sera-missil-cruzeiro-russo-nato-condena-incidente-2199445",
+"s": "Público"
+},
+{
+"t": "Bruxelas e Berlim condenam violação do espaço finlandês por \"provável\" míssel de cruzeiro russo",
+"u": "https://www.tsf.pt/mundo/artigo/bruxelas-e-berlim-condenam-violacao-do-espaco-finlandes-por-provavel-missel-de-cruzeiro-russo/18162639",
+"s": "TSF"
+}
+],
+"n": 2000
+},
+{
+"t": "obituário",
+"trafico": "100+",
+"fecha": "2026-12-25T15:10+01:00",
+"noticias": [
+{
+"t": "Obituário em Caxias e região: confira a lista de falecimentos desta sexta-feira 25/12",
+"u": "https://gauchazh.clicrbs.com.br/pioneiro/geral/noticia/2026/12/obituario-em-caxias-e-regiao-confira-a-lista-de-falecimentos-desta-sexta-feira-25-12-cmy1sx0w10184017mhzl0xhk9.html",
+"s": "GZH"
+},
+{
+"t": "Sepultamentos de quinta (24) na Serra Gaúcha",
+"u": "https://leouve.com.br/servicos/obitos/sepultamentos-de-quinta-24-na-serra-gaucha-2/",
+"s": "Leouve"
+},
+{
+"t": "Obituário em Caxias e região: confira a lista de falecimentos deste sábado 19/12",
+"u": "https://gauchazh.clicrbs.com.br/pioneiro/geral/noticia/2026/12/obituario-em-caxias-e-regiao-confira-a-lista-de-falecimentos-deste-sabado-19-12-cmxtc66si01sx017f5k637vkj.html",
+"s": "GZH"
+}
+],
+"n": 100
+},
+{
+"t": "franco mastantuono",
+"trafico": "500+",
+"fecha": "2026-12-25T15:00+01:00",
+"noticias": [
+{
+"t": "Matteo Moretto: \"La Fiorentina contactará con el Real Madrid para aclarar la situación de Mastantuono\"",
+"u": "https://www.marca.com/radio/2026/12/24/matteo-moretto-fiorentina-contactara-real-madrid-aclarar-situacion-mastantuono.html",
+"s": "MARCA"
+},
+{
+"t": "El Madrid no contempla el regreso de Mastantuono",
+"u": "https://as.com/futbol/el-madrid-no-contempla-el-regreso-de-mastantuono-f202612-n/",
+"s": "Diario AS"
+},
+{
+"t": "La joya más cara de River se quejó en Italia y Di Carlo está atento",
+"u": "https://elintransigente.com/2026/12/24/real-madrid-joya-mas-cara-river-quejo-italia-di-carlo-esta-atento/",
+"s": "El Intransigente"
+}
+],
+"n": 500
+},
+{
+"t": "aviação",
+"trafico": "500+",
+"fecha": "2026-12-25T15:00+01:00",
+"noticias": [
+{
+"t": "Despacho SM n.º 83, 24-12, SITAVA_RYANAIR e GROUNDLINK (greve 27 e 28 de dezembro de 2026)",
+"u": "https://www.dgert.gov.pt/despacho-sm-n-o-83-24-12-sitava_ryanair-e-groundlink-greve-27-e-28-de-dezembro-de-2026",
+"s": "DGERT"
+},
+{
+"t": "Trabalhadores do handling da Ryanair começam hoje greve até final do ano",
+"u": "https://eco.sapo.pt/2026/12/25/trabalhadores-do-handling-da-ryanair-comecam-hoje-greve-ate-final-do-ano/",
+"s": "ECO"
+},
+{
+"t": "Greve na Easyjet nos dias do fim de ano já provocou cancelamento de 280 voos",
+"u": "https://www.publico.pt/2026/12/23/economia/noticia/servicos-minimos-greve-easyjet-definidos-governo-2199320",
+"s": "Público"
+}
+],
+"n": 500
+},
+{
+"t": "bárbara guimarães",
+"trafico": "200+",
+"fecha": "2026-12-25T14:40+01:00",
+"noticias": [
+{
+"t": "\"Um dos grandes sustos da minha vida foi um presente de Natal\"",
+"u": "https://www.noticiasaominuto.com/fama/3098303/um-dos-grandes-sustos-da-minha-vida-foi-um-presente-de-natal",
+"s": "Notícias ao Minuto"
+},
+{
+"t": "Bárbara Guimarães revela tradição de Natal e confessa paixão: “Eu coleciono\"",
+"u": "https://sic.pt/programas/casa-feliz/videos/2026-12-24-video-barbara-guimaraes-revela-tradicao-de-natal-e-confessa-paixao-eu-coleciono-d1f89323",
+"s": "SIC"
+},
+{
+"t": "Bárbara Guimarães lembra enorme susto vivido no Natal: \"Tinha seis anos, fiquei traumatizada”",
+"u": "https://www.tv7dias.pt/barbara-guimaraes-lembra-enorme-susto-vivido-no-natal-tinha-seis-anos-fiquei-traumatizada",
+"s": "TV 7 Dias"
+}
+],
+"n": 200
+},
+{
+"t": "voo",
+"trafico": "200+",
+"fecha": "2026-12-25T14:00+01:00",
+"noticias": [
+{
+"t": "Voo desvia para Portugal antes de cruzar o Atlântico após passageiro morrer a bordo",
+"u": "https://aeroin.net/voo-desvia-para-portugal-antes-de-cruzar-o-atlantico-apos-passageiro-morrer-a-bordo/",
+"s": "AEROIN"
+},
+{
+"t": "Cancelamento de voos em Guarulhos deixa aeroporto lotado, revolta passageiros e tem presença da PF em SP",
+"u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/24/cancelamento-de-voos-em-guarulhos-deixa-aeroporto-lotado-revolta-passageiros-e-tem-presenca-da-pf-em-sp.ghtml",
+"s": "G1"
+},
+{
+"t": "Mau tempo na quarta cancela 6 voos, desvia 14 e gera queixas em Guarulhos",
+"u": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/24/mau-tempo-quarta-cancela-voos-guarulhos.ghtm",
+"s": "UOL Notícias"
+}
+],
+"n": 200
+},
+{
+"t": "erik solér",
+"trafico": "5000+",
+"fecha": "2026-12-25T13:40+01:00",
+"noticias": [
+{
+"t": "Antigo internacional norueguês morre na véspera de Natal",
+"u": "https://www.abola.pt/noticias/antigo-internacional-noruegues-morre-na-vespera-de-natal-2026122510531568059",
+"s": "A Bola"
+},
+{
+"t": "Antigo internacional norueguês morre na véspera de Natal",
+"u": "https://sapo.pt/artigo/antigo-internacional-noruegues-morre-na-vespera-de-natal-6b2e4e39a27590ca0ecf655e",
+"s": "SAPO"
+},
+{
+"t": "Noruega chora a morte de um antigo jogador internacional",
+"u": "https://www.ojogo.pt/internacional/artigo/noruega-chora-a-morte-de-um-antigo-jogador-internacional/18162617",
+"s": "O Jogo"
+}
+],
+"n": 5000
+}
+]
+},
+"MX": {
+"geo": "MX",
+"url": "https://trends.google.com/trending/rss?geo=MX",
+"ok": true,
+"items": [
+{
+"t": "aeronave",
+"trafico": "100+",
+"fecha": "2026-12-25T16:40+01:00",
+"noticias": [
+{
+"t": "AeroVentura amplia programas de representação de proprietários e gestão de aeronaves em 35 países das Américas",
+"u": "https://avi-go.com/news/articles/6efe2dcc5de2d1ff13530b544303b831?lang=pt",
+"s": "Avi-Go"
+},
+{
+"t": "A Vietjet Austrália recebe sua primeira aeronave Boeing 737-8.",
+"u": "https://www.vietnam.vn/pt/vietjet-australia-don-tau-bay-boeing-737-8-dau-tien",
+"s": "Vietnam.vn"
+},
+{
+"t": "Mexicana de Aviación recibe su avión número 12 en el AIFA",
+"u": "https://www.jornada.com.mx/noticia/2026/12/24/economia/mexicana-de-aviacion-recibe-su-avion-numero-12-en-el-aifa",
+"s": "La Jornada"
+}
+],
+"n": 100
+},
+{
+"t": "temblor hoy cdmx",
+"trafico": "1000+",
+"fecha": "2026-12-25T16:30+01:00",
+"noticias": [
+{
+"t": "Temblor HOY en México 24 de diciembre 2026: Sismos y magnitud | Reporte del SSN EN VIVO",
+"u": "https://www.milenio.com/estados/sismo-hoy-a-que-hora-temblo-mexico-24-diciembre-2026-en-vivo",
+"s": "Milenio"
+},
+{
+"t": "Sismo de 4.0 de magnitud se registra en Oaxaca",
+"u": "https://www.infobae.com/mexico/2026/12/25/sismo-de-40-de-magnitud-se-registra-en-oaxaca/",
+"s": "Infobae"
+},
+{
+"t": "Ocurre sismo de magnitud 4.6 al suroeste de Pinotepa Nacional",
+"u": "https://oaxaca.quadratin.com.mx/ocurre-sismo-de-magnitud-4-6-al-suroeste-de-pinotepa-nacional/",
+"s": "Quadratin Oaxaca"
+}
+],
+"n": 1000
+},
+{
+"t": "papá noel",
+"trafico": "200+",
+"fecha": "2026-12-25T16:30+01:00",
+"noticias": [
+{
+"t": "Navidad: un día para disfrutar con los juguetes que trajo Papá Noel",
+"u": "https://www.abc.es/sociedad/navidad-dia-disfrutar-juguetes-trajo-papa-noel-20261225141834-nt.html",
+"s": "ABC"
+},
+{
+"t": "Más alegrías que decepciones en la apertura de los regalos en la mañana de Navidad",
+"u": "https://www.rtpa.es/noticias-sociedad/2026-12-25/Mas-alegrias-que-decepciones-en-la-apertura-de-los-regalos-en-la-ma%C3%B1ana-de-Navidad_111798206437.html",
+"s": "Radiotelevisión del Principado de Asturias"
+},
+{
+"t": "Santa deja un reguero de ilusión a su paso por Andalucía",
+"u": "https://www.canalsur.es/noticias/andalucia/santa-deja-reguero-ilusion-paso_1_1464095.html",
+"s": "Canal Sur"
+}
+],
+"n": 200
+},
+{
+"t": "iphone 18e",
+"trafico": "2000+",
+"fecha": "2026-12-25T16:30+01:00",
+"noticias": [],
+"n": 2000
+},
+{
+"t": "similares",
+"trafico": "100+",
+"fecha": "2026-12-25T16:10+01:00",
+"noticias": [
+{
+"t": "El consumo sigue marcha atrás",
+"u": "https://www.pagina12.com.ar/2026/12/24/el-consumo-sigue-marcha-atras/",
+"s": "Página|12"
+},
+{
+"t": "Comercio frenado: el dato de noviembre que anticipa meses más duros para el consumo",
+"u": "https://www.newsdigitales.com/economia/353401-comercio-frenado-el-dato-de-noviembre-que-anticipa-meses-mas-duros-para-el-consumo/",
+"s": "NewsDigitales"
+},
+{
+"t": "Informe de la CAC: el consumo acumuló su cuarta caída interanual",
+"u": "https://facundoquiroga.com/informe-de-la-cac-el-consumo-acumulo-su-cuarta-caida-interanual/",
+"s": "Radio Facundo Quiroga"
+}
+],
+"n": 100
+},
+{
+"t": "bienestar de los animales",
+"trafico": "200+",
+"fecha": "2026-12-25T16:00+01:00",
+"noticias": [
+{
+"t": "Seres sintientes, contra la crueldad animal",
+"u": "https://www.milenio.com/opinion/hector-zamarron/el-manubrio/seres-sintientes-contra-la-crueldad-animal",
+"s": "Milenio"
+},
+{
+"t": "Reglamento de Bienestar Animal ya contempla acciones de la nueva ley federal",
+"u": "https://oem.com.mx/diariodequeretaro/local/reglamento-de-bienestar-animal-ya-contempla-acciones-de-la-nueva-ley-federal-33715523",
+"s": "El Sol de México"
+},
+{
+"t": "Publican la Ley General de Bienestar Animal",
+"u": "https://www.altoromexico.com/index.php?acc=noticiad&id=53369",
+"s": "Al Toro México"
+}
+],
+"n": 200
+},
+{
+"t": "alcalde",
+"trafico": "200+",
+"fecha": "2026-12-25T16:00+01:00",
+"noticias": [
+{
+"t": "Abaten a tiros al padre del presidente municipal de Cerro de San Pedro en San Luis Potosí",
+"u": "https://www.jornada.com.mx/noticia/2026/12/24/estados/abaten-a-tiros-al-padre-del-presidente-municipal-de-cerro-de-san-pedro-en-san-luis-potosi",
+"s": "La Jornada"
+},
+{
+"t": "¿Quién es Ángel de Jesús Nava Loredo? Esto sabemos del alcalde de Cerro de San Pedro, SLP, cuyo padre fue ases",
+"u": "https://www.milenio.com/estados/quien-es-angel-nava-loredo-alcalde-cerro-de-san-pedro-slp-perfil",
+"s": "Milenio"
+},
+{
+"t": "Muere padre de alcalde de CSP en ataque en Coronel Romero",
+"u": "https://pulsoslp.com.mx/seguridad/coronel-romero-ataque-a-pareja-en-negocio/2122141",
+"s": "Pulso Diario San Luis"
+}
+],
+"n": 200
+},
+{
+"t": "costco abre el 25 de diciembre",
+"trafico": "1000+",
+"fecha": "2026-12-25T15:50+01:00",
+"noticias": [
+{
+"t": "Walmart, Chedraui y Soriana Horarios Nochebuena y Navidad: Apertura y cierre de tiendas en 2026",
+"u": "https://www.marca.com/mx/actualidad/dinero/2026/12/24/walmart-chedraui-soriana-horarios-nochebuena-navidad-apertura-cierre-tiendas-2026.html",
+"s": "MARCA"
+},
+{
+"t": "Costco cerrará todas sus sucursales en México próximamente: No habrá servicio este día del 2026",
+"u": "https://mexico.as.com/actualidad/costco-cerrara-todas-sus-sucursales-en-mexico-proximamente-no-habra-servicio-este-dia-del-2026-f202612-n/",
+"s": "AS México"
+},
+{
+"t": "Navidad 2026 en México: ¿qué centros comerciales y supermercados abren este 24 y 25 de diciembre?",
+"u": "https://www.eluniversal.com.mx/tendencias/navidad-2026-en-mexico-que-centros-comerciales-y-supermercados-abren-este-24-y-25-de-diciembre/",
+"s": "El Universal"
+}
+],
+"n": 1000
+},
+{
+"t": "tormenta invernal estados unidos",
+"trafico": "1000+",
+"fecha": "2026-12-25T15:40+01:00",
+"noticias": [
+{
+"t": "EU: tormenta invernal pone en vilo aviación y carreteras",
+"u": "https://www.milenio.com/internacional/eu-tormenta-invernal-pone-vilo-aviacion-carreteras",
+"s": "Milenio"
+},
+{
+"t": "Navidad inundada, lluviosa y nevada, hay evacuaciones de hogares y cancelación de vuelos al este",
+"u": "https://www.univision.com/shows/la-voz-de-la-manana/navidad-inundada-lluviosa-y-nevada-hay-evacuaciones-de-hogares-y-cancelacion-de-vuelos-al-este-video",
+"s": "Univision"
+},
+{
+"t": "Turbulencias para Santa en EU: Sistema de tormentas ‘sacado de la primavera’ cancela 300 vuelos",
+"u": "https://www.elfinanciero.com.mx/mundo/2026/12/24/sistema-de-tormentas-en-costa-este-de-eu-que-estados-son-afectados-hoy/",
+"s": "El Financiero"
+}
+],
+"n": 1000
+},
+{
+"t": "temperatura gomez palacio",
+"trafico": "200+",
+"fecha": "2026-12-25T15:20+01:00",
+"noticias": [
+{
+"t": "Pronóstico del clima en Victoria De Durango hoy 24 de diciembre de 2026",
+"u": "https://www.debate.com.mx/clima/pronostico-del-clima-en-victoria-de-durango-hoy-24-de-diciembre-de-2026-20261224-0006.html",
+"s": "Debate"
+},
+{
+"t": "Frío matutino en Gómez Palacio este martes 22 de diciembre; se esperan nubes y descenso térmico",
+"u": "https://heraldodemexico.com.mx/nacional/2026/12/21/clima-gomez-palacio-martes-22-de-diciembre-pronostico-del-tiempo-temperatura-actual-calidad-del-aire-y-condiciones-para-los-proxim-2936294.html",
+"s": "El Heraldo de México"
+},
+{
+"t": "Pronóstico del clima para Durango este martes 22 de diciembre con ambiente frío",
+"u": "https://www.panoramaweb.com.mx/tendencias/2026/12/21/pronostico-del-clima-para-durango-este-martes-22-de-diciembre-con-ambiente-frio-56704.html",
+"s": "www.panoramaweb.com.mx"
+}
+],
+"n": 200
+}
+]
+},
+"AR": {
+"geo": "AR",
+"url": "https://trends.google.com/trending/rss?geo=AR",
+"ok": true,
+"items": [
+{
+"t": "fuga de gas",
+"trafico": "100+",
+"fecha": "2026-12-25T16:20+01:00",
+"noticias": [
+{
+"t": "Fuga de gas: Hay que determinar dónde está la rotura del caño para poder repararlo",
+"u": "https://www.lagaceta.com.ar/nota/1168448/sociedad/fuga-gas-hay-determinar-donde-esta-rotura-cano-para-poder-repararlo.html",
+"s": "La Gaceta"
+},
+{
+"t": "\"Nos hizo marear a todos\": el video de la fuga de gas en Colón y Roca que encendió las alarmas en San Miguel de Tucumán",
+"u": "https://www.eltucumano.com/noticia/actualidad/329847/nos-hizo-marear-a-todos-el-video-de-la-fuga-de-gas-en-colon-y-roca-que-encendio-las-alarmas-en-san-miguel-de-tucuman",
+"s": "el tucumano"
+},
+{
+"t": "Fuga de gas en Tucumán: lograron detener la pérdida y trabajan para que los vecinos regresen a sus casas",
+"u": "https://www.contextotucuman.com/nota/432452/fuga-de-gas-en-tucuman-lograron-detener-la-perdida-y-trabajan-para-que-los-vecinos-regresen-a-sus-casas.html",
+"s": "Contexto Tucumán"
+}
+],
+"n": 100
+},
+{
+"t": "nfl",
+"trafico": "100+",
+"fecha": "2026-12-25T16:10+01:00",
+"noticias": [
+{
+"t": "Who’s Performing at Halftime and Singing the National Anthem at This Year’s NFL Christmas Day Games?",
+"u": "https://americansongwriter.com/whos-performing-at-halftime-and-singing-the-national-anthem-at-this-years-nfl-christmas-day-games/",
+"s": "American Songwriter"
+},
+{
+"t": "NFL Christmas Day: The Best and Worst Games Ever",
+"u": "https://ngscsports.com/nfl-christmas-day-the-best-and-worst-games-ever/",
+"s": "NGSC Sports -"
+},
+{
+"t": "From 1971 to 2026 tripleheader for the ages, a look at history and future of NFL on Christmas",
+"u": "https://www.nfl.com/news/from-1971-to-2026-tripleheader-for-the-ages-a-look-at-history-and-future-of-nfl-on-christmas",
+"s": "NFL.com"
+}
+],
+"n": 100
+},
+{
+"t": "despegar",
+"trafico": "200+",
+"fecha": "2026-12-25T16:00+01:00",
+"noticias": [
+{
+"t": "∞Atención***GUÍA™Despegar⭕Oficial∞ ¿Cómo hablar con los humanos en…",
+"u": "https://steady.page/en/337ea456-e3e5-4ae3-b055-b8493b9d9f55/posts/8f76a516-ff19-4f07-b332-74754953ec9f",
+"s": "Steady"
+},
+{
+"t": "Vacaciones en Brasil: por qué los turistas argentinos eligen nuevas playas del noreste este verano",
+"u": "https://www.pagina12.com.ar/2026/12/25/vacaciones-en-brasil-por-que-los-turistas-argentinos-eligen-nuevas-playas-del-noreste-este-verano/",
+"s": "Página|12"
+},
+{
+"t": "Vacaciones de verano: cuánto cuesta viajar a Brasil en comparación con la Costa Atlántica",
+"u": "https://telenueve.elnueve.com.ar/amanecer/36241-vacaciones-de-verano-cuanto-cuesta-viajar-brasil-en-comparacion-con-la-costa",
+"s": "El Nueve"
+}
+],
+"n": 200
+},
+{
+"t": "club atlético independiente",
+"trafico": "200+",
+"fecha": "2026-12-25T15:40+01:00",
+"noticias": [
+{
+"t": "La mirada de Gustavo Álvarez sobre el mercado de Independiente: \"Quiero...\"",
+"u": "https://www.ole.com.ar/independiente/independiente-gustavo-alvarez-mercado-pases-rojo-jugadores-refuerzos_0_HYMwKHMHep.html",
+"s": "Olé"
+},
+{
+"t": "Independiente presentó a Gustavo Álvarez, su nuevo DT",
+"u": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17673857/independiente-presento-gustavo-alvarez-nuevo-entrenador",
+"s": "ESPN Argentina"
+},
+{
+"t": "Gustavo Álvarez fue presentado en Independiente: firmó hasta diciembre de 2027 y anticipó cómo quiere armar el plantel",
+"u": "https://www.clarin.com/deportes/gustavo-alvarez-presentado-independiente-firmo-diciembre-2027-anticipo-quiere-armar-plantel_0_briMkxCgAe.html",
+"s": "Clarin.com"
+}
+],
+"n": 200
+},
+{
+"t": "pronostico mar del plata",
+"trafico": "200+",
+"fecha": "2026-12-25T15:30+01:00",
+"noticias": [
+{
+"t": "Clima hoy en Mar del Plata: el pronóstico del tiempo para este 23 diciembre 2026",
+"u": "https://www.infocampo.com.ar/clima-hoy-en-mar-del-plata-el-pronostico-del-tiempo-para-este-23-diciembre-2026/",
+"s": "Infocampo"
+},
+{
+"t": "Clima en Miramar hoy: cuál es el pronóstico del tiempo para el 17 de diciembre de 2026",
+"u": "https://www.lanacion.com.ar/clima/buenos-aires/miramar/clima-en-miramar-hoy-cual-es-el-pronostico-del-tiempo-para-el-17-de-diciembre-de-2026-nid16122026/",
+"s": "La Nación"
+},
+{
+"t": "Clima en Mar del Plata hoy: cuál es el pronóstico del tiempo para el 18 de diciembre de 2026",
+"u": "https://www.lanacion.com.ar/clima/buenos-aires/mar-del-plata/clima-en-mar-del-plata-hoy-cual-es-el-pronostico-del-tiempo-para-el-18-de-diciembre-de-2026-nid17122026/",
+"s": "La Nación"
+}
+],
+"n": 200
+},
+{
+"t": "ámbar de benedictis",
+"trafico": "500+",
+"fecha": "2026-12-25T15:20+01:00",
+"noticias": [
+{
+"t": "La nueva vida de Ámbar, la hija de Juana Viale: de estudiar Artes Visuales en París a trabajar en la producción audiovisual",
+"u": "https://www.losandes.com.ar/espectaculos/la-nueva-vida-ambar-la-hija-juana-viale-estudiar-artes-visuales-paris-trabajar-la-produccion-audiovisual-n6014337",
+"s": "Los Andes"
+},
+{
+"t": "Las fotos inéditas del último programa de Mirtha Legrand con su familia: “La noche desde adentro”",
+"u": "https://www.ciudad.com.ar/espectaculos/2026/12/24/las-fotos-ineditas-del-ultimo-programa-de-mirtha-legrand-con-su-familia-la-noche-desde-adentro/",
+"s": "Ciudad Magazine"
+},
+{
+"t": "Metete en el detrás de escena de la inolvidable ¿última? mesaza de Mirtha Legrand",
+"u": "https://www.eltrecetv.com.ar/videos/la-noche-de-mirtha/2026/12/24/metete-en-el-detras-de-escena-de-la-inolvidable-ultima-mesaza-de-mirtha-legrand/",
+"s": "eltrecetv"
+}
+],
+"n": 500
+},
+{
+"t": "patrice evra",
+"trafico": "500+",
+"fecha": "2026-12-25T15:00+01:00",
+"noticias": [
+{
+"t": "Evra contó las consecuencias que sufrió con el fernet y le pidió a Román que lo lleve a Boca",
+"u": "https://www.tycsports.com/boca-juniors/patrice-evra-boca-juniors-juan-roman-riquelme-carlos-tevez-despedida-id776355.html",
+"s": "TyC Sports"
+},
+{
+"t": "Una de las leyendas que participará de la despedida de Tevez defendió a la Argentina de las acusaciones por racismo: “Basta de hipocresía”",
+"u": "https://www.infobae.com/deportes/2026/12/20/una-de-las-leyendas-que-participara-de-la-despedida-de-tevez-defendio-a-la-argentina-de-las-acusaciones-por-racismo-basta-de-hipocresia/",
+"s": "Infobae"
+},
+{
+"t": "Patrice Evra sobre la Bombonera: \"Me falta jugar todos los domingos en este estadio\"",
+"u": "https://www.ole.com.ar/boca-juniors/patrice-evra-bombonera-falta-jugar-domingos-estadio_3_q9mPDkeQPF.html",
+"s": "Olé"
+}
+],
+"n": 500
+},
+{
+"t": "crimen",
+"trafico": "500+",
+"fecha": "2026-12-25T14:50+01:00",
+"noticias": [
+{
+"t": "Crimen en la Nochebuena de La Plata: mató a su padre a puñaladas y quedó detenido",
+"u": "https://www.eldia.com/policiales/crimen-en-la-nochebuena-de-la-plata-mato-a-su-padre-a-punaladas-y-quedo-detenido-policiales_1798203600",
+"s": "Diario El Día de La Plata"
+},
+{
+"t": "Un joven de La Plata mató a puñaladas a su papá en Nochebuena y terminó detenido",
+"u": "https://www.0221.com.ar/policiales/un-joven-la-plata-mato-punaladas-su-papa-nochebuena-y-termino-detenido-n139502",
+"s": "0221"
+},
+{
+"t": "Parricidio en La Plata: discutió con su padre en Nochebuena, lo mató a puñaladas y quedó detenido",
+"u": "https://www.infobae.com/sociedad/policiales/2026/12/25/parricidio-en-la-plata-discutio-con-su-padre-en-nochebuena-lo-mato-a-punaladas-y-quedo-detenido/",
+"s": "Infobae"
+}
+],
+"n": 500
+},
+{
+"t": "línea sarmiento",
+"trafico": "2000+",
+"fecha": "2026-12-25T14:40+01:00",
+"noticias": [
+{
+"t": "Un paro complicó a los usuarios del Sarmiento en las primeras horas de la Navidad",
+"u": "https://www.infobae.com/sociedad/2026/12/25/no-funciona-el-ferrocarril-sarmiento-por-una-medida-gremial/",
+"s": "Infobae"
+},
+{
+"t": "Paro sorpresivo en el tren Sarmiento: decenas de pasajeros se quedaron sin servicio durante Navidad",
+"u": "https://www.clarin.com/sociedad/paro-sorpresivo-tren-sarmiento-decenas-pasajeros-quedaron-servicio-navidad_0_jilLnKizZL.html",
+"s": "Clarin.com"
+},
+{
+"t": "Suspendieron el servicio del tren Sarmiento en Navidad tras la muerte de un trabajador ferroviario",
+"u": "https://www.filo.news/noticia/2026/12/25/suspendieron-el-servicio-del-tren-sarmiento-en-navidad-tras-la-muerte-de-un-trabajador-ferroviario",
+"s": "Filo News"
+}
+],
+"n": 2000
+},
+{
+"t": "lali espósito",
+"trafico": "500+",
+"fecha": "2026-12-25T14:40+01:00",
+"noticias": [
+{
+"t": "La Navidad a pura sonrisa de Lali Espósito y Pedro Rosemblat: el mensaje para sus seguidores",
+"u": "https://www.infobae.com/teleshow/2026/12/25/la-navidad-a-pura-sonrisa-de-lali-esposito-y-pedro-rosemblat-el-mensaje-para-sus-seguidores/",
+"s": "Infobae"
+},
+{
+"t": "Lali Espósito y Pedro Rosemblat compartieron fotos de su festejo privado de Navidad con un mensaje muy especial",
+"u": "https://tn.com.ar/show/redes-sociales/2026/12/25/con-un-mensaje-especial-lali-esposito-y-pedro-rosemblat-compartieron-fotos-de-su-festejo-de-navidad/",
+"s": "TN"
+},
+{
+"t": "La Navidad a pura sonrisa de Lali Espósito y Pedro Rosemblat: el mensaje para sus seguidores",
+"u": "https://eldoce.tv/show/2026/12/25/la-navidad-a-pura-sonrisa-de-lali-esposito-y-pedro-rosemblat-el-mensaje-para-sus-seguidores/",
+"s": "eldoce"
+}
+],
+"n": 500
+}
+]
+},
+"BR": {
+"geo": "BR",
+"url": "https://trends.google.com/trending/rss?geo=BR",
+"ok": true,
+"items": [
+{
+"t": "veículo elétrico",
+"trafico": "1000+",
+"fecha": "2026-12-25T16:30+01:00",
+"noticias": [
+{
+"t": "Qual é o carro elétrico mais eficiente do Brasil? Veja o top 10 dos nossos testes em 2026",
+"u": "https://insideevs.uol.com.br/news/820028/ranking-testes-eletricos-eficientes-2026/",
+"s": "InsideEVs Brasil"
+},
+{
+"t": "Quanto o Geely EX2 Pro gasta na tomada de casa para rodar 100 km? Como fazer a conta pela energia medida e pela tarifa residencial",
+"u": "https://www.folhabv.com.br/comportamento/automotivo/quanto-o-geely-ex2-pro-gasta-na-tomada-de-casa-para-rodar-100-km-como-fazer-a-conta-pela-energia-medida-e-pela-tarifa-residencial/",
+"s": "Folha BV"
+},
+{
+"t": "Conheça o carro elétrico mais econômico do Brasil; veja ranking",
+"u": "https://dol.com.br/noticias/auto-dicas/971844/conheca-o-carro-eletrico-mais-economico-do-brasil-veja-ranking",
+"s": "DOL"
+}
+],
+"n": 1000
+},
+{
+"t": "shabab al-ahli x al-wahda",
+"trafico": "200+",
+"fecha": "2026-12-25T16:30+01:00",
+"noticias": [
+{
+"t": "Shabab Al Ahli vs Al Wahda Bet Builder",
+"u": "https://www.soccernews.com/shabab-al-ahli-vs-al-wahda-bet-builder/410619/",
+"s": "Soccer News"
+},
+{
+"t": "Shabab Al Ahli Dubai vs Al Wahda: match statistics and data",
+"u": "https://betmines.com/matches/predictions-shabab-al-ahli-dubai-al-wahda_19889081",
+"s": "BetMines"
+},
+{
+"t": "Today’s match schedule and broadcast channels: Shabab Al Ahli clashes with Al Wahda",
+"u": "https://www.voiceofemirates.com/en/emirates/2026/12/25/todays-match-schedule-and-broadcast-channels-shabab-al-ahli-clashes-with-al-wahda/",
+"s": "صوت الإمارات"
+}
+],
+"n": 200
+},
+{
+"t": "tempestade de inverno",
+"trafico": "100+",
+"fecha": "2026-12-25T16:30+01:00",
+"noticias": [
+{
+"t": "Tempestade deixa estragos e cancela mais de 780 voos nos EUA",
+"u": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/25/tempestade-deixa-estragos-e-cancela-mais-de-780-voos-nos-eua.ghtm",
+"s": "UOL Notícias"
+},
+{
+"t": "Forte tempestade atinge EUA no Natal, provoca inundações, cortes de energia e impacta voos",
+"u": "https://www.cnnbrasil.com.br/internacional/forte-tempestade-atinge-eua-no-natal-provoca-inundacoes-cortes-de-energia-e-impacta-voos/",
+"s": "CNN Brasil"
+},
+{
+"t": "Tempestades nos EUA atrasam mais de 3 mil voos na véspera de Natal",
+"u": "https://sbtnews.sbt.com.br/noticia/mundo/tempestades-nos-eua-atrasam-mais-de-3-mil-voos-na-vespera-de-natal",
+"s": "SBT News"
+}
+],
+"n": 100
+},
+{
+"t": "jogador ederson ex flamengo",
+"trafico": "100+",
+"fecha": "2026-12-25T16:30+01:00",
+"noticias": [
+{
+"t": "Ederson, ex-Fla, encerra quimioterapia contra câncer e ainda fará cirurgia",
+"u": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/24/ederson-ex-fla-encerra-quimioterapia-contra-cancer-e-ainda-fara-cirurgia.ghtm",
+"s": "UOL"
+},
+{
+"t": "Ex-Flamengo celebra fim de quimioterapia durante tratamento contra câncer",
+"u": "https://www.tnh1.com.br/noticia/nid/ex-flamengo-celebra-fim-de-quimioterapia-durante-tratamento-contra-cancer/",
+"s": "TNH1"
+},
+{
+"t": "Ex-Flamengo Ederson encerra quimioterapia contra recidiva e celebra resultados",
+"u": "https://www.otempo.com.br/sports/fora-de-campo/2026/12/24/ex-flamengo-ederson-encerra-quimioterapia-contra-recidiva-e-celebra-resultados",
+"s": "O Tempo"
+}
+],
+"n": 100
+},
+{
+"t": "medida provisória",
+"trafico": "200+",
+"fecha": "2026-12-25T16:20+01:00",
+"noticias": [
+{
+"t": "Justiça nega suspender efeito de MP que reduz prêmios sobre Mega da Virada",
+"u": "https://www.metropoles.com/colunas/grande-angular/justica-nega-suspender-efeito-de-mp-que-reduz-premios-sobre-mega-da-virada",
+"s": "Metrópoles"
+},
+{
+"t": "Entenda MP que reduz prêmios da Mega da Virada 2026",
+"u": "https://diariodonordeste.verdesmares.com.br/negocios/entenda-mp-que-reduz-premios-da-mega-da-virada-2026-1.3814241",
+"s": "Diário do Nordeste"
+},
+{
+"t": "Justiça bate o martelo sobre as regras da Mega da Virada",
+"u": "https://capitalpolitica.com.br/justica-mantem-mp-premios-mega-da-virada/",
+"s": "Capital Política"
+}
+],
+"n": 200
+},
+{
+"t": "sorveteria",
+"trafico": "200+",
+"fecha": "2026-12-25T16:20+01:00",
+"noticias": [
+{
+"t": "As 10 sorveterias favoritas dos seguidores do Mais Goiás em Goiânia",
+"u": "https://www.maisgoias.com.br/divirta-se/gastronomia/onde-esta-o-melhor-sorvete-de-goiania-veja-as-10-sorveterias-mais-indicadas-pelos-seguidores-do-mais-goias/",
+"s": "Mais Goiás"
+},
+{
+"t": "Filho de Clint Eastwood faz o primeiro pronunciamento após a morte do pai: 'Obrigado por todo amor e carinho'",
+"u": "https://gshow.globo.com/cultura-pop/famosos/noticia/filho-de-clint-eastwood-faz-o-primeiro-pronunciamento-apos-a-morte-do-pai-obrigado-por-todo-amor-e-carinho.ghtml",
+"s": "Gshow"
+},
+{
+"t": "Clint Eastwood era apaixonado por carros, tinha coleção rara e levou Ford às telas do cinema",
+"u": "https://www.estadao.com.br/jornal-do-carro/cultura-automotiva/clint-eastwood-era-apaixonado-por-carros-tinha-colecao-rara-e-levou-ford-as-telas-do-cinema/",
+"s": "Estadão"
+}
+],
+"n": 200
+},
+{
+"t": "semana santa 2027",
+"trafico": "100+",
+"fecha": "2026-12-25T16:20+01:00",
+"noticias": [
+{
+"t": "Cofradías: Los abonos de las sillas y palcos para la Semana Santa 2027 se incrementan un 4%",
+"u": "https://cadenaser.com/andalucia/2026/12/23/cofradias-los-abonos-de-las-sillas-y-palcos-para-la-semana-santa-2027-se-incrementan-un-4-radio-sevilla/",
+"s": "Cadena SER"
+},
+{
+"t": "Suben los precios de palcos y sillas de la Carrera Oficial para 2027",
+"u": "https://islapasion.net/suben-los-precios-de-palcos-y-sillas-de-la-carrera-oficial-para-2027/",
+"s": "ISLA PASIÓN"
+},
+{
+"t": "El Consejo de Hermandades de Sevilla sube el precio de los palcos y sillas para la Semana Santa 2027",
+"u": "https://www.elcorreoweb.es/semana-santa/2026/12/23/sube-precio-sillas-palcos-semana-santa-sevilla-2027-137791819.html",
+"s": "El Correo de Andalucía"
+}
+],
+"n": 100
+},
+{
+"t": "futebol feminino",
+"trafico": "100+",
+"fecha": "2026-12-25T16:10+01:00",
+"noticias": [
+{
+"t": "Inter anuncia Duda Luizelli como gerente de futebol feminino",
+"u": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/23/inter-anuncia-duda-luizelli-como-gerente-de-futebol-feminino.ghtml",
+"s": "ge"
+},
+{
+"t": "Duda Luizelli retorna ao Inter e é a nova Gerente de Futebol Feminino do Clube",
+"u": "https://www.internacional.com.br/noticias/feminino/duda-luizelli-retorna-ao-inter-e-e-a-nova-gerente-de-futebol-feminino-do-clube",
+"s": "Sport Club Internacional"
+},
+{
+"t": "Inter deve décimo terceiro e férias para jogadoras do time feminino",
+"u": "https://gauchazh.clicrbs.com.br/esportes/futebol-feminino/noticia/2026/12/inter-deve-decimo-terceiro-e-ferias-para-jogadoras-do-time-feminino-cmy0kg1rq0114012v44pravdh.html",
+"s": "GZH"
+}
+],
+"n": 100
+},
+{
+"t": "atacante jaja remo",
+"trafico": "100+",
+"fecha": "2026-12-25T16:10+01:00",
+"noticias": [
+{
+"t": "Grêmio acerta contratação de atacante Jajá, do Remo",
+"u": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/24/gremio-acerta-contratacao-de-atacante-do-remo.ghtml",
+"s": "ge"
+},
+{
+"t": "Grêmio encaminha chegada de Jajá e tem situação travada para fechar com Melk, do Ceará",
+"u": "https://www.espn.com.br/futebol/gremio/artigo/_/id/17674489/gremio-encaminha-jaja-e-tem-situacao-travada-com-melk-do-ceara",
+"s": "ESPN Brasil"
+},
+{
+"t": "Atacante pretendido pelo Grêmio já foi dispensado por briga que virou caso de polícia",
+"u": "https://gauchazh.clicrbs.com.br/esportes/gremio/noticia/2026/12/atacante-pretendido-pelo-gremio-ja-foi-dispensado-por-briga-que-virou-caso-de-policia-cmy32efll01dw012voyczyjxq.html",
+"s": "GZH"
+}
+],
+"n": 100
+},
+{
+"t": "banco brb",
+"trafico": "500+",
+"fecha": "2026-12-25T16:00+01:00",
+"noticias": [
+{
+"t": "DF sanciona lei que cria empresa pública para reestruturação do BRB",
+"u": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/25/celina-leao-sanciona-lei-que-cria-empresa-publica-para-reestruturacao-do-brb.htm",
+"s": "UOL Economia"
+},
+{
+"t": "Celina sanciona lei que autoriza criação de estatal para salvar o BRB",
+"u": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/celina-sanciona-lei-que-autoriza-criacao-de-estatal-para-salvar-o-brb",
+"s": "Agência Brasil"
+},
+{
+"t": "Presidente do BRB diz que balanço do banco deve ser publicado em janeiro",
+"u": "https://g1.globo.com/df/distrito-federal/df1/video/presidente-do-brb-diz-que-balanco-do-banco-deve-ser-publicado-em-janeiro-15361368.ghtml",
+"s": "G1"
+}
+],
+"n": 500
+}
+]
+},
+"IN": {
+"geo": "IN",
+"url": "https://trends.google.com/trending/rss?geo=IN",
+"ok": true,
+"items": [
+{
+"t": "यातायात",
+"trafico": "200+",
+"fecha": "2026-12-25T16:30+01:00",
+"noticias": [
+{
+"t": "हापुड़ पुलिस ने 868 वाहनों की जांच की: 96 के चालान काटे, 48 हजार रुपए का जुर्माना लगाया और एक वाहन सीज किया",
+"u": "https://www.bhaskar.com/local/uttar-pradesh/hapud/dhaulana/news/hapur-police-vehicle-checking-drive-challan-fine-traffic-rules-140088834.html",
+"s": "Dainik Bhaskar"
+},
+{
+"t": "हापुड़ में यातायात नियमों का उल्लंघन करने वालों की खैर नहीं, पुलिस का सख्त एक्शन; कटे कई ड्राइवरों के चालान",
+"u": "https://www.jagran.com/uttar-pradesh/hapur-city-hapur-police-cracks-down-on-traffic-violators-96-challaned-40480299.html",
+"s": "Jagran"
+},
+{
+"t": "868 वाहनों की जांच की, 96 वाहनों के काटे चालान",
+"u": "https://www.livehindustan.com/uttar-pradesh/hapur/traffic-police-check-868-vehicles-issue-96-challans-in-madhuban-district-201798200905946.html",
+"s": "Hindustan"
+}
+],
+"n": 200
+},
+{
+"t": "कल का मौसम",
+"trafico": "500000+",
+"fecha": "2026-12-25T16:10+01:00",
+"noticias": [
+{
+"t": "यूपी में 4 दिन बारिश का अलर्ट, 30 से ज्यादा जिलों में घना कोहरा, नए साल में और बढ़ेगी ठंड",
+"u": "https://navbharatlive.com/uttar-pradesh/lucknow/up-weather-update-rain-alert-26-december-dense-fog-cold-wave-rhv05",
+"s": "Navbharat Live"
+},
+{
+"t": "उत्तर भारत के कई राज्यों में घने कोहरे ने बढ़ाई परेशानी",
+"u": "https://www.bbc.com/hindi/watch/cwe88d31pjnyo",
+"s": "BBC"
+},
+{
+"t": "उत्तर भारत में फिर बदलेगा मौसम, जानिए कहां होगी बारिश और बर्फबारी",
+"u": "https://www.aajtak.in/short-videos/video/weather-pattern-changing-in-north-india-rain-and-snowfall-alert-ytvd-2730750-2026-12-25",
+"s": "AajTak"
+}
+],
+"n": 500000
+},
+{
+"t": "weather tomorrow",
+"trafico": "200000+",
+"fecha": "2026-12-25T16:10+01:00",
+"noticias": [
+{
+"t": "Weather today, December 25: Heavy rain, snowfall and hailstorm alert in several states; check IMD forecast",
+"u": "https://m.economictimes.com/news/new-updates/weather-tomorrow-today-december-25-heavy-rain-snowfall-and-hailstorm-alert-in-several-states-check-imd-forecast/articleshow/137020742.cms",
+"s": "The Economic Times"
+},
+{
+"t": "Wet spell ahead: PAU advises farmers not to irrigate fields | Hindustan Times",
+"u": "https://www.hindustantimes.com/cities/chandigarh-news/wet-spell-ahead-pau-advises-farmers-not-to-irrigate-fields-101798132753540.html",
+"s": "Hindustan Times"
+},
+{
+"t": "Delhi-NCR rain update: Hailstorm warning for Rajasthan, IMD forecasts showers in UP, Himachal",
+"u": "https://www.theweek.in/news/india/2026/12/24/delhi-ncr-rain-update-hailstorm-rajasthan-imd-forecasts-showers-in-up.html",
+"s": "The Week"
+}
+],
+"n": 200000
+},
+{
+"t": "वंदे भारत",
+"trafico": "200+",
+"fecha": "2026-12-25T16:10+01:00",
+"noticias": [
+{
+"t": "संसद में वंदे भारत ट्रेन को लेकर सवाल, रेल मंत्री ने दिया पाकिस्तान का उदाहरण!",
+"u": "https://www.aajtak.in/business/utility/story/ashwini-vaishnaw-says-train-fares-lower-than-pakistan-other-countries-vande-bharat-tuta-dskc-2729729-2026-12-24",
+"s": "AajTak"
+},
+{
+"t": "वंदे भारत ट्रेनों को मिलने जा रहा है नया लुक | 1,920 कोच बनाएगी किनेट | Inshorts",
+"u": "https://inshorts.com/hi/news/%E0%A4%B5-%E0%A4%A6--%E0%A4%AD-%E0%A4%B0%E0%A4%A4-%E0%A4%9F-%E0%A4%B0-%E0%A4%A8---%E0%A4%95--%E0%A4%AE-%E0%A4%B2%E0%A4%A8--%E0%A4%9C--%E0%A4%B0%E0%A4%B9--%E0%A4%B9--%E0%A4%A8%E0%A4%AF--%E0%A4%B2-%E0%A4%95-1798026423525",
+"s": "Inshorts"
+},
+{
+"t": "वंदे भारत एसी चेयर कार: एक किलोमीटर के सफर पर सिर्फ 2.19 रुपये खर्च, सरकार ने संसद में बताया पूरा गणित",
+"u": "https://www.amarujala.com/india-news/vande-bharat-ac-chair-car-per-kilometer-travel-cost-rail-minister-presented-full-breakdown-in-parliament-2026-12-23",
+"s": "Amar Ujala"
+}
+],
+"n": 200
+},
+{
+"t": "बस",
+"trafico": "200+",
+"fecha": "2026-12-25T16:10+01:00",
+"noticias": [
+{
+"t": "जयपुर के चौमूं में रोडवेज-बस में लगी आग, सवारियां कूदीं: कार से टकराने के बाद ट्रांसफार्मर में घुसी; एक युव...",
+"u": "https://www.bhaskar.com/local/rajasthan/jaipur/chomu/news/jaipur-chomu-roadways-bus-accident-transformer-fire-death-update-140098068.html",
+"s": "Dainik Bhaskar"
+},
+{
+"t": "Jaipur Bus Fire Incident : चौमूं में रोडवेज बस कार से टक्कर के बाद ट्रांसफार्मर से भिड़ी, दौड़ा करंट...तीन की जिंदा जलने से मौत",
+"u": "https://www.etvbharat.com/hi/bharat/jaipur-bus-fire-incident-several-died-and-injured-in-chomu-electric-current-surged-after-collision-with-car-rjn26122505874",
+"s": "ETV Bharat"
+},
+{
+"t": "जयपुर के चौमूं में बड़ा हादसा: रोडवेज बस बनी आग का गोला, 3-4 लोगों के जिंदा जलने की आशंका",
+"u": "https://www.patrika.com/jaipur-news/jaipur-chaumun-bus-car-accident-fire-deaths-21311773",
+"s": "Patrika News"
+}
+],
+"n": 200
+},
+{
+"t": "केएल राहुल",
+"trafico": "200+",
+"fecha": "2026-12-25T16:00+01:00",
+"noticias": [
+{
+"t": "वैभव सूर्यवंशी की बढ़ सकती है मुश्किल, हर बार भयंकर तूफान और फिर अचानक सन्नाटा",
+"u": "https://www.indiatv.in/sports/cricket/vaibhav-sooryavanshi-could-face-mounting-challenges-intense-storms-and-sudden-silence-2026-12-25-1261475",
+"s": "India TV Hindi"
+},
+{
+"t": "मारा रे मारा... बाउंसर से डरा रहा था गेंदबाज, वैभव सूर्यवंशी ने छक्का उड़ाकर अगली ही गेंद में दिखाई औकात",
+"u": "https://hindi.news18.com/cricket/vaibhav-sooryavanshi-hits-chameera-for-the-six-in-slower-ball-but-caught-out-on-11-ball-26-run-11082838.html",
+"s": "News18 Hindi"
+},
+{
+"t": "Opinion: स्ट्राइक रेट तो 192 का, 12 मैचों में दो ही फिफ्टी, वैभव सूर्यवंशी इंटरनेशनल क्रिकेट में क्यों बड़ी पारी नहीं खेल पा रहे?",
+"u": "https://navbharattimes.indiatimes.com/sports/cricket/cricket-news/opinion-vaibhav-sooryavanshi-t20i-strike-rate-192-two-fifties-over-aggressive-batting/articleshow/137043815.cms",
+"s": "Navbharat Times"
+}
+],
+"n": 200
+},
+{
+"t": "আনন্দবাজার পত্রিকা",
+"trafico": "200+",
+"fecha": "2026-12-25T16:00+01:00",
+"noticias": [
+{
+"t": "ভারত থেকে কী বিমান আসছে, যাত্রী কারা? নজর রাখছে ঢাকা, হাসিনার দেশে ফেরার ঘোষণায় বাড়তি সতর্কতা বিমানবন্দরেও",
+"u": "https://www.anandabazar.com/world/security-in-bangladesh-airports-tightened-amid-sheikh-hasinas-return-rumour-dgtl/cid/1735428",
+"s": "Anandabazar Patrika"
+},
+{
+"t": "২৭ ডিসেম্বর পেট্রাপোল-বেনাপোল দিয়ে ফিরবেন হাসিনা, আগেই জানিয়েছিল দ্য ওয়াল",
+"u": "https://www.thewall.in/bangladesh/hasina-will-return-via-petrapole-benapole-on-december-27-hold-press-conference-previously-reported-by-the-wall/tid/212702",
+"s": "TheWall"
+},
+{
+"t": "Sheikh Hasina : শেখ হাসিনার প্রত্যর্পণ চেয়েছে বাংলাদেশ, ভারত স্পষ্ট বলল...",
+"u": "https://bengali.abplive.com/news/mea-spokesperson-randhir-jaiswal-comments-on-bangladesh-s-request-for-the-extradition-of-former-prime-minister-sheikh-hasina-1202845",
+"s": "ABP Ananda"
+}
+],
+"n": 200
+},
+{
+"t": "sajana sajeevan cricketer",
+"trafico": "200+",
+"fecha": "2026-12-25T16:00+01:00",
+"noticias": [
+{
+"t": "Sajana and the art of keeping it tight",
+"u": "https://www.thehindu.com/sport/cricket/sajana-and-the-art-of-keeping-it-tight/article71854319.ece",
+"s": "The Hindu"
+},
+{
+"t": "9 maidens, a hat-trick and a World Record to savour: Kerala all-rounder Sajana's dream day out",
+"u": "https://www.newindianexpress.com/sport/cricket/2026/Dec/23/9-maidens-a-hat-trick-and-a-world-record-to-savour-kerala-all-rounder-sajanas-dream-day-out",
+"s": "The New Indian Express"
+},
+{
+"t": "Sajeevan Sajana scripts List A history with nine maiden overs and hat-trick in Keralam's big win",
+"u": "https://www.aninews.in/news/sports/cricket/sajeevan-sajana-scripts-list-a-history-with-nine-maiden-overs-and-hat-trick-in-keralams-big-win20261224013857/",
+"s": "ANI News"
+}
+],
+"n": 200
+},
+{
+"t": "ట్రాఫిక్",
+"trafico": "200+",
+"fecha": "2026-12-25T16:00+01:00",
+"noticias": [
+{
+"t": "Traffic Challan: ట్రాఫిక్‌ నిబంధనలు పదే పదే ఉల్లంఘిస్తే.. డ్రైవింగ్‌ లైసెన్స్‌ రద్దే",
+"u": "https://www.eenadu.net/telugu-news/india/repeat-traffic-offenders-may-face-cancellation-of-driving-licences-under-revised-motor-vehicles-act/0701/126235457",
+"s": "Eenadu"
+},
+{
+"t": "ఇక ట్రాఫిక్ చలాన్ కడితే సరిపోదు.. పెనాల్టీ పాయింట్ల కళ్లెం!",
+"u": "https://telugu.oneindia.com/news/india/too-many-traffic-challan-could-cost-your-driving-licence-under-centres-new-penalty-points-rules-bil-520767.html",
+"s": "Oneindia Telugu"
+},
+{
+"t": "Traffic Rules: వాహనదారులకు కేంద్రం బిగ్ షాక్.. పదేపదే చలాన్లు పడితే డ్రైవింగ్ లైసెన్స్‌ రద్దు? కేంద్ర కొత్త రూల్స్!",
+"u": "https://telugu.news18.com/news/business/motor-vehicle-amendment-bill-traffic-penalty-points-driving-licence-new-rules-india-kb-ws-kn-3287495.html",
+"s": "News18 Telugu"
+}
+],
+"n": 200
+},
+{
+"t": "మమితా బైజు",
+"trafico": "200+",
+"fecha": "2026-12-25T15:50+01:00",
+"noticias": [
+{
+"t": "Vishnu Vishal Mamitha Baiju: ‘రెండు ఆకాశాలు’.. మమిత ఆ మార్కుని చేరుకోవాలని కోరుకుంటున్నా: విష్ణు విశాల్‌",
+"u": "https://www.eenadu.net/telugu-news/movies/vishnu-vishal-hopes-rendu-aakashalu-earns-rs-80-crore-says-it-could-help-mamitha-cross-rs-1000-crore/0201/126235409",
+"s": "Eenadu"
+},
+{
+"t": "Rendu Aakashalu: మమితా బైజు, విష్ణు విశాల్ ప్రేమకథ ఎలా ఉందంటే..",
+"u": "https://www.chitrajyothy.com/2026/film-reviews/mamitha-baiju-rendu-aakashalu-movie-review-avm-78479.html",
+"s": "Chitrajyothy"
+},
+{
+"t": "Rendu Aakashalu | ‘రెండు ఆకాశాలు’ రివ్యూ.. విభిన్న కాలాల్లో సాగే ప్రేమకథ.. ఎలా ఉందంటే?",
+"u": "https://www.ntnews.com/cinema/rendu-aakashalu-review-mamitha-baiju-shines-in-a-slow-paced-fantasy-drama-2593362",
+"s": "Namasthe Telangana"
+}
+],
+"n": 200
+}
+]
+},
+"JP": {
+"geo": "JP",
+"url": "https://trends.google.com/trending/rss?geo=JP",
+"ok": true,
+"items": [
+{
+"t": "立川志らく",
+"trafico": "100+",
+"fecha": "2026-12-25T16:40+01:00",
+"noticias": [
+{
+"t": "立川志らく、今年の「M-1」で99点を付けたコンビとは？「たまらなく面白かった」（スポニチアネックス）",
+"u": "https://news.yahoo.co.jp/articles/e307ab0caf2c86feb0daf26abcc8aa55b79aeebb",
+"s": "Yahoo!ニュース"
+},
+{
+"t": "志らく、M-1王者・豪快キャプテンへの酷評めぐり改めて持論「その人にとっては事実だし正解」「聴く耳は持たないといけない」",
+"u": "https://topics.smt.docomo.ne.jp/article/ggtnews/entertainment/ggtnews-1IddU",
+"s": "ｄメニューニュース"
+},
+{
+"t": "立川志らく、M-1審査員降板は「本当にクビになったのね」（写真・画像 1/1）",
+"u": "https://www.sanspo.com/article/20261224-M5MBCJUNSJAZDA262WQASJFK7U/photo/VM4Q3XUJBVPSVFAOC6U2WC4LVQ/",
+"s": "サンスポ"
+}
+],
+"n": 100
+},
+{
+"t": "シャドバ 最強",
+"trafico": "100+",
+"fecha": "2026-12-25T16:30+01:00",
+"noticias": [
+{
+"t": "【シャドバ ビヨンド】エイラビショップのローテーションデッキレシピと立ち回り【シャドウバース ワールズ ビヨンド】",
+"u": "https://gamewith.jp/shadowverse-wb/596707",
+"s": "GameWith"
+},
+{
+"t": "Cygames、『シャドバWB』で新カードパック「トゥインクル・スノーフェスタ」を提供開始",
+"u": "https://gamebiz.jp/news/437203",
+"s": "gamebiz【ゲームビズ】"
+},
+{
+"t": "『シャドバWB』ビショップ新カード“祝宴の踊り手・ユニコ”を先行独占公開。回復効果を持ち、エンハンスで超進化も可能！【トゥインクル・スノーフェスタ】",
+"u": "https://www.famitsu.com/article/202612/97442",
+"s": "ファミ通"
+}
+],
+"n": 100
+},
+{
+"t": "スーパーエイト 丸山隆平 mステ",
+"trafico": "20000+",
+"fecha": "2026-12-25T16:20+01:00",
+"noticias": [
+{
+"t": "『Mステ』開始30分前に出演アーティストから出演見合わせの“お知らせ” ファンは「お大事に」「えええ大丈夫？」（ENCOUNT）",
+"u": "https://news.yahoo.co.jp/articles/c851af6f628a1dd844627e35c8c769c4e80d779b",
+"s": "Yahoo!ニュース"
+},
+{
+"t": "【記事全文】SUPER EIGHT丸山隆平 体調不良でMステの出演見合わせ 4人でパフォ披露へ",
+"u": "https://www.sponichi.co.jp/entertainment/news/2026/12/25/articles/20261225s00041000214000c.html",
+"s": "スポニチ Sponichi Annex"
+},
+{
+"t": "SUPER EIGHT丸山隆平、『Mステ SUPER LIVE 2026』体調不良で出演見合わせ",
+"u": "https://www.asahi.com/and/entertainment/17164766",
+"s": "朝日新聞"
+}
+],
+"n": 20000
+},
+{
+"t": "ゲオ 初 売り 2027",
+"trafico": "200+",
+"fecha": "2026-12-25T16:20+01:00",
+"noticias": [
+{
+"t": "「ゲオの初売り 2027」1/1 - 1/3に開催。Nintendo Switch 2本体も値引き対象に",
+"u": "https://www.phileweb.com/news/hobby/202612/25/8852.html",
+"s": "PHILE WEB"
+},
+{
+"t": "「GEO クリスマス SALE 2026」が本日12月25日まで Switch2「ドラゴンクエストVII リイマジンド」など中古ソフトもお買い得",
+"u": "https://game.watch.impress.co.jp/docs/news/2166303.html",
+"s": "GAME Watch"
+},
+{
+"t": "『ビースト・オブ・リンカネーション』『ユニコーンオーバーロード』が2,178円！『サイレントヒルf』『真・女神転生VV』は3,278円に─ゲオ店舗のクリスマスセールを実地調査",
+"u": "https://topics.smt.docomo.ne.jp/article/insidegames/trend/insidegames-193265",
+"s": "ｄメニューニュース"
+}
+],
+"n": 200
+},
+{
+"t": "最後のクリスマスが五つ子の場合",
+"trafico": "500+",
+"fecha": "2026-12-25T16:20+01:00",
+"noticias": [
+{
+"t": "モンストと『五等分の花嫁』とのクリスマス仕様のコラボイベントが12/18より開催！",
+"u": "https://www.monster-strike.com/news/20261217_2.html",
+"s": "モンスト公式"
+},
+{
+"t": "【モンスト】中野家の五つ子【超究極】の攻略まとめ｜運極の作り方",
+"u": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596911",
+"s": "GameWith"
+},
+{
+"t": "クリスマス仕様でかわいさ1,000％！モンスターストライク×『五等分の花嫁』コラボを12月18日（金）12：00より開催！",
+"u": "https://news.livedoor.com/pr_topics/detail/33086608/",
+"s": "ライブドアニュース"
+}
+],
+"n": 500
+},
+{
+"t": "仲川瑠夏",
+"trafico": "200+",
+"fecha": "2026-12-25T16:10+01:00",
+"noticias": [
+{
+"t": "FRUITS ZIPPER 誹謗中傷に警告",
+"u": "https://news.yahoo.co.jp/pickup/6607620",
+"s": "Yahoo!ニュース"
+},
+{
+"t": "活動再開の「FRUITS ZIPPER」仲川瑠夏、「正直まだまだ万全の回復状態ではない」ものの前向きに心境明かす",
+"u": "https://news.tv-asahi.co.jp/news_geinou/articles/900207286.html",
+"s": "テレ朝NEWS"
+},
+{
+"t": "ＦＲＵＩＴＳ ＺＩＰＰＥＲが声明「いじめ等の事実はないことを確認」２１日に活動再開の仲川瑠夏が悪質ＳＮＳ投稿で「精神的に大きな負担」",
+"u": "https://www.yomiuri.co.jp/culture/hochi/20261225064-OHT1T51301/",
+"s": "読売新聞"
+}
+],
+"n": 200
+},
+{
+"t": "伊集院光",
+"trafico": "200+",
+"fecha": "2026-12-25T16:10+01:00",
+"noticias": [],
+"n": 200
+},
+{
+"t": "刀ピー",
+"trafico": "100+",
+"fecha": "2026-12-25T16:10+01:00",
+"noticias": [
+{
+"t": "剣持刀也とピーナッツくん、今夜はめくるめく「刀ピークリスマス2026」生配信（音楽ナタリー）",
+"u": "https://news.yahoo.co.jp/articles/7cb91c9c30bda31c9c31c9cb77ede6530339e082",
+"s": "Yahoo!ニュース"
+},
+{
+"t": "「刀ピークリスマス」2026年も開催 ROF-MAO脱退後に迎える、9回目の聖夜",
+"u": "https://kai-you.net/article/97505",
+"s": "KAI-YOU"
+},
+{
+"t": "ピーナッツくん・剣持刀也、「刀ピークリスマス2026」今年も来る！",
+"u": "https://www.moguravr.com/peanuts-kun-kenmochi-touya-toupee-christmas-2026/",
+"s": "Mogura VR"
+}
+],
+"n": 100
+},
+{
+"t": "apple",
+"trafico": "500+",
+"fecha": "2026-12-25T16:00+01:00",
+"noticias": [
+{
+"t": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+"u": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+"s": "The Hacker News"
+},
+{
+"t": "Apple says security flaw exploited in 'extremely sophisticated attack'",
+"u": "https://www.reuters.com/technology/apple-says-security-flaw-exploited-extremely-sophisticated-attack-2026-12-22/",
+"s": "Reuters"
+},
+{
+"t": "Update Your iPhone Now: iOS 27.3.1 Patches a Flaw Linked to a ‘Sophisticated’ Attack",
+"u": "https://www.cnet.com/tech/services-and-software/ios-27-3-1-update-fixes/",
+"s": "CNET"
+}
+],
+"n": 500
+},
+{
+"t": "brave",
+"trafico": "100+",
+"fecha": "2026-12-25T15:50+01:00",
+"noticias": [
+{
+"t": "Last-minute Christmas Eve shoppers in Bensalem brave heavy rain and mixed crowds at Target",
+"u": "https://www.fox29.com/news/last-minute-christmas-eve-shoppers-bensalem-brave-heavy-rain-mixed-crowds-target",
+"s": "FOX 29 Philadelphia"
+},
+{
+"t": "Christmas Eve shoppers brave heavy rain for last-minute groceries in East New York",
+"u": "https://www.newsbreak.com/news-12-1587832/5090169803244-christmas-eve-shoppers-brave-heavy-rain-for-last-minute-groceries-in-east-new-york",
+"s": "NewsBreak: Local News & Alerts"
+},
+{
+"t": "Last-minute holiday shoppers look to beat the rain",
+"u": "https://www.newsbreak.com/news-12-1587832/5088382374058-last-minute-holiday-shoppers-look-to-beat-the-rain",
+"s": "NewsBreak: Local News & Alerts"
+}
+],
+"n": 100
+}
+]
+}
+},
+"wikipedia": {
+"es": {
+"lang": "es",
+"ok": true,
+"items": [
+{
+"t": "Cayetana Álvarez de Toledo",
+"v": 177776,
+"movil": 0.91,
+"u": "https://es.wikipedia.org/wiki/Cayetana_Álvarez_de_Toledo"
+},
+{
+"t": "Clint Eastwood",
+"v": 95395,
+"movil": 0.88,
+"u": "https://es.wikipedia.org/wiki/Clint_Eastwood"
+},
+{
+"t": "Pedro Rosemblat",
+"v": 25007,
+"movil": 0.87,
+"u": "https://es.wikipedia.org/wiki/Pedro_Rosemblat"
+},
+{
+"t": "Marquesado de Casa Fuerte",
+"v": 21996,
+"movil": 0.88,
+"u": "https://es.wikipedia.org/wiki/Marquesado_de_Casa_Fuerte"
+},
+{
+"t": "Raphael (cantante)",
+"v": 20602,
+"movil": 0.95,
+"u": "https://es.wikipedia.org/wiki/Raphael_(cantante)"
+},
+{
+"t": "Avengers: Doomsday",
+"v": 17854,
+"movil": 0.84,
+"u": "https://es.wikipedia.org/wiki/Avengers:_Doomsday"
+},
+{
+"t": "Anexo:Filmografía de Clint Eastwood",
+"v": 16540,
+"movil": 0.86,
+"u": "https://es.wikipedia.org/wiki/Anexo:Filmografía_de_Clint_Eastwood"
+},
+{
+"t": "Scott Eastwood",
+"v": 15116,
+"movil": 0.91,
+"u": "https://es.wikipedia.org/wiki/Scott_Eastwood"
+},
+{
+"t": "Navidad",
+"v": 14284,
+"movil": 0.81,
+"u": "https://es.wikipedia.org/wiki/Navidad"
+},
+{
+"t": "Pepa Millán",
+"v": 13233,
+"movil": 0.87,
+"u": "https://es.wikipedia.org/wiki/Pepa_Millán"
+},
+{
+"t": "Camilo (cantante)",
+"v": 11816,
+"movil": 0.97,
+"u": "https://es.wikipedia.org/wiki/Camilo_(cantante)"
+},
+{
+"t": "David Manzur",
+"v": 11702,
+"movil": 0.9,
+"u": "https://es.wikipedia.org/wiki/David_Manzur"
+},
+{
+"t": "Morgan Eastwood",
+"v": 9852,
+"movil": 0.92,
+"u": "https://es.wikipedia.org/wiki/Morgan_Eastwood"
+},
+{
+"t": "Dina Ruiz",
+"v": 9475,
+"movil": 0.92,
+"u": "https://es.wikipedia.org/wiki/Dina_Ruiz"
+},
+{
+"t": "Alberto Asarta",
+"v": 9221,
+"movil": 0.88,
+"u": "https://es.wikipedia.org/wiki/Alberto_Asarta"
+},
+{
+"t": "XXX",
+"v": 9136,
+"movil": 0.98,
+"u": "https://es.wikipedia.org/wiki/XXX"
+},
+{
+"t": "Francina Armengol",
+"v": 8470,
+"movil": 0.89,
+"u": "https://es.wikipedia.org/wiki/Francina_Armengol"
+},
+{
+"t": "Sondra Locke",
+"v": 7997,
+"movil": 0.91,
+"u": "https://es.wikipedia.org/wiki/Sondra_Locke"
+},
+{
+"t": "Kimber Lynn Eastwood",
+"v": 7931,
+"movil": 0.94,
+"u": "https://es.wikipedia.org/wiki/Kimber_Lynn_Eastwood"
+},
+{
+"t": "Kyle Eastwood",
+"v": 7618,
+"movil": 0.94,
+"u": "https://es.wikipedia.org/wiki/Kyle_Eastwood"
+},
+{
+"t": "Alison Eastwood",
+"v": 7350,
+"movil": 0.93,
+"u": "https://es.wikipedia.org/wiki/Alison_Eastwood"
+},
+{
+"t": "Nochebuena",
+"v": 7286,
+"movil": 0.77,
+"u": "https://es.wikipedia.org/wiki/Nochebuena"
+},
+{
+"t": "Evaluna Montaner",
+"v": 7168,
+"movil": 0.97,
+"u": "https://es.wikipedia.org/wiki/Evaluna_Montaner"
+},
+{
+"t": "Frances Fisher",
+"v": 7041,
+"movil": 0.92,
+"u": "https://es.wikipedia.org/wiki/Frances_Fisher"
+},
+{
+"t": "Lali Espósito",
+"v": 6950,
+"movil": 0.85,
+"u": "https://es.wikipedia.org/wiki/Lali_Espósito"
+}
+],
+"descartados_bots": [],
+"dia": "2026-12-24",
+"url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/es.wikipedia/all-access/2026/12/24"
+},
+"en": {
+"lang": "en",
+"ok": true,
+"items": [
+{
+"t": "Clint Eastwood",
+"v": 892220,
+"movil": 0.79,
+"u": "https://en.wikipedia.org/wiki/Clint_Eastwood"
+},
+{
+"t": ".xxx",
+"v": 545218,
+"movil": 0.99,
+"u": "https://en.wikipedia.org/wiki/.xxx"
+},
+{
+"t": "King (2026 film)",
+"v": 536651,
+"movil": 0.9,
+"u": "https://en.wikipedia.org/wiki/King_(2026_film)"
+},
+{
+"t": "Avengers: Doomsday",
+"v": 501149,
+"movil": 0.81,
+"u": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+},
+{
+"t": "The Further Mis-Adventures of Cliff Booth",
+"v": 207045,
+"movil": 0.77,
+"u": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth"
+},
+{
+"t": "XXX: Return of Xander Cage",
+"v": 190144,
+"movil": 0.97,
+"u": "https://en.wikipedia.org/wiki/XXX:_Return_of_Xander_Cage"
+},
+{
+"t": "Clint Eastwood filmography",
+"v": 188140,
+"movil": 0.78,
+"u": "https://en.wikipedia.org/wiki/Clint_Eastwood_filmography"
+},
+{
+"t": "Werwulf",
+"v": 179375,
+"movil": 0.76,
+"u": "https://en.wikipedia.org/wiki/Werwulf"
+},
+{
+"t": "Dune: Part Three",
+"v": 166360,
+"movil": 0.79,
+"u": "https://en.wikipedia.org/wiki/Dune:_Part_Three"
+},
+{
+"t": "Deaths in 2026",
+"v": 149494,
+"movil": 0.52,
+"u": "https://en.wikipedia.org/wiki/Deaths_in_2026"
+},
+{
+"t": "Sondra Locke",
+"v": 144904,
+"movil": 0.78,
+"u": "https://en.wikipedia.org/wiki/Sondra_Locke"
+},
+{
+"t": "XXX: State of the Union",
+"v": 130950,
+"movil": 0.98,
+"u": "https://en.wikipedia.org/wiki/XXX:_State_of_the_Union"
+},
+{
+"t": "Scott Eastwood",
+"v": 129984,
+"movil": 0.83,
+"u": "https://en.wikipedia.org/wiki/Scott_Eastwood"
+},
+{
+"t": "Cédric Doumbé",
+"v": 111704,
+"movil": 0.86,
+"u": "https://en.wikipedia.org/wiki/Cédric_Doumbé"
+},
+{
+"t": "Personal life of Clint Eastwood",
+"v": 100368,
+"movil": 0.83,
+"u": "https://en.wikipedia.org/wiki/Personal_life_of_Clint_Eastwood"
+},
+{
+"t": "Elizabeth Debicki",
+"v": 98230,
+"movil": 0.84,
+"u": "https://en.wikipedia.org/wiki/Elizabeth_Debicki"
+},
+{
+"t": "International Space Station",
+"v": 96676,
+"movil": 0.64,
+"u": "https://en.wikipedia.org/wiki/International_Space_Station"
+},
+{
+"t": "Macaulay Culkin",
+"v": 95526,
+"movil": 0.89,
+"u": "https://en.wikipedia.org/wiki/Macaulay_Culkin"
+},
+{
+"t": "Nick Cannon",
+"v": 93515,
+"movil": 0.9,
+"u": "https://en.wikipedia.org/wiki/Nick_Cannon"
+},
+{
+"t": "XNXX",
+"v": 93317,
+"movil": 0.98,
+"u": "https://en.wikipedia.org/wiki/XNXX"
+},
+{
+"t": "XXXX (beer)",
+"v": 91161,
+"movil": 0.98,
+"u": "https://en.wikipedia.org/wiki/XXXX_(beer)"
+},
+{
+"t": "Frances Fisher",
+"v": 89600,
+"movil": 0.84,
+"u": "https://en.wikipedia.org/wiki/Frances_Fisher"
+},
+{
+"t": "Signal for Help",
+"v": 84891,
+"movil": 0.82,
+"u": "https://en.wikipedia.org/wiki/Signal_for_Help"
+},
+{
+"t": "Avengers: Secret Wars",
+"v": 83683,
+"movil": 0.78,
+"u": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars"
+},
+{
+"t": "Francesca Eastwood",
+"v": 80032,
+"movil": 0.84,
+"u": "https://en.wikipedia.org/wiki/Francesca_Eastwood"
+}
+],
+"descartados_bots": [],
+"dia": "2026-12-24",
+"url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/12/24"
+}
+}
+}

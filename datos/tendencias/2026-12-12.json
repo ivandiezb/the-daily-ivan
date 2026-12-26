@@ -1,0 +1,3119 @@
+{
+"fecha": "2026-12-12",
+"hora": "21:26",
+"google": {
+"ES": {
+"geo": "ES",
+"url": "https://trends.google.com/trending/rss?geo=ES",
+"ok": true,
+"items": [
+{
+"t": "íñigo onieva",
+"trafico": "200+",
+"fecha": "2026-12-12T21:10+01:00",
+"noticias": [
+{
+"t": "Támara Falcó arropa a Íñigo Onieva en su rastrillo solidario con Isabelle Junot y Cari Lapique entre los invitados",
+"u": "https://www.hola.com/actualidad/20261212940561/tamara-falco-inigo-onieva-rastrillo-solidario-isabelle-junot-y-cari-lapique/",
+"s": "HOLA"
+},
+{
+"t": "El look casual de Tamara Falcó para ejercer de marquesa solidaria en el rastrillo benéfico del club de Iñigo Onieva",
+"u": "https://www.eleconomista.es/informalia/famosos/noticias/14035889/12/26/el-look-casual-de-tamara-falco-para-ejercer-de-marquesa-solidaria-en-el-rastrillo-benefico-del-club-de-inigo-onieva.html",
+"s": "El Economista"
+},
+{
+"t": "Tamara Falcó, entre las invitadas al rastrillo benéfico de Vega Members Club",
+"u": "https://www.europapress.es/chance/gente/noticia-tamara-falco-invitadas-rastrillo-benefico-vega-members-club-20261212165800.html",
+"s": "Europa Press"
+}
+],
+"n": 200
+},
+{
+"t": "aragon tv",
+"trafico": "5000+",
+"fecha": "2026-12-12T21:10+01:00",
+"noticias": [
+{
+"t": "Real Madrid Castilla - Real Zaragoza en directo: Primera Federación en vivo",
+"u": "https://as.com/futbol/primera-rfef/real-madrid-castilla-real-zaragoza-en-directo-primera-federacion-en-vivo-f202612-d/",
+"s": "Diario AS"
+},
+{
+"t": "Aragón TV, Aragón Radio y Aragón Play se vuelcan este sábado con el Real Madrid Castilla-Real Zaragoza",
+"u": "https://www.aragonplay.es/cartv/sala-de-prensa/aragon-tv-aragon-radio-aragon-play-vuelcan-sabado-real-madrid-castilla-real-zaragoza.html",
+"s": "Aragón Play"
+},
+{
+"t": "Fin de semana de la cantera",
+"u": "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-masculina/actualidad/fin-de-semana-de-la-cantera-11-12-2026",
+"s": "Real Madrid CF | Web Oficial"
+}
+],
+"n": 5000
+},
+{
+"t": "sergio canales",
+"trafico": "200+",
+"fecha": "2026-12-12T21:10+01:00",
+"noticias": [
+{
+"t": "El corazón dividido de Canales",
+"u": "https://as.com/futbol/primera/el-corazon-dividido-de-canales-f202612-n/",
+"s": "Diario AS"
+},
+{
+"t": "El regreso a casa de Canales: el líder que enseñó al Betis a mirar a Europa se enfrenta a la obra final de Pellegrini",
+"u": "https://www.elconfidencial.com/deportes/futbol/2026-12-12/sergio-canales-betis-racing-de-santander-manuel-pellegrini_4482227/",
+"s": "El Confidencial"
+},
+{
+"t": "Pellegrini da la bienvenida a Canales en su regreso: «Se le va a recibir como merece, con un aplauso y con el gusto de verlo jugando»",
+"u": "https://www.abc.es/deportes/alfinaldelapalmera/noticias-betis/pellegrini-bienvenida-canales-regreso-recibir-merece-aplauso-20261212083658-nts.html",
+"s": "ABC"
+}
+],
+"n": 200
+},
+{
+"t": "palmeiras",
+"trafico": "1000+",
+"fecha": "2026-12-12T20:50+01:00",
+"noticias": [
+{
+"t": "Palmeiras 0 x 0 Mamelodi Sundowns | Copa Intercontinental: melhores momentos",
+"u": "https://ge.globo.com/futebol/futebol-internacional/copa-intercontinental/jogo/12-12-2026/palmeiras-sundowns.ghtml",
+"s": "ge"
+},
+{
+"t": "Palmeiras-Mamelodi Sundowns: Abel Ferreira e Miguel Cardoso em busca da final",
+"u": "https://www.abola.pt/futebol/jogo/palmeiras-mamelodi-sundowns-12380006/liveblog",
+"s": "A Bola"
+},
+{
+"t": "Rafael Reis: Pai de camisa 'brasileira' do Mamelodi deu golpe em banco e acabou preso",
+"u": "https://www.uol.com.br/esporte/futebol/colunas/rafael-reis/2026/12/12/pai-do-mamelodi-brasileiro-marcou-epoca-na-africa-e-deu-golpe-em-banco.htm",
+"s": "UOL"
+}
+],
+"n": 1000
+},
+{
+"t": "alavés - real madrid",
+"trafico": "1000+",
+"fecha": "2026-12-12T20:50+01:00",
+"noticias": [
+{
+"t": "Las Palmas - Celta Fortuna, en directo: LaLiga Hypermotion, hoy en vivo",
+"u": "https://as.com/futbol/segunda/las-palmas-celta-fortuna-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-n/",
+"s": "Diario AS"
+},
+{
+"t": "Palmeiras 0 - Mamelodi 0: resumen y resultado",
+"u": "https://as.com/futbol/internacional/palmeiras-mamelodi-en-directo-copa-intercontinental-hoy-en-vivo-f202612-n/",
+"s": "Diario AS"
+},
+{
+"t": "Real Oviedo - Real Sociedad B, en directo: LaLiga Hypermotion, hoy en vivo",
+"u": "https://as.com/futbol/segunda/real-oviedo-real-sociedad-b-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-n/",
+"s": "Diario AS"
+}
+],
+"n": 1000
+},
+{
+"t": "málaga cf vs fc barcelona standings",
+"trafico": "10000+",
+"fecha": "2026-12-12T20:40+01:00",
+"noticias": [
+{
+"t": "Barcelona put six past struggling Malaga in La Liga",
+"u": "https://www.bbc.com/sport/football/live/cwy7r1zl11l6t",
+"s": "BBC"
+},
+{
+"t": "European football: López and Jesus star as La Liga leaders Barça hit Malaga for six",
+"u": "https://www.theguardian.com/football/2026/dec/12/european-football-borussia-dortmund-barcelona-psg",
+"s": "The Guardian"
+},
+{
+"t": "“Everything has collapsed in four months”: Barça visits the worst team in Europe",
+"u": "https://en.ara.cat/sports/everything-has-collapsed-in-four-months-barca-visits-the-worst-team-in-europe_130_5939923.html",
+"s": "Diari ARA"
+}
+],
+"n": 10000
+},
+{
+"t": "classement málaga cf – fc barcelone",
+"trafico": "500+",
+"fecha": "2026-12-12T20:40+01:00",
+"noticias": [
+{
+"t": "6-0 : sans Lamine Yamal, le Barça étrille Malaga et conforte sa place de leader en Liga",
+"u": "https://www.lequipe.fr/Football/Actualites/6-0-sans-lamine-yamal-le-barca-etrille-malaga-et-conforte-sa-place-de-leader-en-liga/1750482",
+"s": "L'Équipe"
+},
+{
+"t": "17e journée de La Liga : Suivez Malaga-FC Barcelone EN DIRECT",
+"u": "https://www.eurosport.fr/football/la-liga/2026-2027/malaga-fc-barcelone_mtc21891587/live-commentary.shtml",
+"s": "Eurosport"
+},
+{
+"t": "Le Barça privé de plusieurs cadres pour affronter Málaga",
+"u": "https://www.footmercato.net/a4759962004585139337-le-barca-prive-de-plusieurs-cadres-pour-affronter-malaga",
+"s": "Foot Mercato"
+}
+],
+"n": 500
+},
+{
+"t": "pep chavarría",
+"trafico": "100+",
+"fecha": "2026-12-12T20:30+01:00",
+"noticias": [
+{
+"t": "Chavarría, la ‘ganga’ de Xabi",
+"u": "https://as.com/futbol/internacional/chavarria-la-ganga-de-xabi-f202612-n/",
+"s": "Diario AS"
+},
+{
+"t": "19 millones de euros marcaron la diferencia: la historia de la apuesta ganadora de Xabi",
+"u": "https://www.goal.com/es/noticias/19-millones-de-euros-marcaron-la-diferencia-la-historia-de-la-apuesta-ganadora-de-xabi/blta62761b853d7ffd6",
+"s": "Goal.com"
+}
+],
+"n": 100
+},
+{
+"t": "como - bolonia",
+"trafico": "1000+",
+"fecha": "2026-12-12T20:20+01:00",
+"noticias": [
+{
+"t": "Como - Bolonia, en directo: Serie A, hoy en vivo",
+"u": "https://as.com/futbol/internacional/como-bolonia-en-directo-serie-a-hoy-en-vivo-f202612-n/",
+"s": "Diario AS"
+},
+{
+"t": "Como – Bolonia el partido de fútbol de la jornada 15 de la Serie A, en directo",
+"u": "https://www.lavanguardia.com/deportes/futbol/20261212/2503/como-bolonia-serie-a-ca-en-directo-ctx.html",
+"s": "La Vanguardia"
+},
+{
+"t": "Como - Bolonia en directo",
+"u": "https://www.elmundo.es/deportes/futbol/serie-a/como-bolonia/2026/12/12/01_0107_20261212_1065_123-directo.html",
+"s": "El Mundo"
+}
+],
+"n": 1000
+},
+{
+"t": "huesca",
+"trafico": "200+",
+"fecha": "2026-12-12T20:20+01:00",
+"noticias": [
+{
+"t": "El Bada Huesca rescata el empate en un partido de poder a poder con el OAR Coruña (32-32)",
+"u": "https://www.heraldo.es/noticias/deportes/2026/12/12/bada-huesca-rescata-empate-un-partido-poder-poder-con-oar-coruna-32-32-2076709.html",
+"s": "Heraldo de Aragón"
+},
+{
+"t": "Bada Huesca recibe a OAR Coruña en otro exigente partido",
+"u": "https://cadenaser.com/aragon/2026/12/11/bada-huesca-recibe-a-oar-coruna-en-otro-exigente-partido-radio-huesca/",
+"s": "Cadena SER"
+},
+{
+"t": "Previa del Bada Huesca- OAR Coruña: El Bada busca someter al OAR Coruña para alcanzar el liderato",
+"u": "https://www.diariodelaltoaragon.es/noticias/deportes/2026/12/11/previa-bada-huesca-oar-coruna-bada-busca-someter-oar-coruna-para-alcanzar-liderato-2076521.html",
+"s": "diariodelaltoaragon.es"
+}
+],
+"n": 200
+}
+]
+},
+"US": {
+"geo": "US",
+"url": "https://trends.google.com/trending/rss?geo=US",
+"ok": true,
+"items": [
+{
+"t": "nvda stock predictions end 2027",
+"trafico": "200+",
+"fecha": "2026-12-12T21:10+01:00",
+"noticias": [
+{
+"t": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
+"u": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
+"s": "The New York Times"
+},
+{
+"t": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2027",
+"u": "https://finance.yahoo.com/markets/stocks/articles/prediction-nvidia-stock-worth-much-165202772.html",
+"s": "Yahoo Finance"
+},
+{
+"t": "Is Nvidia Stock a Buy After Jensen Huang's Testimony to Congress?",
+"u": "https://www.fool.com/investing/2026/12/12/is-nvidia-stock-a-buy-after-jensen-huang-s-testimony-to-congress/",
+"s": "The Motley Fool"
+}
+],
+"n": 200
+},
+{
+"t": "allen vs duncanville",
+"trafico": "200+",
+"fecha": "2026-12-12T21:10+01:00",
+"noticias": [
+{
+"t": "Allen vs. Duncanville Live Updates: Texas High School Football Class 6A Division I Semifinal Playoff",
+"u": "https://www.si.com/high-school/texas/allen-vs-duncanville-live-updates-texas-high-school-football-class-6a-division-i-semifinal-playoff-01m9epz282e4",
+"s": "Sports Illustrated"
+},
+{
+"t": "No. 2 Allen vs. Duncanville: Live updates from Texas high school football playoff game",
+"u": "https://www.usatoday.com/story/sports/high-school/football/2026/12/12/allen-duncanville-live-score-updates-texas-high-school-football-playoffs--live/93170669007/",
+"s": "USA Today"
+},
+{
+"t": "Predicting the State Semifinals: 6A-5A | Dave Campbell's",
+"u": "https://www.davecampbells.com/articles/2026/12/08/predicting-the-state-semifinals-6a-5a",
+"s": "Dave Campbell's"
+}
+],
+"n": 200
+},
+{
+"t": "brian kelly",
+"trafico": "5000+",
+"fecha": "2026-12-12T21:00+01:00",
+"noticias": [
+{
+"t": "Western Michigan announces Brian Kelly as new head coach to a reported five-year deal",
+"u": "https://sports.yahoo.com/college-football/breaking-news/article/western-michigan-announces-brian-kelly-as-new-head-coach-to-a-reported-five-year-deal-200911327.html",
+"s": "Yahoo Sports"
+},
+{
+"t": "Brian Kelly named head coach at Western Michigan",
+"u": "https://www.detroitnews.com/story/sports/college/more-colleges/2026/12/12/brian-kelly-named-head-football-coach-at-western-michigan/93207262007/",
+"s": "The Detroit News"
+},
+{
+"t": "Brian Kelly Emerges as Serious Contender for College Football Coaching Vacancy",
+"u": "https://www.si.com/fannation/college/cfb-hq/news/brian-kelly-college-football-coaching-vacancy-western-michigan",
+"s": "Sports Illustrated"
+}
+],
+"n": 5000
+},
+{
+"t": "chris rainey",
+"trafico": "1000+",
+"fecha": "2026-12-12T21:00+01:00",
+"noticias": [
+{
+"t": "Former Florida RB Chris Rainey arrested on battery charges",
+"u": "https://www.espn.com/college-football/story/_/id/50762663/former-florida-rb-chris-rainey-arrested-battery-charges",
+"s": "ESPN"
+},
+{
+"t": "Former NFL running back has CTE-like symptoms, wife reveals",
+"u": "https://www.al.com/nfl/2026/12/former-nfl-running-back-has-cte-like-symptoms-wife-reveals.html",
+"s": "AL.com"
+},
+{
+"t": "Former Florida Gators star, Ocala high school football coach arrested for domestic battery",
+"u": "https://www.wcjb.com/2026/12/11/former-florida-gators-star-ocala-high-school-football-coach-arrested-domestic-battery/",
+"s": "WCJB"
+}
+],
+"n": 1000
+},
+{
+"t": "austin peay football",
+"trafico": "1000+",
+"fecha": "2026-12-12T21:00+01:00",
+"noticias": [
+{
+"t": "Austin Peay vs Stephen F. Austin Predictions, Picks, FCS Playoffs Odds for Saturday, Dec. 12",
+"u": "https://sports.yahoo.com/college-football/articles/austin-peay-vs-stephen-f-123147695.html",
+"s": "Yahoo Sports"
+},
+{
+"t": "Choosin' Texas, Again: Govs Return to Lone Star State to face SFA in FCS Quarterfinals",
+"u": "https://letsgopeay.com/news/2026/12/10/football-choosin-texas-again-govs-return-to-lone-star-state-to-face-sfa-in-fcs-quarterfinals.aspx",
+"s": "Austin Peay State University Athletics"
+},
+{
+"t": "Lumberjacks hosting Austin Peay on Saturday",
+"u": "https://news-journal.com/2026/12/10/lumberjacks-hosting-austin-peay-on-saturday/",
+"s": "Longview News-Journal"
+}
+],
+"n": 1000
+},
+{
+"t": "gil vicente vs sporting",
+"trafico": "500+",
+"fecha": "2026-12-12T21:00+01:00",
+"noticias": [
+{
+"t": "Surpresas de Paulo Fonseca: o onze do Sporting para a visita ao Gil",
+"u": "https://www.abola.pt/noticias/surpresas-de-paulo-fonseca-o-onze-do-sporting-para-a-visita-ao-gil-2026121216373451268",
+"s": "A Bola"
+},
+{
+"t": "Ouça o relato do Gil Vicente-Sporting na CM Rádio",
+"u": "https://www.record.pt/multimedia/videos/amp/ouca-o-relato-do-gil-vicente-sporting-na-cm-radio",
+"s": "Record"
+},
+{
+"t": "Em direto/ Gil Vicente-Sporting. Fonseca mantém Felicíssimo, volta à defesa a quatro e lança Simões, Geny e Flávio",
+"u": "https://observador.pt/liveblogs/gil-vicente-sporting-leao-quer-aproximar-se-dos-rivais-na-dificil-deslocacao-a-barcelos/",
+"s": "Observador"
+}
+],
+"n": 500
+},
+{
+"t": "army navy game 2027",
+"trafico": "200+",
+"fecha": "2026-12-12T21:00+01:00",
+"noticias": [
+{
+"t": "Army-Navy Game Is Changing Its Traditional December Date in 2027",
+"u": "https://parade.com/news/army-navy-game-date-change-december-4-2027",
+"s": "Parade Magazine"
+},
+{
+"t": "Ken Sugiura: Army-Navy football game in Atlanta? Why the city should make a bid",
+"u": "https://www.ajc.com/sports/2026/12/atlanta-interest-in-army-navy-game/",
+"s": "The Atlanta Journal-Constitution"
+},
+{
+"t": "Charlotte plans new bid for Army-Navy game with decision possible by July 2027",
+"u": "https://www.bizjournals.com/charlotte/news/2026/12/11/army-navy-college-football-bank-of-america-stadium.html",
+"s": "The Business Journals"
+}
+],
+"n": 200
+},
+{
+"t": "charles davis",
+"trafico": "200+",
+"fecha": "2026-12-12T21:00+01:00",
+"noticias": [
+{
+"t": "CFB Storylines With Charles Davis | HQ CFB",
+"u": "https://www.cbssports.com/watch/general/video/cfb-storylines-with-charles-davis-hq-cfb",
+"s": "CBS Sports"
+},
+{
+"t": "'Perfect pick': How Charles Davis found his stride calling college football again at CBS Sports",
+"u": "https://awfulannouncing.com/cbs/charles-davis-found-stride-calling-college-football-again.html",
+"s": "Awful Announcing"
+},
+{
+"t": "Tennessee Great Charles Davis Admits How Calling College Football Turned Out Better After Hurtful NFL Booth Exit",
+"u": "https://www.essentiallysports.com/ncaa-college-football-news-tennessee-great-charles-davis-admits-how-calling-college-football-turned-out-better-after-hurtful-nfl-booth-exit/",
+"s": "EssentiallySports"
+}
+],
+"n": 200
+},
+{
+"t": "posiciones de manchester city contra chelsea",
+"trafico": "5000+",
+"fecha": "2026-12-12T20:50+01:00",
+"noticias": [
+{
+"t": "Las posibles alineaciones titulares del partido entre el Manchester City y el Chelsea",
+"u": "https://www.si.com/es-us/las-posibles-alineaciones-titulares-del-partido-entre-el-manchester-city-y-el-chelsea-12-12-2026",
+"s": "Sports Illustrated"
+},
+{
+"t": "Xabi Alonso se mete en el volcán Maresca",
+"u": "https://elpais.com/deportes/futbol/2026-12-11/xabi-alonso-se-mete-en-el-volcan-maresca.html",
+"s": "EL PAÍS"
+},
+{
+"t": "Manchester City y Chelsea igualaron 3 a 3 en un partidazo, con Dibu Martínez como protagonista con grandes atajadas y un blooper",
+"u": "https://es-us.noticias.yahoo.com/deportes/manchester-city-chelsea-igualaron-3-194920309.html",
+"s": "Yahoo"
+}
+],
+"n": 5000
+},
+{
+"t": "como vs",
+"trafico": "500+",
+"fecha": "2026-12-12T20:50+01:00",
+"noticias": [
+{
+"t": "Como vs. Bologna: Where to Watch, TV Channel and Time (Dec. 12)",
+"u": "https://www.fubo.tv/news/soccer/serie-a/como-vs-bologna-where-to-watch-december-12-2026/",
+"s": "Fubo"
+},
+{
+"t": "Serie A official line-ups: Como vs. Bologna",
+"u": "https://sports.yahoo.com/soccer/articles/serie-official-line-ups-como-185000321.html",
+"s": "Yahoo Sports"
+},
+{
+"t": "Como vs Bologna Serie A: How to watch and live stream for FREE and without cable",
+"u": "https://www.goal.com/en-us/news/watch-live-stream-como-bologna-free/blt2fdfb2148f6c807f",
+"s": "Goal.com"
+}
+],
+"n": 500
+}
+]
+},
+"GB": {
+"geo": "GB",
+"url": "https://trends.google.com/trending/rss?geo=GB",
+"ok": true,
+"items": [
+{
+"t": "como fc",
+"trafico": "200+",
+"fecha": "2026-12-12T21:10+01:00",
+"noticias": [
+{
+"t": "Como vs Bologna: Italian Serie A stats & head-to-head",
+"u": "https://www.bbc.com/sport/football/live/cqdr1m78mk43t",
+"s": "BBC"
+},
+{
+"t": "Serie A: Como vs Bologna LIVE at 0-0",
+"u": "https://www.goal.com/en/news/serie-a-como-vs-bologna-live-at-0-0/blt8242339458173798",
+"s": "Goal.com"
+},
+{
+"t": "Licensable picture: Serie A - Como v Bologna",
+"u": "https://www.reutersconnect.com/item/serie-a-como-v-bologna/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0MxSUJZT0E",
+"s": "Reuters Connect"
+}
+],
+"n": 200
+},
+{
+"t": "bristol bears",
+"trafico": "200+",
+"fecha": "2026-12-12T21:10+01:00",
+"noticias": [
+{
+"t": "Premiership Women's Rugby: Trailfinders go top of PWR table with 48-33 win over Bristol Bears",
+"u": "https://www.bbc.co.uk/sport/rugby-union/articles/c3x29020n7jko",
+"s": "BBC"
+},
+{
+"t": "2026/27 JAECOO PWR Round 3: All the team news ahead of a star-studded weekend",
+"u": "https://www.rugbypass.com/news/2026-27-jaecoo-pwr-round-3-all-the-team-news-ahead-of-a-star-studded-weekend/",
+"s": "Rugbypass.com"
+},
+{
+"t": "Highlights: Trailfinders 48-33 Bristol Bears",
+"u": "https://www.bristolbearsrugby.com/bristol-bears-women/highlights-trailfinders-48-33-bristol-bears/",
+"s": "Bristol Bears Rugby"
+}
+],
+"n": 200
+},
+{
+"t": "nice vs lens",
+"trafico": "100+",
+"fecha": "2026-12-12T21:10+01:00",
+"noticias": [
+{
+"t": "Nice – Lens : les supporters lensois lésés envoient la note à la préfecture de Nice",
+"u": "https://www.lavoixdunord.fr/1763326/article/2026-12-12/nice-lens-les-supporters-lensois-leses-envoient-la-note-la-prefecture-de-nice",
+"s": "La Voix du Nord"
+},
+{
+"t": "Diffusion Lorient vs Lille : heure, chaîne TV et meilleures offres streaming pour voir le match en direct",
+"u": "https://twaslnews1.twaslnews.com/9417926/",
+"s": "شبكة تواصل الإخبارية"
+},
+{
+"t": "OGC Nice - Olivier Pantaloni privé de quatre joueurs dans son groupe pour la réception du RC Lens",
+"u": "https://madeinlensois.ouest-france.fr/infos/article-ogc-nice-olivier-pantaloni-prive-de-quatre-joueurs-dans-son-groupe-pour-la-reception-du-rc-lens-548907.html",
+"s": "madeinlensois.ouest-france.fr"
+}
+],
+"n": 100
+},
+{
+"t": "karim adeyemi",
+"trafico": "100+",
+"fecha": "2026-12-12T21:10+01:00",
+"noticias": [
+{
+"t": "Man City attacking stats have dropped off and cost them in recent Premier League and Champions League run",
+"u": "https://www.skysports.com/football/news/13621820/man-city-attacking-stats-have-dropped-off-and-cost-them-in-recent-premier-league-and-champions-league-run",
+"s": "Sky Sports"
+},
+{
+"t": "Raphinha sinks Manchester City after Haaland makes impression at Barcelona",
+"u": "https://www.theguardian.com/football/2026/dec/08/barcelona-manchester-city-champions-league-match-report",
+"s": "The Guardian"
+},
+{
+"t": "Maresca: We are close to the best but we need to be more clinical",
+"u": "https://www.mancity.com/citytv/mens/enzo-maresca-barcelona-champions-league-interview-63932354",
+"s": "Manchester City FC"
+}
+],
+"n": 100
+},
+{
+"t": "matt weston",
+"trafico": "200+",
+"fecha": "2026-12-12T21:00+01:00",
+"noticias": [
+{
+"t": "Vote for your Sports Personality Team of the Year",
+"u": "https://www.bbc.co.uk/sport/articles/ckge3x8yzd27o",
+"s": "BBC"
+},
+{
+"t": "Men's team nominated for BBC award",
+"u": "https://www.arsenal.com/news/mens-team-nominated-for-sports-personality-of-the-year-atjF78C6TPkq",
+"s": "Arsenal.com"
+},
+{
+"t": "Harry Kane favourite to win BBC Sports Personality of the Year as shortlist revealed",
+"u": "https://www.theguardian.com/football/2026/dec/07/harry-kane-favourite-to-win-bbc-sports-personality-of-the-year-as-shortlist-revealed",
+"s": "The Guardian"
+}
+],
+"n": 200
+},
+{
+"t": "junaid bostan",
+"trafico": "500+",
+"fecha": "2026-12-12T21:00+01:00",
+"noticias": [
+{
+"t": "Ishmael Davis vs Junaid Bostan: Ring walk & fight times, how to watch, venue, full undercard & tale of the tape",
+"u": "https://news.bet365.com/en-gb/article/ishmael-davis-vs-junaid-bostan-all-you-need-to-know/2026120812511230979",
+"s": "news.bet365.com"
+},
+{
+"t": "Warmth turns to frost as Leeds and Rotherham boxers prepare for Monaco",
+"u": "https://www.yorkshirepost.co.uk/sport/ishmael-davis-v-junaid-bostan-leeds-rotherham-boxers-monte-carlo-9496157",
+"s": "Yorkshire Post"
+},
+{
+"t": "Ishmael Davis & Junaid Bostan Continued Their Fiery Beef Into The Face Off",
+"u": "https://www.boxingnews24.com/boxing-shorts/watch/6zkmz2kjr1s/",
+"s": "Boxing News 24"
+}
+],
+"n": 500
+},
+{
+"t": "gil vicente vs sporting",
+"trafico": "500+",
+"fecha": "2026-12-12T20:50+01:00",
+"noticias": [
+{
+"t": "Surpresas de Paulo Fonseca: o onze do Sporting para a visita ao Gil",
+"u": "https://www.abola.pt/noticias/surpresas-de-paulo-fonseca-o-onze-do-sporting-para-a-visita-ao-gil-2026121216373451268",
+"s": "A Bola"
+},
+{
+"t": "Ouça o relato do Gil Vicente-Sporting na CM Rádio",
+"u": "https://www.record.pt/multimedia/videos/amp/ouca-o-relato-do-gil-vicente-sporting-na-cm-radio",
+"s": "Record"
+},
+{
+"t": "Em direto: Farioli antevê receção ao Estrela da Amadora",
+"u": "https://www.sporttv.pt/noticias/909122/em-direto-farioli-anteve-rececao-ao-estrela-da-amadora",
+"s": "Sport TV"
+}
+],
+"n": 500
+},
+{
+"t": "alavés vs real madrid",
+"trafico": "200+",
+"fecha": "2026-12-12T20:50+01:00",
+"noticias": [
+{
+"t": "Real Madrid Femenino ante el Alavés: 4 claves esenciales",
+"u": "https://madridistahoy.com/2026/12/12/previa-alaves-real-madrid-femenino/",
+"s": "madridistahoy.com"
+},
+{
+"t": "Bruun en racha para cerrar la liga en 2026",
+"u": "https://as.com/futbol/femenino/bruun-en-racha-para-cerrar-la-liga-en-2026-f202612-n/",
+"s": "Diario AS"
+},
+{
+"t": "Esteban: “El equipo ha crecido desde el inicio, estamos haciendo bien las cosas”",
+"u": "https://www.noticiasdealava.eus/alaves/2026/12/11/andrea-esteban-equipo-crecido-inicio-gloriosas-real-madrid-previa-mendizorroza-liga-f-11847472.html",
+"s": "Diario de Noticias de Álava"
+}
+],
+"n": 200
+},
+{
+"t": "kai cenat",
+"trafico": "200+",
+"fecha": "2026-12-12T20:50+01:00",
+"noticias": [
+{
+"t": "Kai Cenat Honors Chadwick Boseman During Marvel Marathon",
+"u": "https://demokratis.co.id/en/kai-cenat-chadwick-boseman-tribute",
+"s": "Demokratis.co.id"
+},
+{
+"t": "Kai Cenat Gets Emotional Remembering Chadwick Boseman During Black Panther: Wakanda Forever Tribute",
+"u": "https://sports.ndtv.com/us/us-streamers/kai-cenat-gets-emotional-remembering-chadwick-boseman-during-black-panther-wakanda-forever-tribute-12454179",
+"s": "NDTV Sports"
+},
+{
+"t": "Kai Cenat gets emotional over Chadwick Boseman’s ‘untapped potential’ during Black Panther: Wakanda Forev",
+"u": "https://timesofindia.indiatimes.com/sports/international-sports/kai-cenat-gets-emotional-over-chadwick-bosemans-untapped-potential-during-black-panther-wakanda-forever-marathon/articleshow/136688944.cms",
+"s": "The Times of India"
+}
+],
+"n": 200
+},
+{
+"t": "katya jones",
+"trafico": "2000+",
+"fecha": "2026-12-12T20:40+01:00",
+"noticias": [
+{
+"t": "Strictly Come Dancing's Neil Jones to leave show after 11 series",
+"u": "https://www.bbc.co.uk/news/articles/c69vw2ek217do",
+"s": "BBC"
+},
+{
+"t": "Neil Jones quits Strictly Come Dancing after 11 years",
+"u": "https://www.telegraph.co.uk/news/2026/12/10/strictly-dancer-quits-after-11-years/",
+"s": "The Telegraph"
+},
+{
+"t": "Neil Jones is leaving Strictly Come Dancing after 11 Years",
+"u": "https://entertainment-focus.com/2026/12/10/neil-jones-announces-departure-from-strictly-come-dancing-after-11-years/",
+"s": "Entertainment Focus"
+}
+],
+"n": 2000
+}
+]
+},
+"FR": {
+"geo": "FR",
+"url": "https://trends.google.com/trending/rss?geo=FR",
+"ok": true,
+"items": [
+{
+"t": "loto 12 decembre 2026",
+"trafico": "2000+",
+"fecha": "2026-12-12T21:10+01:00",
+"noticias": [
+{
+"t": "Résultat LOTO® : Tirage du samedi 12 décembre 2026",
+"u": "https://www.fdj.fr/jeux-de-tirage/loto/resultats/samedi-12-decembre-2026",
+"s": "FDJ"
+},
+{
+"t": "Résultats Loto FDJ : quels sont les numéros gagnants de ce samedi 12 décembre ?",
+"u": "https://www.20minutes.fr/guide-achat/bon-plan-fdj/4269608-20261212-resultats-loto-fdj-numeros-gagnants-samedi-12-decembre",
+"s": "20 Minutes"
+},
+{
+"t": "Loto - 2026 - Episode 148 - Loto",
+"u": "https://www.tf1.fr/tf1/loto/videos/resultat-loto-tirage-du-12-decembre-2026_rp-20261127-0385.html",
+"s": "TF1+"
+}
+],
+"n": 2000
+},
+{
+"t": "marine lorphelin",
+"trafico": "200+",
+"fecha": "2026-12-12T21:10+01:00",
+"noticias": [
+{
+"t": "Marine Lorphelin, Camille Cerf, Élodie Gossuin… : ces Miss France qui ont réussi leur reconversion",
+"u": "https://www.lepoint.fr/people/marine-lorphelin-camille-cerf-amandine-petit-ces-anciennes-miss-que-la-france-qui-ont-reussi-leur-LZMOYRJS4JE5LMXLHQXU7JFZFM/",
+"s": "Le Point"
+},
+{
+"t": "Élodie Gossuin, juste avant de devenir Miss France, elle s'orientait vers un métier qui ne lui correspondait pas du tout",
+"u": "https://fr.news.yahoo.com/sport/%C3%A9lodie-gossuin-juste-avant-devenir-081600486.html",
+"s": "Yahoo Actualités"
+},
+{
+"t": "Elodie Gossuin : Le métier qu'elle avait prévu d'exercer avant Miss France ne lui correspondait pas du tout",
+"u": "https://www.purepeople.com/diapo/elodie-gossuin-juste-avant-de-devenir-miss-france-elle-sorientait-vers-un-metier-qui-ne-lui-correspondait-pas-du-tout_a556892/1",
+"s": "Purepeople"
+}
+],
+"n": 200
+},
+{
+"t": "melrand",
+"trafico": "200+",
+"fecha": "2026-12-12T21:10+01:00",
+"noticias": [
+{
+"t": "Morbihan : une voiture percute un talus et se retrouve sur le toit, ses deux occupants hospitalisés",
+"u": "https://actu.fr/bretagne/melrand_56128/morbihan-une-voiture-percute-un-talus-et-se-retrouve-sur-le-toit-ses-deux-occupants-hospitalises_65172569.html",
+"s": "Actu.fr"
+},
+{
+"t": "À Melrand, une voiture termine sur le toit, le conducteur dépisté positif à l’alcool",
+"u": "https://www.letelegramme.fr/morbihan/melrand-56310/a-melrand-une-voiture-termine-sur-le-toit-le-conducteur-depiste-positif-a-lalcool-7178016.php",
+"s": "Le Télégramme"
+},
+{
+"t": "À Melrand, une voiture se retourne après avoir percuté un talus : deux personnes transportées à l’hôpital",
+"u": "https://vannes.maville.com/actu/actudet_-a-melrand-une-voiture-se-retourne-apres-avoir-percute-un-talus-deux-personnes-transportees-a-l-hopital_dep-7610203_actu.Htm",
+"s": "maville.com"
+}
+],
+"n": 200
+},
+{
+"t": "sophie thalmann",
+"trafico": "200+",
+"fecha": "2026-12-12T21:10+01:00",
+"noticias": [
+{
+"t": "« Pour prendre votre place Jean-Pierre » : retour en images sur l'élection mémorable de Sophie Thalmann, Miss France 1998",
+"u": "https://www.parismatch.com/pour-prendre-votre-place-jean-pierre-retour-en-images-sur-lelection-memorable-sophie-thalmann-miss-france-1998-77Nalb7VXZKmrZNkAA57tt",
+"s": "Paris Match"
+},
+{
+"t": "Sophie Thalmann : « Dans une autre vie, je devais être cow-girl »",
+"u": "https://www.lepoint.fr/culture/sophie-thalmann-dans-une-autre-vie-je-devais-etre-cow-girl-2N32OOIQZFBJTHHMAVH7Q5BXAQ/",
+"s": "Le Point"
+},
+{
+"t": "« Pour prendre votre place Jean-Pierre » : retour en images sur l'élection mémorable de Sophie Thalmann, Miss France 1998",
+"u": "https://fr.news.yahoo.com/prendre-place-jean-pierre-retour-130012171.html",
+"s": "Yahoo Actualités"
+}
+],
+"n": 200
+},
+{
+"t": "laury thilleman",
+"trafico": "100+",
+"fecha": "2026-12-12T21:10+01:00",
+"noticias": [
+{
+"t": "Laury Thilleman amoureuse, Iris Mittenaere avec Antoine Dupont, Amandine Petit mariée… Quelles Miss France sont en couple ?",
+"u": "https://tvmag.lefigaro.fr/programme-tv/miss-france/laury-thilleman-amoureuse-iris-mittenaere-avec-antoine-dupont-amandine-petit-mariee-quelles-miss-france-sont-en-couple-20261211",
+"s": "TV Magazine"
+},
+{
+"t": "Miss France 2027 : Iris Mittenaere, Laury Thilleman, Amandine Petit... en couple, mariée ou célibataire, quel est le statut marital des reines de beauté",
+"u": "https://www.ladepeche.fr/2026/12/11/miss-france-2027-iris-mittenaere-laury-thilleman-amandine-petit-en-couple-mariee-ou-celibataire-quel-est-le-statut-marital-des-reines-de-beaute-13698261.php",
+"s": "ladepeche.fr"
+}
+],
+"n": 100
+},
+{
+"t": "jacob elordi",
+"trafico": "200+",
+"fecha": "2026-12-12T21:00+01:00",
+"noticias": [
+{
+"t": "The 2027 Met Gala Co-Chairs—and the Dress Code—Have Been Announced",
+"u": "https://www.vogue.com/article/2027-met-gala-co-chairs-announcement",
+"s": "Vogue"
+},
+{
+"t": "Margot Robbie and Jacob Elordi set to reunite at the 2027 Met Gala as ‘simply extraordinary’ dress code is unveiled",
+"u": "https://www.reutersconnect.com/item/margot-robbie-and-jacob-elordi-set-to-reunite-at-the-2027-met-gala-as-simply-extraordinary-dress-code-is-unveiled/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XU0hCQzEyMTU5NTU",
+"s": "Reuters Connect"
+},
+{
+"t": "“Meant A Lot”: Magic Johnson Reveals Unexpected NBA Star Who Reached Out After Receiving Prestigious Honor",
+"u": "https://twaslnews1.twaslnews.com/9310399/",
+"s": "شبكة تواصل الإخبارية"
+}
+],
+"n": 200
+},
+{
+"t": "fils de ginette kolinka",
+"trafico": "2000+",
+"fecha": "2026-12-12T20:50+01:00",
+"noticias": [
+{
+"t": "L’hommage national à Ginette Kolinka aura lieu jeudi matin",
+"u": "https://www.lemonde.fr/politique/article/2026/12/12/l-hommage-national-a-ginette-kolinka-aura-lieu-jeudi-matin_6820672_823449.html",
+"s": "Le Monde.fr"
+},
+{
+"t": "Mort de Ginette Kolinka : Emmanuel Macron présidera jeudi 17 décembre un hommage national aux Invalides",
+"u": "https://www.humanite.fr/histoire/auschwitz/mort-de-ginette-kolinka-emmanuel-macron-presidera-jeudi-17-decembre-un-hommage-national-aux-invalides",
+"s": "L'Humanité"
+},
+{
+"t": "Mort de Ginette Kolinka, la « passeuse de mémoire » rescapée d’Auschwitz-Birkenau",
+"u": "https://www.lepoint.fr/societe/mort-de-ginette-kolinka-la-passeuse-de-memoire-rescapee-dauschwitz-birkenau-35V7ELTV25CTJH4BA7FPNDXLCM/",
+"s": "Le Point"
+}
+],
+"n": 2000
+},
+{
+"t": "gil vicente – sporting",
+"trafico": "1000+",
+"fecha": "2026-12-12T20:50+01:00",
+"noticias": [
+{
+"t": "Surpresas de Paulo Fonseca: o onze do Sporting para a visita ao Gil",
+"u": "https://www.abola.pt/noticias/surpresas-de-paulo-fonseca-o-onze-do-sporting-para-a-visita-ao-gil-2026121216373451268",
+"s": "A Bola"
+},
+{
+"t": "Ouça o relato do Gil Vicente-Sporting na CM Rádio",
+"u": "https://www.record.pt/multimedia/videos/amp/ouca-o-relato-do-gil-vicente-sporting-na-cm-radio",
+"s": "Record"
+},
+{
+"t": "Em direto: Farioli antevê receção ao Estrela da Amadora",
+"u": "https://www.sporttv.pt/noticias/909122/em-direto-farioli-anteve-rececao-ao-estrela-da-amadora",
+"s": "Sport TV"
+}
+],
+"n": 1000
+},
+{
+"t": "les rencontres du papotin",
+"trafico": "200+",
+"fecha": "2026-12-12T20:50+01:00",
+"noticias": [
+{
+"t": "Le Grand Entretien du jeudi 10 décembre 2026 : Dominique de Villepin",
+"u": "https://www.tf1.fr/lci/le-grand-entretien/videos/le-grand-entretien-du-jeudi-10-decembre-2026-dominique-de-villepin_rp-20261210-1267.html",
+"s": "TF1+"
+},
+{
+"t": "The New Guard sur Amazon Prime Vidéo : résumé de l'épisode",
+"u": "https://programmetv.ouest-france.fr/documentaire/documentaire-sport/the-new-guard-c458025518/",
+"s": "Programme TV Ouest-France"
+},
+{
+"t": "Présidentielle 2027 : Dominique de Villepin souhaite bâtir une « coalition » s’il est élu à l’Élysée",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-dominique-de-villepin-souhaite-batir-une-coalition-sil-est-elu-a-lelysee-11-12-2026-7D6LQFEZ3ZGMZK7ZG4WFAJ7H6U.php",
+"s": "Le Parisien"
+}
+],
+"n": 200
+},
+{
+"t": "erling haaland",
+"trafico": "200+",
+"fecha": "2026-12-12T20:50+01:00",
+"noticias": [
+{
+"t": "Video: Haaland makes history against Chelsea with a record in 147 games",
+"u": "https://www.goal.com/en-in/news/video-haaland-makes-history-against-chelsea-with-a-record-in-147-games/bltc70fb904a42d3440",
+"s": "Goal.com"
+},
+{
+"t": "No one like him; Haaland continues hot-streak with goal vs Chelsea 🤖",
+"u": "https://onefootball.com/en/news/no-one-like-him-haaland-continues-hot-streak-with-goal-vs-chelsea-43949937",
+"s": "OneFootball"
+},
+{
+"t": "Video: Haaland makes history against Chelsea with a record in 147 games",
+"u": "https://twaslnews1.twaslnews.com/9415908/",
+"s": "شبكة تواصل الإخبارية"
+}
+],
+"n": 200
+}
+]
+},
+"DE": {
+"geo": "DE",
+"url": "https://trends.google.com/trending/rss?geo=DE",
+"ok": true,
+"items": [
+{
+"t": "christoph daum",
+"trafico": "200+",
+"fecha": "2026-12-12T21:00+01:00",
+"noticias": [
+{
+"t": "Besondere Geste für verstorbenen Christoph Daum",
+"u": "https://www.sport1.de/news/fussball/europa-league/2026/12/besondere-geste-fuer-verstorbenen-christoph-daum",
+"s": "SPORT1"
+},
+{
+"t": "Besondere Aktion für verstorbenen Christoph Daum",
+"u": "https://www.t-online.de/sport/fussball/europa-league/id_101572184/europa-league-leverkusen-und-besiktas-erinnern-an-christoph-daum.html",
+"s": "T-Online"
+}
+],
+"n": 200
+},
+{
+"t": "mike krüger",
+"trafico": "5000+",
+"fecha": "2026-12-12T20:50+01:00",
+"noticias": [
+{
+"t": "Mike Krüger – Ein Porträt",
+"u": "https://www.ndr.de/fernsehen/mike-krueger-ein-portraet,sendung-5139544.html",
+"s": "NDR.de"
+},
+{
+"t": "Schleswig-Holstein Magazin - Mike Krüger: Vom Betonbauer zum Comedy-Star - hier anschauen",
+"u": "https://www.ardmediathek.de/video/schleswig-holstein-magazin/mike-krueger-vom-betonbauer-zum-comedy-star/ndr/Y3JpZDovL25kci5kZS81ZWRmZjdmMi03NDRjLTRjMTQtYTMwYS1jZjg1YTkzMTYzYzY",
+"s": "ARD Mediathek"
+},
+{
+"t": "NDR Talk Show heute: Die Gäste am 11. Dezember 2026",
+"u": "https://www.swp.de/unterhaltung/tv/ndr-talk-show-heute-die-gaeste-am-11-dezember-2026-79841218.html",
+"s": "swp.de"
+}
+],
+"n": 5000
+},
+{
+"t": "weather tomorrow",
+"trafico": "5000+",
+"fecha": "2026-12-12T20:50+01:00",
+"noticias": [
+{
+"t": "More rain threatens NFL Week 14 games as Super El Niño fuels wettest football season since 1999",
+"u": "https://www.foxweather.com/lifestyle/stormiest-nfl-season-last-27-years-2026-super-el-nino",
+"s": "FOX Weather"
+},
+{
+"t": "Frozen football fields increase injuries in cold weather",
+"u": "https://weather.com/2026/12/06/sports-recreation/video/frozen-football-fields-injuries",
+"s": "The Weather Channel"
+},
+{
+"t": "Watch Fox Weather analyzes weather risks for NFL Week 14 matchups - Fox Weather First",
+"u": "https://www.fox.com/watch/clip/fmc-u5klia9y510gpezv/fox-weather-analyzes-weather-risks-for-nfl-week-14-matchups",
+"s": "FOX One"
+}
+],
+"n": 5000
+},
+{
+"t": "karl lauterbach",
+"trafico": "1000+",
+"fecha": "2026-12-12T20:50+01:00",
+"noticias": [
+{
+"t": "SPD: Spitze des NRW-Landesverbands will Hubertus Heil als Parteichef verhindern",
+"u": "https://www.spiegel.de/politik/deutschland/spd-spitze-des-nrw-landesverbands-will-hubertus-heil-als-parteichef-verhindern-a-82bcaaee-6a3a-48ae-a33f-1cd638c36e01",
+"s": "Spiegel"
+},
+{
+"t": "SPD: Mehrere OBs wollen Burkhard Jung als SPD-Co-Vorsitzenden",
+"u": "https://www.stern.de/politik/deutschland/spd--mehrere-obs-wollen-burkhard-jung-als-spd-co-vorsitzenden-38690876.html",
+"s": "STERN.de"
+},
+{
+"t": "Manuela Schwesig: SPD-Präsidium nominiert Manuela Schwesig einstimmig für Parteivorsitz",
+"u": "https://www.zeit.de/politik/deutschland/2026-12/manuela-schwesig-spd-parteivorsitz-kandidatur-gxe",
+"s": "DIE ZEIT"
+}
+],
+"n": 1000
+},
+{
+"t": "croozer",
+"trafico": "200+",
+"fecha": "2026-12-12T20:50+01:00",
+"noticias": [
+{
+"t": "Fahrrad-Marke ist insolvent: Bekannte Anhänger-Hersteller meldet Insolvenz an",
+"u": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101574102/croozer-insolvent-hersteller-von-fahrradanhaengern-ist-zahlungsunfaehig.html",
+"s": "T-Online"
+},
+{
+"t": "Anhängerspezialist Croozer stellt Antrag auf ein Insolvenzverfahren",
+"u": "https://www.velobiz.de/news/anhaengerspezialist-croozer-stellt-antrag-auf-ein-insolvenzverfahren-veloQXJ0aWNsZS8zNTg5Mgbiz",
+"s": "velobiz.de"
+},
+{
+"t": "Croozer stellt Insolvenzantrag – Geschäftsbetrieb soll weiterlaufen",
+"u": "https://pedelec-elektro-fahrrad.de/news/croozer-stellt-insolvenzantrag-geschaeftsbetrieb-soll-weiterlaufen/673144/",
+"s": "Pedelecs und E-Bikes"
+}
+],
+"n": 200
+},
+{
+"t": "dominik klein",
+"trafico": "200+",
+"fecha": "2026-12-12T20:50+01:00",
+"noticias": [
+{
+"t": "\"Ich war als Junge sogar Bezirksmeister - weil der Nachbarsjunge krank war\"",
+"u": "https://ran.joyn.de/sports/handball/em-frauen/ex-weltmeister-dominik-klein-vor-der-promi-tischtennis-wm-ich-war-als-junge-sogar-bezirksmeister-weil-der-nachbarsjunge-krank-war-230857",
+"s": "Joyn"
+},
+{
+"t": "Seitenwechsel: „Handballherz“ im Check",
+"u": "https://www.handball.net/news/11294/seitenwechsel-%E2%80%9Ehandballherz-im-check",
+"s": "Handball.net"
+},
+{
+"t": "Abendschau - Zu Gast im Studio: Dominik Klein - hier anschauen",
+"u": "https://www.ardmediathek.de/video/abendschau/zu-gast-im-studio-dominik-klein/br/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAyNVdPMDE3NzEwQTAvc2VjdGlvbi9lMjJiMWY4My1hNmE2LTQwM2EtOTJhZS04NjVkZDllMjZkMTE",
+"s": "ARD Mediathek"
+}
+],
+"n": 200
+},
+{
+"t": "palmeiras",
+"trafico": "200+",
+"fecha": "2026-12-12T20:50+01:00",
+"noticias": [
+{
+"t": "Torcedores rivais zoam o Palmeiras por eliminação no Intercontinental; veja os memes",
+"u": "https://ge.globo.com/sp/futebol/noticia/2026/12/12/torcedores-rivais-zoam-o-palmeiras-por-eliminacao-no-intercontinental-veja-os-memes.ghtml",
+"s": "ge"
+},
+{
+"t": "Palmeiras-Mamelodi Sundowns: Abel Ferreira e Miguel Cardoso em busca da final",
+"u": "https://www.abola.pt/futebol/jogo/palmeiras-mamelodi-sundowns-12380006/liveblog",
+"s": "A Bola"
+},
+{
+"t": "Após 74 jogos, Palmeiras despede-se com derrota frente ao Mamelodi Sundowns | DAZN News Portugal",
+"u": "https://www.dazn.com/pt-PT/news/futebol/palmeiras-de-abel-ferreira-termina-epoca-ao-74%C2%BA-jogo-apos-derrota-com-o-mamelodi-sundowns-de-miguel-cardoso/1bi8lhqr3djf513q4i0vlg4e90",
+"s": "DAZN"
+}
+],
+"n": 200
+},
+{
+"t": "thomalla simone",
+"trafico": "200+",
+"fecha": "2026-12-12T20:50+01:00",
+"noticias": [
+{
+"t": "Nach dem \"Sonnenhof\"-Finale: Für \"Landarztpraxis\"-Star geht es bei \"Frühling\" dramatisch weiter",
+"u": "https://www.tvspielfilm.de/news/tv/nach-dem-sonnenhof-finale-fuer-landarztpraxis-star-geht-es-bei-fruehling-dramatisch-weiter,13541215,ApplicationArticle.html",
+"s": "TV Spielfilm"
+},
+{
+"t": "Simone Thomallas Rückkehr als Katja Baumann: Diese \"Frühling\"-Geheimnisse klärt das ZDF nun endlich!",
+"u": "https://www.joyn.de/bts/serien/fruehling/so-geht-es-in-staffel16-weiter-230264",
+"s": "Joyn"
+},
+{
+"t": "Frühling: Weihnachtsgrüße aus dem Himmel im TV - Sendung",
+"u": "https://www.tvspielfilm.de/tv-programm/sendung/fruehling-weihnachtsgruesse-aus-dem-himmel,6b046758328b063a1f6982cd.html",
+"s": "TV Spielfilm"
+}
+],
+"n": 200
+},
+{
+"t": "stirb langsam",
+"trafico": "100+",
+"fecha": "2026-12-12T20:50+01:00",
+"noticias": [
+{
+"t": "Trauer um Al Leong: Er starb öfter als jeder andere: Berühmter Hollywood-Bösewicht tot",
+"u": "https://www.express.de/promi-und-show/stirb-langsam-lethal-weapon-co-beruehmter-boesewicht-al-leong-tot-1438809",
+"s": "Express"
+},
+{
+"t": "Al Leong, Schauspieler und Handlanger in „Die Hard“ und „Lethal Weapon“, mit 74 Jahren gestorben",
+"u": "https://www.rollingstone.de/al-leong-schauspieler-die-hard-lethal-weapon-gestorben-3227511/",
+"s": "Rolling Stone"
+},
+{
+"t": "Nach Schlaganfall: Kult-Bösewicht Al Leong stirbt mit 74",
+"u": "https://www.promiflash.de/news/2026/12/12/nach-schlaganfall-kult-boesewicht-al-leong-stirbt-mit-74.html",
+"s": "Promiflash"
+}
+],
+"n": 100
+},
+{
+"t": "málaga cf vs fc barcelona standings",
+"trafico": "2000+",
+"fecha": "2026-12-12T20:40+01:00",
+"noticias": [
+{
+"t": "Barcelona put six past struggling Malaga in La Liga",
+"u": "https://www.bbc.com/sport/football/live/cwy7r1zl11l6t",
+"s": "BBC"
+},
+{
+"t": "Licensable picture: Malaga CF v FC Barcelona - LaLiga EA Sports 2026/27",
+"u": "https://www.reutersconnect.com/item/malaga-cf-v-fc-barcelona-laliga-ea-sports-202627/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMU5VUlBITzAwMENCSzBTVg",
+"s": "Reuters Connect"
+},
+{
+"t": "Fermín López scores twice at La Rosaleda before halftime",
+"u": "https://www.tufutbolero.com/en/news/fermin-lopez-scores-twice-at-la-rosaleda-before-halftime-060cc3",
+"s": "Tu Futbolero"
+}
+],
+"n": 2000
+}
+]
+},
+"IT": {
+"geo": "IT",
+"url": "https://trends.google.com/trending/rss?geo=IT",
+"ok": true,
+"items": [
+{
+"t": "gil vicente - sporting",
+"trafico": "200+",
+"fecha": "2026-12-12T21:00+01:00",
+"noticias": [
+{
+"t": "Gil Vicente x Sporting CP: data, hora, onzes prováveis, antevisão e favorito no jogo da Liga Portuguesa",
+"u": "https://www.dazn.com/pt-PT/news/futebol/gil-vicente-x-sporting-data-hora-onzes-provaveis-antevisao-e-favorito-no-jogo-da-liga-portuguesa/bodgsc9c2b5t1sitd6yfe3dvg",
+"s": "DAZN"
+},
+{
+"t": "Em direto/ Gil Vicente-Sporting. Leão quer aproximar-se dos rivais na difícil deslocação a Barcelos",
+"u": "https://observador.pt/liveblogs/gil-vicente-sporting-leao-quer-aproximar-se-dos-rivais-na-dificil-deslocacao-a-barcelos/",
+"s": "Observador"
+},
+{
+"t": "O onze de Paulo Fonseca para o encontro com o Gil Vicente",
+"u": "https://www.jn.pt/desporto/artigo/o-onze-de-paulo-fonseca-para-o-encontro-com-o-gil-vicente/18158267",
+"s": "Jornal de Notícias"
+}
+],
+"n": 200
+},
+{
+"t": "classement málaga cf – fc barcelone",
+"trafico": "200+",
+"fecha": "2026-12-12T21:00+01:00",
+"noticias": [
+{
+"t": "Liga : le FC Barcelone désosse la lanterne rouge Malaga",
+"u": "https://www.footmercato.net/a7557292334728437961-liga-le-fc-barcelone-desosse-la-lanterne-rouge-malaga",
+"s": "Foot Mercato"
+},
+{
+"t": "Fermín López double à La Rosaleda avant la pause",
+"u": "https://www.tufutbolero.com/fr/actualites/fermin-lopez-double-a-la-rosaleda-avant-la-pause-060cc3",
+"s": "Tu Futbolero"
+},
+{
+"t": "Espagne : solide leader, le Barça s'impose facilement chez le dernier (6-0)",
+"u": "https://information.tv5monde.com/sport/espagne-solide-leader-le-barca-simpose-facilement-chez-le-dernier-6-0-2848812",
+"s": "tv5monde"
+}
+],
+"n": 200
+},
+{
+"t": "donzelli",
+"trafico": "100+",
+"fecha": "2026-12-12T21:00+01:00",
+"noticias": [
+{
+"t": "Ecco il calendario dei disastri del Governo Meloni🎄",
+"u": "https://www.movimento5stelle.eu/ecco-il-calendario-dei-disastri-del-governo-meloni%F0%9F%8E%84/",
+"s": "Movimento 5 Stelle"
+},
+{
+"t": "Guerra dei calendari ad Atreju: FdI sfotte il campo largo, Conte replica coi “disastri di Meloni”. Scontro con Donzelli",
+"u": "https://www.ilfattoquotidiano.it/2026/12/12/atreju-guerra-calendari-conte-donzelli-notizie/8601025/",
+"s": "Il Fatto Quotidiano"
+},
+{
+"t": "Fischi per Conte ad Atreju, Donzelli si alza per calmare la platea",
+"u": "https://www.ansa.it/sito/notizie/politica/2026/12/12/conte-ad-atreju-da-patrioti-dire-basta-armi-a-kiev-rompere-linerzia-verso_2de9081e-7b82-4ce5-b15a-a17b2116abc3.html",
+"s": "ANSA"
+}
+],
+"n": 100
+},
+{
+"t": "torino football club",
+"trafico": "500+",
+"fecha": "2026-12-12T20:50+01:00",
+"noticias": [
+{
+"t": "Lutto nel mondo del calcio",
+"u": "https://www.torinofc.it/news/12/12/2026/lutto-nel-mondo-del-calcio_46250",
+"s": "TORINO FC 1906"
+},
+{
+"t": "Si è spenta la moglie di Rino Foschi: cordoglio espresso da Cesena e Palermo. Nel giorno della sfida al Manuzzi",
+"u": "https://www.cesenatoday.it/cronaca/morte-moglie-rino-foschi-lutto.html",
+"s": "CesenaToday"
+},
+{
+"t": "Il cordoglio del Cesena FC per la scomparsa di Pia Foschi",
+"u": "https://www.cesenafc.com/teams/prima-squadra/news/il-cordoglio-del-cesena-fc-per-la-scomparsa-di-pia-foschi-2026-12-12",
+"s": "Cesena FC - sito ufficiale"
+}
+],
+"n": 500
+},
+{
+"t": "film tv stasera prima serata",
+"trafico": "1000+",
+"fecha": "2026-12-12T20:50+01:00",
+"noticias": [
+{
+"t": "Stasera in TV: film, programmi e serie di oggi venerdì 12 dicembre",
+"u": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/12/news/stasera_in_tv_film_programmi_serie_di_oggi_venerdi_12_dicembre-425787688/",
+"s": "la Repubblica"
+},
+{
+"t": "Tgcom24: Stasera in Tv sulle reti Mediaset, 12 dicembre Video",
+"u": "https://mediasetinfinity.mediaset.it/video/tgcom24/stasera-in-tv-sulle-reti-mediaset-12-dicembre_FD00000000556997",
+"s": "Mediaset Infinity"
+},
+{
+"t": "I film in onda in TV stasera, sabato 12 dicembre 2026: dal live action de La Bella e la Bestia a The Wolf of Wall Street",
+"u": "https://www.libero.it/magazine/news/film-in-tv-stasera-in-onda-cosa-vedere-sabato-12-dicembre-2026-235402",
+"s": "Libero"
+}
+],
+"n": 1000
+},
+{
+"t": "bologna como",
+"trafico": "200+",
+"fecha": "2026-12-12T20:50+01:00",
+"noticias": [
+{
+"t": "Como vs Bologna: Italian Serie A stats & head-to-head",
+"u": "https://www.bbc.com/sport/football/live/cqdr1m78mk43t",
+"s": "BBC"
+},
+{
+"t": "Serie A: Como vs Bologna LIVE at 0-0",
+"u": "https://www.goal.com/en/news/serie-a-como-vs-bologna-live-at-0-0/blt8242339458173798",
+"s": "Goal.com"
+},
+{
+"t": "Licensable picture: Serie A - Como v Bologna",
+"u": "https://www.reutersconnect.com/item/serie-a-como-v-bologna/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0MxSUJZT0E",
+"s": "Reuters Connect"
+}
+],
+"n": 200
+},
+{
+"t": "palmeiras",
+"trafico": "200+",
+"fecha": "2026-12-12T20:50+01:00",
+"noticias": [
+{
+"t": "Flamengo provoca Palmeiras após eliminação na Copa Intercontinental",
+"u": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/12/flamengo-provoca-palmeiras-apos-eliminacao-na-copa-intercontinental.ghtml",
+"s": "ge"
+},
+{
+"t": "Palmeiras x Mamelodi Sundowns: onde assistir ao vivo e escalações do jogo do Intercontinental",
+"u": "https://www.espn.com.br/futebol/artigo/_/id/17629216/palmeiras-mamelodi-sundowns-onde-assistir-ao-vivo-escalacoes-jogo-intercontinental",
+"s": "ESPN Brasil"
+},
+{
+"t": "Após 74 jogos, Palmeiras despede-se com derrota frente ao Mamelodi Sundowns | DAZN News Portugal",
+"u": "https://www.dazn.com/pt-PT/news/futebol/palmeiras-de-abel-ferreira-termina-epoca-ao-74%C2%BA-jogo-apos-derrota-com-o-mamelodi-sundowns-de-miguel-cardoso/1bi8lhqr3djf513q4i0vlg4e90",
+"s": "DAZN"
+}
+],
+"n": 200
+},
+{
+"t": "erling haaland",
+"trafico": "100+",
+"fecha": "2026-12-12T20:50+01:00",
+"noticias": [
+{
+"t": "Video: Haaland makes history against Chelsea with a record in 147 games",
+"u": "https://www.goal.com/en-in/news/video-haaland-makes-history-against-chelsea-with-a-record-in-147-games/bltc70fb904a42d3440",
+"s": "Goal.com"
+},
+{
+"t": "No one like him; Haaland continues hot-streak with goal vs Chelsea 🤖",
+"u": "https://onefootball.com/en/news/no-one-like-him-haaland-continues-hot-streak-with-goal-vs-chelsea-43949937",
+"s": "OneFootball"
+},
+{
+"t": "Video: Haaland makes history against Chelsea with a record in 147 games",
+"u": "https://twaslnews1.twaslnews.com/9415908/",
+"s": "شبكة تواصل الإخبارية"
+}
+],
+"n": 100
+},
+{
+"t": "luciano violante",
+"trafico": "1000+",
+"fecha": "2026-12-12T20:40+01:00",
+"noticias": [
+{
+"t": "\"L'Elefante\"",
+"u": "https://www.rai.it/ufficiostampa/articoli/2026/12/LElefante-bd7304b0-808e-43ed-ab6d-51c5a28c1d97.html",
+"s": "Rai.it"
+},
+{
+"t": "Sabella: «Cosa dissi a Scarantino? \"Se tu sei un mafioso, io sono un fisico nucleare\"»",
+"u": "https://www.ildubbio.news/news/giustizia/53695/sabella-scarantino-via-damelio-elefante.html",
+"s": "Il Dubbio"
+},
+{
+"t": "Tv, Rai 3: Luciano Violante ospite di Peter Gomez a \"L'Elefante\"",
+"u": "https://www.primanotizia24.it/articoli/tv-rai-3-luciano-violante-ospite-di-peter-gomez-a-l-elefante-566875",
+"s": "https://www.primanotizia24.it/"
+}
+],
+"n": 1000
+},
+{
+"t": "estrazione lotto 12 dicembre 2026",
+"trafico": "2000+",
+"fecha": "2026-12-12T20:40+01:00",
+"noticias": [
+{
+"t": "Lotto e Superenalotto, i numeri fortunati dell'estrazione di oggi 12 dicembre",
+"u": "https://tg24.sky.it/lifestyle/2026/12/12/lotto-superenalotto-ultima-estrazione-12-dicembre",
+"s": "Sky TG24"
+},
+{
+"t": "Estrazioni Lotto, Superenalotto e 10eLotto oggi sabato 12 dicembre 2026: numeri vincenti, quote e montepremi",
+"u": "https://www.ilmessaggero.it/schede/estrazioni_lotto_superenalotto_10elotto_oggi_sabato_12_dicembre_2026_numeri_vincenti_quote_montepremi-9946877.html",
+"s": "Il Messaggero"
+},
+{
+"t": "Colpo di fortuna nel Padovano: due schedine vincenti da quasi 69mila euro",
+"u": "https://www.padovaoggi.it/attualita/albignasego-curtarolo-agimeg-vincite-superenalotto-12-dicembre-2026.html",
+"s": "PadovaOggi"
+}
+],
+"n": 2000
+}
+]
+},
+"PT": {
+"geo": "PT",
+"url": "https://trends.google.com/trending/rss?geo=PT",
+"ok": true,
+"items": [
+{
+"t": "málaga cf vs fc barcelona standings",
+"trafico": "200+",
+"fecha": "2026-12-12T20:50+01:00",
+"noticias": [
+{
+"t": "Barcelona put six past struggling Malaga in La Liga",
+"u": "https://www.bbc.com/sport/football/live/cwy7r1zl11l6t",
+"s": "BBC"
+},
+{
+"t": "Licensable picture: Malaga CF v FC Barcelona - LaLiga EA Sports 2026/27",
+"u": "https://www.reutersconnect.com/item/malaga-cf-v-fc-barcelona-laliga-ea-sports-202627/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMU5VUlBITzAwMENCSzBTVg",
+"s": "Reuters Connect"
+},
+{
+"t": "Fermín López scores twice at La Rosaleda before halftime",
+"u": "https://www.tufutbolero.com/en/news/fermin-lopez-scores-twice-at-la-rosaleda-before-halftime-060cc3",
+"s": "Tu Futbolero"
+}
+],
+"n": 200
+},
+{
+"t": "mundial de clubes",
+"trafico": "100+",
+"fecha": "2026-12-12T20:50+01:00",
+"noticias": [
+{
+"t": "Sporting com 99% de probabilidade de participar no Mundial de Clubes em 2029 e Benfica à espreita",
+"u": "https://www.record.pt/internacional/competicoes-de-clubes/mundial-de-clubes/detalhe/sporting-com-99-de-probabilidade-de-participar-no-mundial-de-clubes-em-2029-e-benfica-a-espreita",
+"s": "Record"
+},
+{
+"t": "Sporting lançado para o Mundial de Clubes: o ranking atualizado",
+"u": "https://www.abola.pt/noticias/sporting-lancado-para-o-mundial-de-clubes-o-ranking-atualizado-2026121016112999170",
+"s": "A Bola"
+},
+{
+"t": "Sporting mais perto do Mundial de Clubes de 2029: conheça as contas",
+"u": "https://maisfutebol.iol.pt/sporting/mundial-de-clubes/sporting-mais-perto-do-mundial-de-clubes-de-2029-conheca-as-contas",
+"s": "Maisfutebol"
+}
+],
+"n": 100
+},
+{
+"t": "gil vicente - sporting",
+"trafico": "10000+",
+"fecha": "2026-12-12T20:30+01:00",
+"noticias": [
+{
+"t": "Surpresas de Paulo Fonseca: o onze do Sporting para a visita ao Gil",
+"u": "https://www.abola.pt/noticias/surpresas-de-paulo-fonseca-o-onze-do-sporting-para-a-visita-ao-gil-2026121216373451268",
+"s": "A Bola"
+},
+{
+"t": "Gil Vicente X Sporting - AO MINUTO",
+"u": "https://maisfutebol.iol.pt/jogo/aominuto/gil-vicente/sporting/13838222",
+"s": "Maisfutebol"
+},
+{
+"t": "Em direto/ Gil Vicente-Sporting. Leão quer aproximar-se dos rivais na difícil deslocação a Barcelos",
+"u": "https://observador.pt/liveblogs/gil-vicente-sporting-leao-quer-aproximar-se-dos-rivais-na-dificil-deslocacao-a-barcelos/",
+"s": "Observador"
+}
+],
+"n": 10000
+},
+{
+"t": "mickael carreira",
+"trafico": "200+",
+"fecha": "2026-12-12T20:20+01:00",
+"noticias": [
+{
+"t": "Arrepiante: Mickael Carreira partilha imagens inéditas de Sara Carreira em bebé e criança. «A dor de a perder nunca vai passar»",
+"u": "https://tvi.iol.pt/novelas/sara-carreira/mickael-carreira/arrepiante-mickael-carreira-partilha-imagens-ineditas-de-sara-carreira-em-bebe-e-crianca-a-dor-de-a-perder-nunca-vai-passar",
+"s": "TVI"
+},
+{
+"t": "Uma amizade inigualável: Fernanda Antunes declara-se a Manuel Luís Goucha e conta como a estrela da TVI a ajuda a honrar Sara Carreira",
+"u": "https://www.tvguia.pt/estrelas/detalhe/uma-amizade-inigualavel-fernanda-antunes-declara-se-a-manuel-luis-goucha-e-conta-como-a-estrela-da-tvi-a-ajuda-a-honrar-sara-carreira",
+"s": "TV Guia.pt"
+},
+{
+"t": "“Faz-me falta…”: As palavras emocionantes sobre a perda de Sara Carreira",
+"u": "https://sapo.pt/artigo/faz-me-falta-as-palavras-emocionantes-sobre-a-perda-de-sara-carreira-6b1bc55f7663c142d72a7579",
+"s": "SAPO"
+}
+],
+"n": 200
+},
+{
+"t": "união desportiva de leiria",
+"trafico": "2000+",
+"fecha": "2026-12-12T20:10+01:00",
+"noticias": [
+{
+"t": "Liga 2: Atube disse não na estreia de Tralhão",
+"u": "https://www.abola.pt/noticias/liga-2-atube-disse-nao-na-estreia-de-tralhao-2026121213122410767",
+"s": "A Bola"
+},
+{
+"t": "União de Leiria empata com Feirense na estreia de Luís Tralhão",
+"u": "https://www.rtp.pt/noticias/futebol-nacional/uniao-de-leiria-empata-com-feirense-na-estreia-de-luis-tralhao_d1785074",
+"s": "RTP"
+},
+{
+"t": "Feirense x UD Leiria - Resumo, Destaques e Crónica do Jogo",
+"u": "https://sapo.pt/artigo/feirense-x-ud-leiria-resumo-destaques-e-cronica-do-jogo-6b1d382d7663c142d743bbea",
+"s": "SAPO"
+}
+],
+"n": 2000
+},
+{
+"t": "pedro nuno santos",
+"trafico": "500+",
+"fecha": "2026-12-12T20:00+01:00",
+"noticias": [
+{
+"t": "Mariana Vieira da Silva critica posição de Pedro Nuno Santos sobre imigração: “Fiquei surpreendida”",
+"u": "https://expresso.pt/podcasts/facto-politico/2026-12-12-mariana-vieira-da-silva-critica-posicao-de-pedro-nuno-santos-sobre-imigracao-fiquei-surpreendida-bc42831c",
+"s": "Expresso"
+},
+{
+"t": "Pedro Nuno Santos volta a agitar o PS e as esquerdas",
+"u": "https://sol.iol.pt/politica/noticias/pedro-nuno-santos-volta-a-agitar-o-ps-e-as-esquerdas/20261212/6b1d19690cf29f111c0f69d4",
+"s": "Jornal SOL"
+},
+{
+"t": "Pedro Nuno Santos: \"Cerca de um milhão de imigrantes em seis anos tem um impacto brutal que não pode ser ignorado. Não dá para assobiar para o lado\"",
+"u": "https://cnnportugal.iol.pt/videos/pedro-nuno-santos-cerca-de-um-milhao-de-imigrantes-em-seis-anos-tem-um-impacto-brutal-que-nao-pode-ser-ignorado-nao-da-para-assobiar-para-o-lado/6b11c37e0cf294b9345ecb1c",
+"s": "CNN Portugal"
+}
+],
+"n": 500
+},
+{
+"t": "casados à primeira vista",
+"trafico": "1000+",
+"fecha": "2026-12-12T20:00+01:00",
+"noticias": [
+{
+"t": "Casados à Primeira Vista-“Estão a namorar”: Os detalhes do romance que ditou o fim entre João e Maria Manuela",
+"u": "https://sapo.pt/artigo/casados-a-primeira-vista-estao-a-namorar-os-detalhes-do-romance-que-ditou-o-fim-entre-joao-e-maria-manuela-6b1d5ec69d23ce4b8aa0bf3f",
+"s": "SAPO"
+},
+{
+"t": "Maria Manuela desfaz-se em lágrimas e António continua de costas voltadas: Descubra quais são os melhores momentos do diário 67 do 'Casados'",
+"u": "https://sic.pt/programas/casados-a-primeira-vista/temporada-7/videos/2026-12-10-maria-manuela-desfaz-se-em-lagrimas-e-antonio-continua-de-costas-voltadas-descubra-quais-sao-os-melhores-momentos-do-diario-67-do-casados-5ab917e9",
+"s": "SIC"
+},
+{
+"t": "João apanhado a falar com a 'amiga especial' e a gozar com os colegas do Casados à Primeira Vista: como a SIC tramou o marido de Maria Manuela",
+"u": "https://www.tvguia.pt/reality-shows/detalhe/joao-apanhado-a-falar-com-a-amiga-especial-e-a-gozar-com-os-colegas-do-casados-a-primeira-vista-como-a-sic-tramou-o-marido-de-maria-manuela",
+"s": "TV Guia.pt"
+}
+],
+"n": 1000
+},
+{
+"t": "wolverhampton wanderers football club",
+"trafico": "500+",
+"fecha": "2026-12-12T19:50+01:00",
+"noticias": [
+{
+"t": "Championship: Wolverhampton Wanderers 1-1 Millwall - Wolves extend unbeaten run to 12 games",
+"u": "https://www.bbc.com/sport/football/live/cx5y1jlnryprt",
+"s": "BBC"
+},
+{
+"t": "Wolves 1-1 Millwall: Wolves second on 42 points after the draw",
+"u": "https://www.tufutbolero.com/en/news/wolves-1-1-millwall-wolves-second-on-42-points-after-the-9d26b1",
+"s": "Tu Futbolero"
+},
+{
+"t": "As it happened: Wolves held by Millwall at Molineux",
+"u": "https://www.birminghamworld.uk/sport/football/wolverhampton-wanderers/as-it-happened-wolves-held-by-millwall-at-molineux-9501937",
+"s": "BirminghamWorld"
+}
+],
+"n": 500
+},
+{
+"t": "al-nassr vs al shabab fc standings",
+"trafico": "200+",
+"fecha": "2026-12-12T19:40+01:00",
+"noticias": [
+{
+"t": "Video: Cristiano Ronaldo scores career goal No. 989 for Al Nassr vs Al Shabab",
+"u": "https://bolavip.com/en/soccer/video-cristiano-ronaldo-scores-career-goal-no-989-for-al-nassr-vs-al-shabab",
+"s": "Bolavip US"
+},
+{
+"t": "🎥 Just 11 to go! CR7 clashes with rival, but wins it for Al-Nassr",
+"u": "https://ca.sports.yahoo.com/news/just-11-cr7-clashes-rival-181700168.html",
+"s": "Yahoo"
+},
+{
+"t": "Cristiano Ronaldo 11 goals from 1,000, but tensions flare with Ali Al-Bulaihi: their history",
+"u": "https://www.goal.com/en-in/news/cristiano-ronaldo-11-goals-from-1-000-but-tensions-flare-with-ali-al-bulaihi-their-history/bltd0e2932cb9ff16ad",
+"s": "Goal.com"
+}
+],
+"n": 200
+},
+{
+"t": "falsificação",
+"trafico": "200+",
+"fecha": "2026-12-12T19:40+01:00",
+"noticias": [
+{
+"t": "Nápoles vai a julgamento por suspeitas de falsificação de contas",
+"u": "https://www.abola.pt/noticias/napoles-vai-a-julgamento-por-suspeitas-de-falsificacao-de-contas-2026121017181347546",
+"s": "A Bola"
+},
+{
+"t": "Napoli vai a tribunal por falsidade contabilística",
+"u": "https://sapo.pt/artigo/napoli-vai-a-tribunal-por-falsidade-contabilistica-6b1be5269d23ce4b8a86a75e",
+"s": "SAPO"
+},
+{
+"t": "Napoli vira réu na Itália em processo sobre contabilidade fraudulenta",
+"u": "https://ansabrasil.com.br/brasil/noticias/esporte/2026/12/10/napoli-vira-reu-na-italia-em-processo-sobre-contabilidade-fraudulenta_b9380ff7-6fc6-49cb-9e95-b52c1d5a93f1.html",
+"s": "ANSA Brasil"
+}
+],
+"n": 200
+}
+]
+},
+"MX": {
+"geo": "MX",
+"url": "https://trends.google.com/trending/rss?geo=MX",
+"ok": true,
+"items": [
+{
+"t": "posiciones de borussia mönchengladbach contra eintracht frankfurt",
+"trafico": "200+",
+"fecha": "2026-12-12T21:10+01:00",
+"noticias": [
+{
+"t": "Borussia M'gladbach vs Eintracht Frankfurt: German Bundesliga stats & head-to-head",
+"u": "https://www.bbc.com/sport/football/live/cm36grl9rjx6t",
+"s": "BBC"
+},
+{
+"t": "Gladbach-Frankfurt, Saturday: Gladbach arrive with four players out",
+"u": "https://www.tufutbolero.com/en/news/gladbach-frankfurt-saturday-gladbach-arrive-with-four-e56b5b",
+"s": "Tu Futbolero"
+},
+{
+"t": "Borussia Mgladbach vs Eintracht Frankfurt: Lineups, Prediction, Odds & Bet Builder Tip",
+"u": "https://www.whoscored.com/articles/W__kEso6pk-Da4-TGW6BvQ/show/cng111-20261212-borussia-mgladbach-vs-eintracht-frankfurt-prediction-1797068978",
+"s": "WhoScored.com"
+}
+],
+"n": 200
+},
+{
+"t": "metacritic gta vi",
+"trafico": "200+",
+"fecha": "2026-12-12T21:10+01:00",
+"noticias": [
+{
+"t": "GTA 6 Is No Longer the Highest-Rated Game of All Time, Despite Winning GOTY and Beating Zelda: Ocarina of Time at The Game Awards 2026",
+"u": "https://www.levelup.com/en/news/gta-6-is-no-longer-the-highest-rated-game-of-all-time-despite-winning-goty-and-beating-zelda-ocarina-of-time-at-the-game-awards-2026/",
+"s": "LevelUp"
+},
+{
+"t": "Grand Theft Auto 6 No Longer Has A 99 On Metacritic And That’s Fine",
+"u": "https://kotaku.com/grand-theft-auto-6-no-longer-has-a-99-on-metacritic-and-thats-fine-2001007945",
+"s": "Kotaku"
+},
+{
+"t": "First mixed GTA 6 review sends Metacritic score further behind Ocarina of Time",
+"u": "https://www.notebookcheck.net/First-mixed-GTA-6-review-sends-Metacritic-score-further-behind-Ocarina-of-Time.1475489.0.html",
+"s": "Notebookcheck"
+}
+],
+"n": 200
+},
+{
+"t": "brest",
+"trafico": "100+",
+"fecha": "2026-12-12T21:10+01:00",
+"noticias": [
+{
+"t": "Stade Brestois. Investissement personnel, choix médicaux : comment Raphaël Le Guen peut-il déjà être de retour après sa fracture du péroné",
+"u": "https://www.ouest-france.fr/sport/football/stade-brestois/stade-brestois-investissement-personnel-choix-medicaux-comment-raphael-le-guen-peut-il-deja-etre-de-retour-apres-sa-fracture-du-perone-2c34b8e8-f60f-11f1-b219-3f5f3696a494",
+"s": "Ouest-France"
+},
+{
+"t": "Brest-Troyes en direct",
+"u": "https://www.sports.fr/football/ligue-1/brest-troyes-en-direct-1070957.html",
+"s": "Sports.fr"
+},
+{
+"t": "Composition Brest - Troyes, Ligue 1 McDonald's, 14ème journée, match du samedi 12 décembre 2026",
+"u": "https://rmcsport.bfmtv.com/football/ligue-1/live/2026/match-brest-troyes-journee-14_FM-260610491528.html",
+"s": "RMC Sport"
+}
+],
+"n": 100
+},
+{
+"t": "army vs navy",
+"trafico": "100+",
+"fecha": "2026-12-12T21:10+01:00",
+"noticias": [
+{
+"t": "Army vs. Navy Game 2026 prediction, pick, odds, spread: Black Knights, Midshipmen meet for 127th time",
+"u": "https://www.cbssports.com/college-football/news/army-navy-game-2026-prediction-picks-odds-spread-where-to-watch-live/",
+"s": "CBS Sports"
+},
+{
+"t": "Where is Army-Navy Game? 2026 rivalry matchup to play out in New Jersey",
+"u": "https://www.usatoday.com/story/sports/ncaaf/2026/12/12/army-navy-game-location-2026-new-jersey-football/93132649007/",
+"s": "USA Today"
+},
+{
+"t": "Army vs Navy LIVE, Black Knights and Midshipmen Score Updates in College Football (0-0)",
+"u": "https://www.vavel.com/en-us/ncaa/college-football/2026/12/12/1283409-army-vs-navy-live-black-knights-and-midshipmen-score-updates-in-college-football.html",
+"s": "VAVEL.com"
+}
+],
+"n": 100
+},
+{
+"t": "brest vs",
+"trafico": "100+",
+"fecha": "2026-12-12T21:10+01:00",
+"noticias": [
+{
+"t": "Brest-Troyes, Saturday in Ligue 1: Troyes arrive with five absences",
+"u": "https://www.tufutbolero.com/en/news/brest-troyes-saturday-in-ligue-1-troyes-arrive-with-five-58b547",
+"s": "Tu Futbolero"
+},
+{
+"t": "Brest vs Troyes: Lineups, Prediction, Odds & Bet Builder Tip",
+"u": "https://www.whoscored.com/articles/Zx3lK-PFXkiiviHhxkO2IQ/show/cng111-20261212-brest-vs-troyes-prediction-1797076210",
+"s": "WhoScored.com"
+},
+{
+"t": "Preview: Brest vs Troyes - prediction, team news, lineups",
+"u": "https://www.sportsmole.co.uk/football/brest/preview/brest-vs-troyes-prediction-team-news-lineups_610858.html",
+"s": "Sports Mole"
+}
+],
+"n": 100
+},
+{
+"t": "antonio nelli",
+"trafico": "200+",
+"fecha": "2026-12-12T21:00+01:00",
+"noticias": [
+{
+"t": "Cruz Azul recrimina a Antonio Nelli sus “comentarios deshumanizantes” sobre el dolor de Willer Ditta",
+"u": "https://www.marca.com/mx/futbol/liga-mx/2026/12/12/cruz-azul-recrimina-antonio-nelli-comentarios-deshumanizantes-sobre-dolor-willer-ditta.html",
+"s": "MARCA"
+},
+{
+"t": "‘Qué bueno que se fue tu papá’: Critican a ‘Fútbol sobre la mesa’ por comentarios sobre el padre de Ditta",
+"u": "https://www.elfinanciero.com.mx/deportes/2026/12/12/critican-a-comentaristas-de-futbol-en-la-mesa-por-comentarios-sobre-la-muerte-del-papa-de-willer-ditta/",
+"s": "El Financiero"
+},
+{
+"t": "Cruz Azul lanza duro comunicado contra Toño Nelly; el narrador ya respondió",
+"u": "https://www.record.com.mx/historia/cruz-azul-lanza-duro-comunicado-contra-tono-nelly-el-narrador-ya-respondio-2026121220003499214",
+"s": "Récord"
+}
+],
+"n": 200
+},
+{
+"t": "lazio vs roma",
+"trafico": "100+",
+"fecha": "2026-12-12T21:00+01:00",
+"noticias": [
+{
+"t": "Maresca to referee Lazio-Roma, his second derby in a row",
+"u": "https://www.tufutbolero.com/en/news/maresca-to-referee-lazio-roma-his-second-derby-in-a-row-da95c9",
+"s": "Tu Futbolero"
+},
+{
+"t": "Serie A: predicted line-ups for matchday 15",
+"u": "https://twaslnews1.twaslnews.com/9344360/",
+"s": "شبكة تواصل الإخبارية"
+},
+{
+"t": "Gasperini discusses Mancini’s key absence in Rome derby: “Him and Pellegrini have always done well in this match.”",
+"u": "https://romapress.net/gasperini-discusses-mancinis-key-absence-in-rome-derby-him-and-pellegrini-have-always-done-well-in-this-match/",
+"s": "RomaPress"
+}
+],
+"n": 100
+},
+{
+"t": "como fc",
+"trafico": "500+",
+"fecha": "2026-12-12T20:50+01:00",
+"noticias": [
+{
+"t": "Fabregas: ‘Como learning curve, new Chalobah role provides stability’",
+"u": "https://sports.yahoo.com/soccer/articles/fabregas-como-learning-curve-chalobah-192200894.html",
+"s": "Yahoo Sports"
+},
+{
+"t": "Como's real secret? Their defence, the meanest in the Champions League. And Fabregas is smiling...",
+"u": "https://www.gazzetta.it/en/football/teams/como/news/10-12-2026/champions-league-como-have-the-best-defence-the-competition.shtml",
+"s": "La Gazzetta dello Sport"
+},
+{
+"t": "Como vs Bologna: Italian Serie A stats & head-to-head",
+"u": "https://www.bbc.com/sport/football/live/cqdr1m78mk43t",
+"s": "BBC"
+}
+],
+"n": 500
+},
+{
+"t": "beveren vs cercle brugge",
+"trafico": "200+",
+"fecha": "2026-12-12T20:50+01:00",
+"noticias": [
+{
+"t": "SK Beveren krijgt Cercle Brugge over de vloer",
+"u": "https://www.nieuwsblad.be/sport/voetbal/sk-beveren-krijgt-cercle-brugge-over-de-vloer/166053286.html",
+"s": "Nieuwsblad"
+},
+{
+"t": "LIVE. Thuisploeg kiest vol voor het offensief, met zeer actieve Brüls",
+"u": "https://www.hln.be/belgisch-voetbal/live-thuisploeg-kiest-vol-voor-het-offensief-met-zeer-actieve-bruls~a0060ad2/",
+"s": "HLN"
+},
+{
+"t": "LIVE: Kan Beveren, met Margaritha in de basis, na bekerstunt tegen Club ook stadsgenoot Cercle Brugge vloeren?",
+"u": "https://sporza.be/nl/matches/voetbal/jupiler-pro-league/2026-2027/regulier/14/sk-beveren-cercle-brugge-live-kan-beveren-met-margaritha-in-de-basis-na-bekerstunt-tegen-club-ook-stadsgenoot-cercle-brugge-vloeren~1781872150653/",
+"s": "Sporza"
+}
+],
+"n": 200
+},
+{
+"t": "papa",
+"trafico": "200+",
+"fecha": "2026-12-12T20:50+01:00",
+"noticias": [
+{
+"t": "Destaca Papa León XIV a Guadalupe como símbolo de la iglesia de encuentro y puertas abiertas",
+"u": "https://elcomentario.ucol.mx/?p=375887",
+"s": "El Comentario"
+},
+{
+"t": "Festejo a la Virgen de Guadalupe: León XIV habla con Sheinbaum y expresa su cercanía con México",
+"u": "https://www.elfinanciero.com.mx/nacional/2026/12/12/festejo-a-la-virgen-de-guadalupe-leon-xiv-habla-con-sheinbaum-y-expresa-su-cercania-con-mexico/",
+"s": "El Financiero"
+},
+{
+"t": "Celebra León XIV a la Virgen de Guadalupe en basílica de Roma",
+"u": "https://tabasco.quadratin.com.mx/sucesos/celebra-leon-xiv-a-la-virgen-de-guadalupe-en-basilica-de-roma/",
+"s": "Quadratín Tabasco"
+}
+],
+"n": 200
+}
+]
+},
+"AR": {
+"geo": "AR",
+"url": "https://trends.google.com/trending/rss?geo=AR",
+"ok": true,
+"items": [
+{
+"t": "como fc",
+"trafico": "500+",
+"fecha": "2026-12-12T21:10+01:00",
+"noticias": [
+{
+"t": "Como vs Bologna: Italian Serie A stats & head-to-head",
+"u": "https://www.bbc.com/sport/football/live/cqdr1m78mk43t",
+"s": "BBC"
+},
+{
+"t": "Serie A: Como vs Bologna LIVE at 0-0",
+"u": "https://www.goal.com/en/news/serie-a-como-vs-bologna-live-at-0-0/blt8242339458173798",
+"s": "Goal.com"
+},
+{
+"t": "Licensable picture: Serie A - Como v Bologna",
+"u": "https://www.reutersconnect.com/item/serie-a-como-v-bologna/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0MxSUJZT0E",
+"s": "Reuters Connect"
+}
+],
+"n": 500
+},
+{
+"t": "gonzalo tanoira",
+"trafico": "200+",
+"fecha": "2026-12-12T21:10+01:00",
+"noticias": [
+{
+"t": "Avisos Fúnebres: MIGUENS, Luisa B.",
+"u": "https://www.lanacion.com.ar/avisos/funebres/sepelios-y-participaciones/miguens-luisa-b-nid12122026/",
+"s": "La Nación"
+},
+{
+"t": "Luto en el polo argentino: murió Luisa Miguens de Tanoira, referente del deporte y de la actividad solidaria",
+"u": "https://www.ambito.com/informacion-general/luto-el-polo-argentino-murio-luisa-miguens-tanoira-referente-del-deporte-y-la-actividad-solidaria-n6354783",
+"s": "Ambito"
+},
+{
+"t": "Dolor en el mundo del polo por la muerte de Luisa Miguens de Tanoira a pocos días de cumplir 80 años",
+"u": "https://radiomitre.cienradios.com/sociedad/dolor-en-el-mundo-del-polo-por-la-muerte-de-luisa-miguens-de-tanoira-a-pocos-dias-de-cumplir-80-anos/",
+"s": "Radio Mitre"
+}
+],
+"n": 200
+},
+{
+"t": "mamelodi sundowns football club",
+"trafico": "100+",
+"fecha": "2026-12-12T21:00+01:00",
+"noticias": [
+{
+"t": "Who are Palmeiras, Mamelodi Sundowns’ FIFA Challenger Cup opponents?",
+"u": "https://iol.co.za/sport/soccer/africa/2026-12-10-who-are-palmeiras-mamelodi-sundowns-fifa-challenger-cup-opponents/",
+"s": "IOL"
+},
+{
+"t": "Licensable picture: FIFA Challenger Cup Qatar 2026 - Palmeiras v Mamelodi Sundowns",
+"u": "https://www.reutersconnect.com/item/fifa-challenger-cup-qatar-2026-palmeiras-v-mamelodi-sundowns/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0MxSVIxUDM",
+"s": "Reuters Connect"
+},
+{
+"t": "Komphela: Sundowns can showcase South African football at FIFA Intercontinental Cup",
+"u": "https://iol.co.za/sport/soccer/africa/2026-12-10-komphela-sundowns-can-showcase-south-african-football-at-fifa-intercontinental-cup/",
+"s": "IOL"
+}
+],
+"n": 100
+},
+{
+"t": "erling haaland",
+"trafico": "200+",
+"fecha": "2026-12-12T20:50+01:00",
+"noticias": [
+{
+"t": "Manchester City may have avoided paying up to £58m tax, analysis suggests",
+"u": "https://www.theguardian.com/football/2026/dec/12/manchester-city-may-have-avoided-paying-up-to-58m-tax-analysis-suggests",
+"s": "The Guardian"
+},
+{
+"t": "Man City Threatened With Fate Worse Than Sporting Sanctions by New Accusation",
+"u": "https://www.si.com/soccer/man-city-threatened-with-fate-worse-than-sporting-sanctions-new-accusation",
+"s": "Sports Illustrated"
+},
+{
+"t": "Man City's Premier League rivals openly amused by appeal as club face severe punishment over guilty verdict",
+"u": "https://www.thesun.co.uk/sport/41355687/man-city-karren-brady-premier-league/",
+"s": "The Sun"
+}
+],
+"n": 200
+},
+{
+"t": "posiciones de manchester city contra chelsea",
+"trafico": "5000+",
+"fecha": "2026-12-12T20:40+01:00",
+"noticias": [
+{
+"t": "Manchester City - Chelsea: resultado, goles y resumen del partido",
+"u": "https://www.tycsports.com/premier-league/inglaterra-premier-league-2026-2027-manchester-city-vs-chelsea-fecha-15-id775123.html",
+"s": "TyC Sports"
+},
+{
+"t": "Manchester City y Chelsea igualaron 3 a 3 en un partidazo, con Dibu Martínez como protagonista con grandes atajadas y un blooper",
+"u": "https://www.lanacion.com.ar/deportes/futbol/manchester-city-y-chelsea-igualaron-3-a-3-en-un-partidazo-con-dibu-martinez-como-protagonista-con-nid12122026/",
+"s": "La Nación"
+},
+{
+"t": "Dibu contra Enzo en la Premier League",
+"u": "https://www.pagina12.com.ar/2026/12/11/dibu-contra-enzo-en-la-premier-league/",
+"s": "Página|12"
+}
+],
+"n": 5000
+},
+{
+"t": "raphinha",
+"trafico": "100+",
+"fecha": "2026-12-12T20:40+01:00",
+"noticias": [
+{
+"t": "Barcelona star fails to convince Flick with Yamal absent",
+"u": "https://www.goal.com/en/news/barcelona-star-fails-to-convince-flick-with-yamal-absent/blt0e87bbb4f59e0a7d",
+"s": "Goal.com"
+},
+{
+"t": "A busy schedule, a fresh opportunity: How Barcelona’s summer signing could benefit from Flick’s plans",
+"u": "https://barcauniversal.com/a-busy-schedule-a-fresh-opportunity-how-barcelonas-summer-signing-could-benefit-from-flicks-plans/",
+"s": "Barca Universal"
+},
+{
+"t": "Gabriel Jesus eyes bigger Barcelona role: Flick may give him a new chance",
+"u": "https://onefootball.com/en/news/gabriel-jesus-eyes-bigger-barcelona-role-flick-may-give-him-a-new-chance-43944754",
+"s": "OneFootball"
+}
+],
+"n": 100
+},
+{
+"t": "jack doohan",
+"trafico": "200+",
+"fecha": "2026-12-12T20:20+01:00",
+"noticias": [
+{
+"t": "Tras protagonizar tres accidentes consecutivos, Jack Doohan volvió a probar en la Súper Fórmula de Japón: “Intenté de verdad controlar el riesgo”",
+"u": "https://www.infobae.com/deportes/2026/12/12/tras-protagonizar-tres-accidentes-consecutivos-jack-doohan-volvio-a-probar-en-la-super-formula-de-japon-intente-de-verdad-controlar-el-riesgo/",
+"s": "Infobae"
+},
+{
+"t": "El futuro de Jack Doohan tras perder su lugar en la Fórmula 1: volverá a un circuito complicado",
+"u": "https://radiomitre.cienradios.com/deportes/el-futuro-de-jack-doohan-tras-perder-su-lugar-en-la-formula-1-volvera-a-un-circuito-complicado/",
+"s": "Radio Mitre"
+},
+{
+"t": "Tras no conseguir una butaca titular en la Fórmula 1, Jack Doohan volverá al circuito donde sufrió tres accidentes",
+"u": "https://tn.com.ar/deportes/formula-1/2026/12/08/tras-no-conseguir-una-butaca-titular-en-la-formula-1-jack-doohan-volvera-al-circuito-donde-sufrio-tres-accidentes/",
+"s": "TN"
+}
+],
+"n": 200
+},
+{
+"t": "como - bolonia",
+"trafico": "2000+",
+"fecha": "2026-12-12T20:10+01:00",
+"noticias": [
+{
+"t": "Como vs Bologna, en vivo, por la Serie A de Italia: minuto a minuto y qué canal pasa el partido por TV",
+"u": "https://tn.com.ar/deportes/futbol/2026/12/12/como-vs-bologna-en-vivo-por-la-fecha-15-de-la-serie-a-de-italia-hora-donde-ver-y-formaciones/",
+"s": "TN"
+},
+{
+"t": "Mira el Como contra Bologna en directo hoy: ¿quién retransmite el partido por TV y streaming?",
+"u": "https://www.goal.com/es-ar/noticias/mira-el-como-contra-bologna-en-directo-hoy-quien-retransmite-el-partido-por-tv-y-streaming/blta55a95406c6b11b2",
+"s": "Goal.com"
+},
+{
+"t": "Ver EN VIVO Como vs. Bologna: dónde seguirlo por TV y ONLINE",
+"u": "https://www.tycsports.com/serie-a/como-vs-bologna-en-vivo-donde-ver-por-tv-y-online-id774570.html",
+"s": "TyC Sports"
+}
+],
+"n": 2000
+},
+{
+"t": "real betis - racing de santander",
+"trafico": "1000+",
+"fecha": "2026-12-12T20:10+01:00",
+"noticias": [
+{
+"t": "¡EN VIVO! El Betis de Pellegrini recibe a Racing de Santander por la fecha 16 de LaLiga",
+"u": "https://www.espn.com.ar/futbol/espana/nota/_/id/17632904/betis-vs-racing-santander-en-vivo-fecha-16-laliga-pellegrini",
+"s": "ESPN Argentina"
+},
+{
+"t": "Real Betis - Racing, en directo: LaLiga EA Sports hoy en vivo",
+"u": "https://as.com/futbol/primera/real-betis-racing-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
+"s": "Diario AS"
+},
+{
+"t": "El Betis sale con seis cambios y Cucho en punta; el Racing hace tres con Zabiri arriba",
+"u": "https://www.infobae.com/espana/agencias/2026/12/12/el-betis-sale-con-seis-cambios-y-cucho-en-punta-el-racing-hace-tres-con-zabiri-arriba/",
+"s": "Infobae"
+}
+],
+"n": 1000
+},
+{
+"t": "christian ledesma",
+"trafico": "200+",
+"fecha": "2026-12-12T20:10+01:00",
+"noticias": [
+{
+"t": "Ledesma anunció su retiro",
+"u": "https://actc.org.ar/tc/noticias/ledesma-anuncio-su-retiro",
+"s": "ACTC"
+},
+{
+"t": "El ídolo de Chevrolet y campeón del TC que se retiró tras 29 temporadas",
+"u": "https://www.tycsports.com/automovilismo/el-idolo-de-chevrolet-y-campeon-del-tc-que-se-retiro-tras-29-temporadas-id775122.html",
+"s": "TyC Sports"
+},
+{
+"t": "Ledesma anunció su retiro: \"Se termina una carrera, pero esta pasión no tiene bandera a cuadros\"",
+"u": "https://campeones.com.ar/ledesma-anuncio-su-retiro-se-termina-una-carrera-pero-esta-pasion-no-tiene-bandera-a-cuadros/",
+"s": "Campeones"
+}
+],
+"n": 200
+}
+]
+},
+"BR": {
+"geo": "BR",
+"url": "https://trends.google.com/trending/rss?geo=BR",
+"ok": true,
+"items": [
+{
+"t": "como",
+"trafico": "1000+",
+"fecha": "2026-12-12T21:10+01:00",
+"noticias": [
+{
+"t": "Seleção francesa é criticada por retratar Brasil como selva em post sobre Copa Feminina",
+"u": "https://f5.folha.uol.com.br/voceviu/2026/12/selecao-francesa-e-criticada-por-retratar-brasil-como-selva-em-post-sobre-copa-feminina.shtml",
+"s": "UOL"
+},
+{
+"t": "Seleção francesa apaga publicação após críticas por retratar Brasil como uma selva",
+"u": "https://veja.abril.com.br/esporte/selecao-francesa-apaga-publicacao-apos-criticas-por-retratar-brasil-como-uma-selva/",
+"s": "VEJA"
+},
+{
+"t": "França sofre críticas por representação do Brasil como floresta",
+"u": "https://www.lance.com.br/futebol-feminino/selecao-da-franca-sofre-criticas-por-representar-o-brasil-como-floresta.html",
+"s": "LANCE!"
+}
+],
+"n": 1000
+},
+{
+"t": "palmeiras x corinthians",
+"trafico": "200+",
+"fecha": "2026-12-12T21:10+01:00",
+"noticias": [
+{
+"t": "Ídolo do Corinthians, Ronaldo prestigia evento no estádio do Palmeiras",
+"u": "https://esportes.r7.com/lance/idolo-do-corinthians-ronaldo-prestigia-evento-no-estadio-do-palmeiras-12122026/",
+"s": "R7 Esportes"
+},
+{
+"t": "Ídolo do Corinthians comparece a evento no Nubank Parque",
+"u": "https://esportenewsmundo.com.br/ronaldo-acompanha-treino-carlos-alcaraz-estadio-palmeiras/",
+"s": "Esporte News Mundo"
+},
+{
+"t": "Ídolo do Corinthians, Ronaldo vai a evento no estádio do Palmeiras",
+"u": "https://www.otempo.com.br/sports/tenis/2026/12/12/idolo-do-corinthians-ronaldo-vai-a-evento-no-estadio-do-palmeiras",
+"s": "O Tempo"
+}
+],
+"n": 200
+},
+{
+"t": "le havre ac x le mans football club",
+"trafico": "200+",
+"fecha": "2026-12-12T21:10+01:00",
+"noticias": [
+{
+"t": "Le Havre vs Le Mans Confirmed Lineups",
+"u": "https://www.whoscored.com/news/ZjtLXtZOJkOZTo_Hok5YNQ/show/cng112-20261212-le-havre-vs-le-mans-confirmed-lineup-1797101072",
+"s": "WhoScored.com"
+},
+{
+"t": "Le Havre-Le Mans on Saturday: Le Havre without five players",
+"u": "https://www.tufutbolero.com/en/news/le-havre-le-mans-on-saturday-le-havre-without-five-players-d2a942",
+"s": "Tu Futbolero"
+},
+{
+"t": "Le Havre vs Le Mans Predictions, Picks & Odds – 12/12/2026",
+"u": "https://www.toffeeweb.com/int/le-havre-vs-le-mans-predictions-picks-odds-12-12-2026/",
+"s": "ToffeeWeb"
+}
+],
+"n": 200
+},
+{
+"t": "carlos miguel goleiro",
+"trafico": "100+",
+"fecha": "2026-12-12T21:10+01:00",
+"noticias": [
+{
+"t": "Carlos Miguel, Hugo Souza, Cássio, Bruno Bertinato, Rossi, Everson, Anthoni, Matheus Cunha, Rafael, Gabriel Brazão, Kauê, Raul, Otávio, Kauã Jesus e Gabriel Delfim: 15 dos goleiros mais altos do Brasileirão",
+"u": "https://www.terra.com.br/esportes/palmeiras/carlos-miguel-hugo-souza-cassio-bruno-bertinato-rossi-everson-anthoni-matheus-cunha-rafael-gabriel-brazao-kaue-raul-otavio-kaua-jesus-e-gabriel-delfim-15-dos-goleiros-mais-altos-do-brasileirao,8ac6a9388c72c4154b04e32cfde40efe513ex8qa.html",
+"s": "Terra"
+},
+{
+"t": "Com mais de 200 pontos, Carlos Miguel é o melhor goleiro do Cartola 2026; veja Raio-X",
+"u": "https://ge.globo.com/cartola/noticia/2026/12/07/com-mais-de-200-pontos-carlos-miguel-e-o-melhor-goleiro-do-cartola-2026-veja-raio-x.ghtml",
+"s": "ge"
+},
+{
+"t": "Ex-Corinthians, Carlos Miguel se declara ao Palmeiras após título da Copa do Brasil: 'Aqui é minha casa'",
+"u": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17611389/palmeiras-carlos-miguel-ex-corinthians-se-declara-apos-titulo-copa-do-brasil-aqui-minha-casa",
+"s": "ESPN Brasil"
+}
+],
+"n": 100
+},
+{
+"t": "como fc",
+"trafico": "1000+",
+"fecha": "2026-12-12T21:00+01:00",
+"noticias": [
+{
+"t": "Fabregas: ‘Como learning curve, new Chalobah role provides stability’",
+"u": "https://sports.yahoo.com/soccer/articles/fabregas-como-learning-curve-chalobah-192200894.html",
+"s": "Yahoo Sports"
+},
+{
+"t": "Como's real secret? Their defence, the meanest in the Champions League. And Fabregas is smiling...",
+"u": "https://www.gazzetta.it/en/football/teams/como/news/10-12-2026/champions-league-como-have-the-best-defence-the-competition.shtml",
+"s": "La Gazzetta dello Sport"
+},
+{
+"t": "Como vs Bologna: Italian Serie A stats & head-to-head",
+"u": "https://www.bbc.com/sport/football/live/cqdr1m78mk43t",
+"s": "BBC"
+}
+],
+"n": 1000
+},
+{
+"t": "thaís oyama",
+"trafico": "200+",
+"fecha": "2026-12-12T21:00+01:00",
+"noticias": [
+{
+"t": "Outro Canal: TV Cultura faz cortes, acaba com programa e dispensa Thaís Oyama e Luiz Felipe Pondé",
+"u": "https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/tv-cultura-faz-cortes-acaba-com-programa-e-dispensa-thais-oyama-e-luiz-felipe-ponde.shtml",
+"s": "UOL"
+},
+{
+"t": "TV Cultura demite Thaís Oyama e encerra programa sem Ibope com idoso \"polêmico\"",
+"u": "https://www.diariodocentrodomundo.com.br/tv-cultura-demite-thais-oyama-e-encerra-programa-sem-ibope-com-idoso-polemico/",
+"s": "Diário do Centro do Mundo"
+}
+],
+"n": 200
+},
+{
+"t": "jennifer lawrence elizabeth holmes",
+"trafico": "200+",
+"fecha": "2026-12-12T21:00+01:00",
+"noticias": [
+{
+"t": "Nathan Fielder: Entertainer of the Year 2026",
+"u": "https://time.com/article/2026/12/07/entertainer-of-the-year-2026-nathan-fielder/",
+"s": "Time Magazine"
+},
+{
+"t": "Why Jennifer Lawrence’s Mom Thought She Was ‘The Devil’",
+"u": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/why-jennifer-lawrence-mom-thought-131500721.html",
+"s": "Yahoo"
+},
+{
+"t": "Nathan Fielder's acting insights derailed by Jennifer Lawrence talking about Jesus' crucifixion",
+"u": "https://www.avclub.com/nathan-fielder-jennifer-lawrence-time",
+"s": "A.V. Club"
+}
+],
+"n": 200
+},
+{
+"t": "mundial corinthians",
+"trafico": "200+",
+"fecha": "2026-12-12T21:00+01:00",
+"noticias": [
+{
+"t": "Liga das Nações de Vôlei no Ginásio do Ibirapuera",
+"u": "https://www.estadao.com.br/cultura/alice-ferraz/liga-das-nacoes-de-volei-no-ginasio-do-ibirapuera/",
+"s": "Estadão"
+},
+{
+"t": "Torcida do Mundial veste cores do Brasil, e verde deixa de ser problema em ginásio do Corinthians",
+"u": "https://ge.globo.com/volei/noticia/2026/12/10/torcida-do-mundial-veste-cores-do-brasil-e-verde-deixa-de-ser-problema-em-ginasio-do-corinthians.ghtml",
+"s": "ge"
+},
+{
+"t": "Mundial de clubes feminino de vôlei proíbe entrada com roupas de times do futebol brasileiro",
+"u": "https://jornalopiniao.net/mundial-de-clubes-feminino-de-volei-proibe-entrada-com-roupas-de-times-do-futebol-brasileiro/",
+"s": "Jornal Opinião"
+}
+],
+"n": 200
+},
+{
+"t": "classement málaga cf – fc barcelone",
+"trafico": "200+",
+"fecha": "2026-12-12T21:00+01:00",
+"noticias": [
+{
+"t": "Liga : le FC Barcelone désosse la lanterne rouge Malaga",
+"u": "https://www.footmercato.net/a7557292334728437961-liga-le-fc-barcelone-desosse-la-lanterne-rouge-malaga",
+"s": "Foot Mercato"
+},
+{
+"t": "Fermín López double à La Rosaleda avant la pause",
+"u": "https://www.tufutbolero.com/fr/actualites/fermin-lopez-double-a-la-rosaleda-avant-la-pause-060cc3",
+"s": "Tu Futbolero"
+},
+{
+"t": "Espagne : solide leader, le Barça s'impose facilement chez le dernier (6-0)",
+"u": "https://information.tv5monde.com/sport/espagne-solide-leader-le-barca-simpose-facilement-chez-le-dernier-6-0-2848812",
+"s": "tv5monde"
+}
+],
+"n": 200
+},
+{
+"t": "nice lens 12/12/2026",
+"trafico": "1000+",
+"fecha": "2026-12-12T20:50+01:00",
+"noticias": [
+{
+"t": "Watch Nice vs Lens live today: Who is broadcasting the match on TV and via live stream?",
+"u": "https://www.goal.com/en-ca/news/live-stream-online-tv-where-to-watch-nice-v-lens/bltca01af5beda5f702",
+"s": "Goal.com"
+},
+{
+"t": "Stade Brestois 29 vs Estac Troyes Kick-off Time – Ligue 1, 13 December 2026",
+"u": "https://aktualita.co/en/football/match/1552848",
+"s": "Aktualita.co"
+},
+{
+"t": "Didier Digard returns to Allianz Riviera as Lens coach for Nice clash",
+"u": "https://m.dongqiudi.com/en/news/406219",
+"s": "懂球帝"
+}
+],
+"n": 1000
+}
+]
+},
+"IN": {
+"geo": "IN",
+"url": "https://trends.google.com/trending/rss?geo=IN",
+"ok": true,
+"items": [
+{
+"t": "yassir zabiri",
+"trafico": "100+",
+"fecha": "2026-12-12T21:10+01:00",
+"noticias": [
+{
+"t": "Watch Real Betis vs Racing Santander live today: Who is broadcasting the match on TV and via live stream?",
+"u": "https://www.goal.com/en-in/news/live-stream-online-tv-where-to-watch-real-betis-v-racing-santander/blt9f6f4422aa60fd0b",
+"s": "Goal.com"
+},
+{
+"t": "Real Betis vs Racing Santander - Prediction, where to watch, kick-off time and line-ups 12-12-2026",
+"u": "https://onefootball.com/en/betting/predictions/real-betis-vs-racing-santander-12-12-2026",
+"s": "OneFootball"
+},
+{
+"t": "Real Betis – Racing Santander – live · stream · lineups | La Liga | All Football",
+"u": "https://m.dongqiudi.com/en/live/4565664",
+"s": "懂球帝"
+}
+],
+"n": 100
+},
+{
+"t": "राशिफल",
+"trafico": "2000+",
+"fecha": "2026-12-12T21:00+01:00",
+"noticias": [
+{
+"t": "12 दिसंबर 2026 का राशिफल: शनिवार के दिन 2 राशियों को मिलेगा कारोबार में लाभ, धनु की आर्थिक स्थिति में सुधार",
+"u": "https://www.indiatv.in/rashifal/12-december-2026-ka-rashifal-shaniwar-today-saturday-horoscope-daily-rashifal-mesh-se-lekar-meen-all-12-zodiac-sign-in-hindi-2026-12-11-1259065",
+"s": "India TV Hindi"
+},
+{
+"t": "Dhanu Tarot Rashifal 13 December 2026: आज धनु राशि वालों को मिलेगी नई जिम्मेदारी, कामकाज में बढ़ेगा मान-सम्मान",
+"u": "https://www.aajtak.in/religion/rashiphal/story/sagittarius-tarot-daily-horoscope-today-13-december-2026-aaj-ka-dhanu-card-reading-prediction-hindi-sunday-dskc-2720267-2026-12-13",
+"s": "AajTak"
+},
+{
+"t": "12 दिसंबर का टैरो राशिफल: सिंह वालों की इनकम के नए सोर्स बनेंगे, रुका पैसा मिलेगा और धनु वालों को बिजनेस मे...",
+"u": "https://www.bhaskar.com/g/jeevan-mantra/jyotish/news/daily-horoscope-12-december-2026-leo-sagittarius-financial-growth-139957361.html",
+"s": "Dainik Bhaskar"
+}
+],
+"n": 2000
+},
+{
+"t": "aditya roy kapoor",
+"trafico": "100+",
+"fecha": "2026-12-12T21:00+01:00",
+"noticias": [
+{
+"t": "Aditya Roy Kapur, Tara Sutaria-starrer ‘Parwaana’ to hit theatres in August 2027",
+"u": "https://www.telegraphindia.com/entertainment/aditya-roy-kapur-tara-sutaria-starrer-to-hit-theatres-in-august-2027/cid/2194052",
+"s": "Telegraph India"
+},
+{
+"t": "Parwaana Release Date Revealed; Ravi Kishan To Join Aditya Roy Kapur & More | Filmfare.com",
+"u": "https://www.filmfare.com/news/bollywood/parwaana-release-date-revealed-ravi-kishan-to-join-aditya-roy-kapur-more-87694.html",
+"s": "Filmfare"
+},
+{
+"t": "Bhushan Kumar & Milap Zaveri's Parwaana locks Janmashtami 2027 release; Ravi Kishan joins Aditya Roy Kapur & Tara Sutaria's action drama –",
+"u": "https://www.movietalkies.com/news/parwaana-locks-release-date-12899843",
+"s": "MovieTalkies"
+}
+],
+"n": 100
+},
+{
+"t": "jordan henderson",
+"trafico": "100+",
+"fecha": "2026-12-12T20:50+01:00",
+"noticias": [
+{
+"t": "England Stars Mainoo and Henderson Back World Cup Ambition",
+"u": "https://www.limapagi.id/en/england-world-cup-ambition",
+"s": "Limapagi"
+},
+{
+"t": "England Targets World Cup Glory as Mainoo and Henderson Return",
+"u": "https://suaragarut.id/en/england-targets-world-cup-glory",
+"s": "SuaraGarut.ID"
+}
+],
+"n": 100
+},
+{
+"t": "robert downey jr",
+"trafico": "100+",
+"fecha": "2026-12-12T20:50+01:00",
+"noticias": [
+{
+"t": "Robert Downey Jr. Expresses Regret Over Gwyneth Paltrow's Absence in 'Avengers: Doomsday'",
+"u": "https://www.yahoo.com/entertainment/celebrity/articles/robert-downey-jr-expresses-regret-015837882.html",
+"s": "Yahoo"
+},
+{
+"t": "It’s Beautiful That Gwyneth Paltrow Still Does Not Understand the MCU",
+"u": "https://www.vulture.com/article/gwyneth-paltrow-robert-downey-jr-podcast-mcu.html",
+"s": "Vulture"
+},
+{
+"t": "Gwyneth Paltrow says Robert Downey Jr. would rip up Iron Man scripts",
+"u": "https://www.independent.co.uk/arts-entertainment/films/news/iron-man-gwyneth-paltrow-robert-downey-jr-b3100529.html",
+"s": "The Independent"
+}
+],
+"n": 100
+},
+{
+"t": "from series",
+"trafico": "100+",
+"fecha": "2026-12-12T20:50+01:00",
+"noticias": [
+{
+"t": "‘From’ Wraps Production on Fifth and Final Season",
+"u": "https://variety.com/2026/tv/news/from-final-season-5-production-wrap-1236972577/",
+"s": "Variety"
+},
+{
+"t": "The Final Season of TV’s Greatest Sci-Fi Horror Series Officially Wraps Filming",
+"u": "https://collider.com/from-season-5-filming-wrap/",
+"s": "Collider"
+},
+{
+"t": "'From' wraps filming on its fifth and final season; Harold Perrineau's mystery drama returns in 2027",
+"u": "https://timesofindia.indiatimes.com/web-series/news/english/from-wraps-filming-on-its-fifth-and-final-season-harold-perrineaus-mystery-drama-returns-in-2027/articleshow/136673223.cms",
+"s": "The Times of India"
+}
+],
+"n": 100
+},
+{
+"t": "kabhi khushi kabhie gham",
+"trafico": "200+",
+"fecha": "2026-12-12T20:50+01:00",
+"noticias": [
+{
+"t": "Review: ‘Kabhi Khushi Kabhie Gham’ is a throwback to unabashed cringe",
+"u": "https://scroll.in/reel/1097626/review-kabhi-khushi-kabhie-gham-is-a-throwback-to-unabashed-cringe",
+"s": "Scroll.in"
+},
+{
+"t": "Anjali from ‘Kabhi Khushi Kabhie Gham’ continues to resonate with audiences after 25 years: Kajol",
+"u": "https://www.telegraphindia.com/entertainment/anjali-from-kabhi-khushi-kabhie-gham-continues-to-resonate-with-audiences-after-25-years-kajol/cid/2193989",
+"s": "Telegraph India"
+},
+{
+"t": "Sorry, Karan Johar. Poo is the real legacy of Kabhi Khushi Kabhie Gham",
+"u": "https://theprint.in/opinion/pov/poo-kabhi-khush-kabhie-gham-karan-johar-kareena-kapoor-khan/3123849/",
+"s": "ThePrint"
+}
+],
+"n": 200
+},
+{
+"t": "elliot anderson",
+"trafico": "200+",
+"fecha": "2026-12-12T20:40+01:00",
+"noticias": [
+{
+"t": "Premier League: 10 talking points from the weekend’s action",
+"u": "https://www.theguardian.com/football/2026/nov/30/premier-league-10-talking-points-from-the-weekend-action",
+"s": "The Guardian"
+},
+{
+"t": "Arsenal not at their best - but do they have realistic title rivals?",
+"u": "https://www.bbc.com/sport/football/articles/cmq8l3xvp0vdo",
+"s": "BBC"
+},
+{
+"t": "Key talking points from Sunday's matches",
+"u": "https://www.premierleague.com/en/news/4775157/what-we-learned-from-sundays-premier-league-matches",
+"s": "Premier League"
+}
+],
+"n": 200
+},
+{
+"t": "football matches today",
+"trafico": "100+",
+"fecha": "2026-12-12T20:40+01:00",
+"noticias": [
+{
+"t": "What to know about 'College GameDay' at the Army-Navy game",
+"u": "https://www.espn.in/college-football/story/_/id/50753964/2026-college-gameday-army-navy-game",
+"s": "ESPN India"
+},
+{
+"t": "Army-Navy Game returns to the New York area to honor the 25th anniversary of 9/11",
+"u": "https://apnews.com/article/army-navy-game-9-11-anniversary-8c0ed511fbac8877d065a204849b0db2",
+"s": "AP News"
+},
+{
+"t": "Army vs Navy: Where to watch the College Football game today and what time is the first kick",
+"u": "https://www.marca.com/en/ncaa/2026/12/12/army-vs-navy-where-to-watch-the-college-football-game-today-and-what-time-is-the-first-kick.html",
+"s": "MARCA"
+}
+],
+"n": 100
+},
+{
+"t": "mumbai weather",
+"trafico": "100+",
+"fecha": "2026-12-12T20:40+01:00",
+"noticias": [
+{
+"t": "Mumbai Weather: मुंबईत रस्तेकामांच्या धुळीने घुसमट! काँक्रीटीकरणाच्या कामांमुळे प्रदूषणात भर; हवेची गुणवत्ता खालावली",
+"u": "https://maharashtratimes.com/maharashtra/mumbai-news/mumbai-increased-pollution-due-to-road-works-air-quality-deteriorated/articleshow/136641402.cms",
+"s": "Maharashtra Times"
+},
+{
+"t": "मुंबईतील प्रदूषण कमी करण्यासाठी नेमकं काय करणार? मुख्यमंत्र्यांनी विधानसभेत काय सांगितलं?",
+"u": "https://www.lokmat.com/mumbai/what-exactly-will-be-done-to-reduce-pollution-in-mumbai-what-did-the-chief-minister-devendra-fadnavis-say-in-the-legislative-assembly-a681/",
+"s": "Lokmat.com"
+},
+{
+"t": "मुंबईतील आरएमसी प्लांटसाठी स्वतंत्र जागा; मुख्यमंत्री फडणवीसांचे महापालिकेला निर्देश",
+"u": "https://www.etvbharat.com/mr/state/mumbai-air-pollution-government-plans-dedicated-rmc-plant-zones-and-strict-construction-rules-mhs26120806831",
+"s": "ETV Bharat"
+}
+],
+"n": 100
+}
+]
+},
+"JP": {
+"geo": "JP",
+"url": "https://trends.google.com/trending/rss?geo=JP",
+"ok": true,
+"items": [
+{
+"t": "日立3ツアーズ選手権",
+"trafico": "500+",
+"fecha": "2026-12-12T21:10+01:00",
+"noticias": [],
+"n": 500
+},
+{
+"t": "la liga",
+"trafico": "100+",
+"fecha": "2026-12-12T21:00+01:00",
+"noticias": [
+{
+"t": "Hansi Flick explains lack of rotation for Barcelona vs Malaga",
+"u": "https://www.barcablaugranes.com/barcelona-la-liga/140679/hansi-flick-explains-lack-of-rotation-for-barcelona-vs-malaga",
+"s": "Barca Blaugranes"
+},
+{
+"t": "Licensable picture: Malaga CF v FC Barcelona - LaLiga EA Sports 2026/27",
+"u": "https://www.reutersconnect.com/item/malaga-cf-v-fc-barcelona-laliga-ea-sports-202627/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMU5VUlBITzAwMENCSzBTVg",
+"s": "Reuters Connect"
+},
+{
+"t": "Fermín López scores twice at La Rosaleda before halftime",
+"u": "https://www.tufutbolero.com/en/news/fermin-lopez-scores-twice-at-la-rosaleda-before-halftime-060cc3",
+"s": "Tu Futbolero"
+}
+],
+"n": 100
+},
+{
+"t": "palmeiras",
+"trafico": "100+",
+"fecha": "2026-12-12T20:40+01:00",
+"noticias": [
+{
+"t": "Palmeiras 0 x 0 Mamelodi Sundowns | Copa Intercontinental: melhores momentos",
+"u": "https://ge.globo.com/futebol/futebol-internacional/copa-intercontinental/jogo/12-12-2026/palmeiras-sundowns.ghtml",
+"s": "ge"
+},
+{
+"t": "Palmeiras repete time, e Mamelodi tem artilheiro no banco; veja escalações",
+"u": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/12/escalacoes-palmeiras-mamelodi-sundowns-mundial.ghtm",
+"s": "UOL"
+},
+{
+"t": "Abel Ferreira: «Fizemos tudo o que podíamos, menos um ou dois golos da quantidade de oportunidades que criámos»",
+"u": "https://sapo.pt/artigo/abel-ferreira-fizemos-tudo-o-que-podiamos-menos-um-ou-dois-golos-da-quantidade-de-oportunidades-que-criamos-6b1daa269d23ce4b8aa62f7a",
+"s": "SAPO"
+}
+],
+"n": 100
+},
+{
+"t": "セリア エジプト",
+"trafico": "200+",
+"fecha": "2026-12-12T20:30+01:00",
+"noticias": [
+{
+"t": "【即買い】セリアの『古代エジプト壁画柄の巾着』に一目惚れしました！1週間使ってみた、使い心地をレビューします（LIMO）",
+"u": "https://news.yahoo.co.jp/articles/c8c29757aa47f76ae57c6712bebcf3abb6a51195",
+"s": "Yahoo!ニュース"
+}
+],
+"n": 200
+},
+{
+"t": "ラ・リーガ",
+"trafico": "1000+",
+"fecha": "2026-12-12T20:30+01:00",
+"noticias": [
+{
+"t": "バルセロナが今季2度目の公式戦10連勝！ フェルミン＆G・ジェズスが“ドブレーテ”、マラガに6発大勝（サッカーキング）",
+"u": "https://news.yahoo.co.jp/articles/bac64a100375dc3a492c072d5929366f1ad9b14d",
+"s": "Yahoo!ニュース"
+},
+{
+"t": "【12月13日】マラガvsバルセロナのテレビ放送・ネット配信予定・視聴方法｜ラ・リーガ第16節",
+"u": "https://www.dazn.com/ja-JP/news/%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC/malaga-barcelona-la-liga-md16-livestreaming-20261213/y75e8wzr611o1ltiia3wlbo9e",
+"s": "DAZN"
+},
+{
+"t": "ハンジ・フリック「私たちは勝ち点8点差を維持したい」",
+"u": "https://www.fcbarcelona.jp/ja/news/4622351/8",
+"s": "FCバルセロナ公式サイト"
+}
+],
+"n": 1000
+},
+{
+"t": "中国の自動車産業",
+"trafico": "100+",
+"fecha": "2026-12-12T20:20+01:00",
+"noticias": [
+{
+"t": "中国、米GMなどを聴取 米国の中国車販売禁止法案に警告",
+"u": "https://www.nikkei.com/article/DGXZQOCB122XB0S6A211C2000000/",
+"s": "日本経済新聞"
+},
+{
+"t": "米下院、中国車の販売・生産禁止法案を可決 トランプ氏は生産歓迎？（朝日新聞）",
+"u": "https://news.yahoo.co.jp/articles/e555bd9dd98dfd1af964e329ce8e1d697f854646",
+"s": "Yahoo!ニュース"
+},
+{
+"t": "中国車、米市場流入にブレーキ 販売・生産禁止法案、下院で可決",
+"u": "https://www.asahi.com/articles/DA3S16606389.html",
+"s": "朝日新聞"
+}
+],
+"n": 100
+},
+{
+"t": "palmeiras x sundowns",
+"trafico": "100+",
+"fecha": "2026-12-12T20:00+01:00",
+"noticias": [
+{
+"t": "Who are Palmeiras, Mamelodi Sundowns’ FIFA Challenger Cup opponents?",
+"u": "https://iol.co.za/sport/soccer/africa/2026-12-10-who-are-palmeiras-mamelodi-sundowns-fifa-challenger-cup-opponents/",
+"s": "IOL"
+},
+{
+"t": "Licensable picture: FIFA Challenger Cup Qatar 2026 - Palmeiras v Mamelodi Sundowns",
+"u": "https://www.reutersconnect.com/item/fifa-challenger-cup-qatar-2026-palmeiras-v-mamelodi-sundowns/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0MxSVIxUDM",
+"s": "Reuters Connect"
+},
+{
+"t": "Komphela: Sundowns can showcase South African football at FIFA Intercontinental Cup",
+"u": "https://iol.co.za/sport/soccer/africa/2026-12-10-komphela-sundowns-can-showcase-south-african-football-at-fifa-intercontinental-cup/",
+"s": "IOL"
+}
+],
+"n": 100
+},
+{
+"t": "ハフィーニャ",
+"trafico": "100+",
+"fecha": "2026-12-12T19:30+01:00",
+"noticias": [
+{
+"t": "まさかハフィーニャがバルセロナでここまで変わるとは クラブOBは「クロスを上げるだけの選手だった」",
+"u": "https://news.yahoo.co.jp/articles/3a15447dba5d6ec7779b34ded56d46922124de27",
+"s": "Yahoo!ニュース"
+},
+{
+"t": "【動画】モロッコ人選手も存在感、ハフィーニャがラ・リーガ得点ランキング首位でリード拡大",
+"u": "https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/%E5%8B%95%E7%94%BB-%E3%83%A2%E3%83%AD%E3%83%83%E3%82%B3%E4%BA%BA%E9%81%B8%E6%89%8B%E3%82%82%E5%AD%98%E5%9C%A8%E6%84%9F-%E3%83%8F%E3%83%95%E3%82%A3%E3%83%BC%E3%83%8B%E3%83%A3%E3%81%8B%E3%82%99%E3%83%A9-%E3%83%AA%E3%83%BC%E3%82%AB%E3%82%99%E5%BE%97%E7%82%B9%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%AF%E3%82%99%E9%A6%96%E4%BD%8D%E3%81%A6%E3%82%99%E3%83%AA%E3%83%BC%E3%83%88%E3%82%99%E6%8B%A1%E5%A4%A7/blta0a7db3bb21c574f",
+"s": "Goal.com"
+},
+{
+"t": "バルセロナのハフィーニャが20試合26ゴールの大暴れ！ 現地記者が「万能ストライカーがやってきた」と絶賛する理由",
+"u": "https://topics.smt.docomo.ne.jp/article/theworldmagazine/sports/theworldmagazine-517617",
+"s": "ｄメニューニュース"
+}
+],
+"n": 100
+},
+{
+"t": "アル・ナスル 対 アル・シャバブ",
+"trafico": "100+",
+"fecha": "2026-12-12T18:30+01:00",
+"noticias": [
+{
+"t": "珍しい出来事に皮肉交じりのひと言：ロナウド、アル・シャバブとのダービーでマン・オブ・ザ・マッチを受賞",
+"u": "https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/%E7%8F%8D%E3%81%97%E3%81%84%E5%87%BA%E6%9D%A5%E4%BA%8B%E3%81%AB%E7%9A%AE%E8%82%89%E4%BA%A4%E3%81%97%E3%82%99%E3%82%8A%E3%81%AE%E3%81%B2%E3%81%A8%E8%A8%80-%E3%83%AD%E3%83%8A%E3%82%A6%E3%83%88%E3%82%99-%E3%82%A2%E3%83%AB-%E3%82%B7%E3%83%A3%E3%83%8F%E3%82%99%E3%83%95%E3%82%99%E3%81%A8%E3%81%AE%E3%82%BF%E3%82%99%E3%83%BC%E3%83%92%E3%82%99%E3%83%BC%E3%81%A6%E3%82%99%E3%83%9E%E3%83%B3-%E3%82%AA%E3%83%95%E3%82%99-%E3%82%B5%E3%82%99-%E3%83%9E%E3%83%83%E3%83%81%E3%82%92%E5%8F%97%E8%B3%9E/blt603f8e8902796bf2",
+"s": "Goal.com"
+},
+{
+"t": "ポルトガル代表FWがサウジで「ファンの怒りを買う」 倒れる選手へ愚行…現地非難「正当化できない」（FOOTBALL ZONE）",
+"u": "https://news.yahoo.co.jp/articles/97f18f2a3f0ea0b1f7d0fb6c10081a64d57b72fd",
+"s": "Yahoo!ニュース"
+},
+{
+"t": "Nhận định Al-Nassr vs Al Shabab: Cơ hội bám đuổi ngôi đầu",
+"u": "https://www.vietnam.vn/ja/nhan-dinh-al-nassr-vs-al-shabab-co-hoi-bam-duoi-ngoi-dau",
+"s": "Vietnam.vn"
+}
+],
+"n": 100
+},
+{
+"t": "ボルシアmg 対 フランクフルト",
+"trafico": "500+",
+"fecha": "2026-12-12T18:10+01:00",
+"noticias": [
+{
+"t": "【12月13日】ボルシアMGvsフランクフルトのテレビ放送/ネット配信予定・視聴方法｜ブンデスリーガ第13節",
+"u": "https://www.dazn.com/ja-JP/news/%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC/borussiamg-frankfurt-bundesliga-md13-20261213/4jflh4js4t961a42u7ppuhxjv",
+"s": "DAZN"
+},
+{
+"t": "ボルシアMG対フランクフルト戦前に和太鼓パフォーマンス披露される！",
+"u": "https://sports.yahoo.co.jp/video/player/29137122",
+"s": "スポーツナビ"
+},
+{
+"t": "ボルシアMG、2度のリードも追いつかれ最下位脱出ならず…堂安律が途中出場のフランクフルトとドロー決着",
+"u": "https://article.auone.jp/7cbecf38-1067-4dd9-a769-963e2604a8bb",
+"s": "au Webポータル"
+}
+],
+"n": 500
+}
+]
+}
+},
+"wikipedia": {
+"es": {
+"lang": "es",
+"ok": true,
+"items": [
+{
+"t": "Gadi Eisenkot",
+"v": 30223,
+"movil": 0.79,
+"u": "https://es.wikipedia.org/wiki/Gadi_Eisenkot"
+},
+{
+"t": "Hugo Camberos",
+"v": 24409,
+"movil": 0.92,
+"u": "https://es.wikipedia.org/wiki/Hugo_Camberos"
+},
+{
+"t": "Inés Fernández-Ordóñez",
+"v": 18960,
+"movil": 0.77,
+"u": "https://es.wikipedia.org/wiki/Inés_Fernández-Ordóñez"
+},
+{
+"t": "Manni L. Pérez",
+"v": 17098,
+"movil": 0.83,
+"u": "https://es.wikipedia.org/wiki/Manni_L._Pérez"
+},
+{
+"t": "Supersubmarina",
+"v": 15658,
+"movil": 0.83,
+"u": "https://es.wikipedia.org/wiki/Supersubmarina"
+},
+{
+"t": "The Game Awards 2026",
+"v": 14972,
+"movil": 0.72,
+"u": "https://es.wikipedia.org/wiki/The_Game_Awards_2026"
+},
+{
+"t": "Benjamín Netanyahu",
+"v": 14758,
+"movil": 0.81,
+"u": "https://es.wikipedia.org/wiki/Benjamín_Netanyahu"
+},
+{
+"t": "Joel Huiqui",
+"v": 13754,
+"movil": 0.95,
+"u": "https://es.wikipedia.org/wiki/Joel_Huiqui"
+},
+{
+"t": "Asesinato de JonBenét Ramsey",
+"v": 12814,
+"movil": 0.9,
+"u": "https://es.wikipedia.org/wiki/Asesinato_de_JonBenét_Ramsey"
+},
+{
+"t": "Cayetana Álvarez de Toledo",
+"v": 12342,
+"movil": 0.79,
+"u": "https://es.wikipedia.org/wiki/Cayetana_Álvarez_de_Toledo"
+},
+{
+"t": "Don McLean",
+"v": 11225,
+"movil": 0.78,
+"u": "https://es.wikipedia.org/wiki/Don_McLean"
+},
+{
+"t": "XXX",
+"v": 10340,
+"movil": 0.98,
+"u": "https://es.wikipedia.org/wiki/XXX"
+},
+{
+"t": "Florence Cassez",
+"v": 8642,
+"movil": 0.92,
+"u": "https://es.wikipedia.org/wiki/Florence_Cassez"
+},
+{
+"t": "Pornografía",
+"v": 8455,
+"movil": 0.96,
+"u": "https://es.wikipedia.org/wiki/Pornografía"
+},
+{
+"t": "Punch (mono)",
+"v": 8137,
+"movil": 0.74,
+"u": "https://es.wikipedia.org/wiki/Punch_(mono)"
+},
+{
+"t": "Copa Mundial Femenina de Fútbol de 2027",
+"v": 7906,
+"movil": 0.64,
+"u": "https://es.wikipedia.org/wiki/Copa_Mundial_Femenina_de_Fútbol_de_2027"
+},
+{
+"t": "Ignacio Garriga",
+"v": 7857,
+"movil": 0.92,
+"u": "https://es.wikipedia.org/wiki/Ignacio_Garriga"
+},
+{
+"t": "Blanca Suárez",
+"v": 7576,
+"movil": 0.92,
+"u": "https://es.wikipedia.org/wiki/Blanca_Suárez"
+},
+{
+"t": "Nicolás Ibáñez",
+"v": 7111,
+"movil": 0.89,
+"u": "https://es.wikipedia.org/wiki/Nicolás_Ibáñez"
+},
+{
+"t": "José María Figaredo",
+"v": 6873,
+"movil": 0.9,
+"u": "https://es.wikipedia.org/wiki/José_María_Figaredo"
+},
+{
+"t": "Éric Cantona",
+"v": 6642,
+"movil": 0.8,
+"u": "https://es.wikipedia.org/wiki/Éric_Cantona"
+},
+{
+"t": "Yashar",
+"v": 6449,
+"movil": 0.82,
+"u": "https://es.wikipedia.org/wiki/Yashar"
+},
+{
+"t": "José Antonio Fernández Ordóñez",
+"v": 6435,
+"movil": 0.88,
+"u": "https://es.wikipedia.org/wiki/José_Antonio_Fernández_Ordóñez"
+},
+{
+"t": "The Game Awards",
+"v": 6374,
+"movil": 0.63,
+"u": "https://es.wikipedia.org/wiki/The_Game_Awards"
+},
+{
+"t": "Willer Ditta",
+"v": 6292,
+"movil": 0.91,
+"u": "https://es.wikipedia.org/wiki/Willer_Ditta"
+}
+],
+"descartados_bots": [],
+"dia": "2026-12-11",
+"url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/es.wikipedia/all-access/2026/12/11"
+},
+"en": {
+"lang": "en",
+"ok": true,
+"items": [
+{
+"t": "The Game Awards 2026",
+"v": 403393,
+"movil": 0.56,
+"u": "https://en.wikipedia.org/wiki/The_Game_Awards_2026"
+},
+{
+"t": "Don McLean",
+"v": 393476,
+"movil": 0.73,
+"u": "https://en.wikipedia.org/wiki/Don_McLean"
+},
+{
+"t": "Gadi Eisenkot",
+"v": 371420,
+"movil": 0.7,
+"u": "https://en.wikipedia.org/wiki/Gadi_Eisenkot"
+},
+{
+"t": "Killing of JonBenét Ramsey",
+"v": 226294,
+"movil": 0.87,
+"u": "https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey"
+},
+{
+"t": "Benjamin Netanyahu",
+"v": 206154,
+"movil": 0.73,
+"u": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu"
+},
+{
+"t": "Punch (monkey)",
+"v": 164041,
+"movil": 0.66,
+"u": "https://en.wikipedia.org/wiki/Punch_(monkey)"
+},
+{
+"t": "Eamonn Holmes",
+"v": 160008,
+"movil": 0.8,
+"u": "https://en.wikipedia.org/wiki/Eamonn_Holmes"
+},
+{
+"t": "Manni L. Perez",
+"v": 155217,
+"movil": 0.76,
+"u": "https://en.wikipedia.org/wiki/Manni_L._Perez"
+},
+{
+"t": "Deaths in 2026",
+"v": 149513,
+"movil": 0.47,
+"u": "https://en.wikipedia.org/wiki/Deaths_in_2026"
+},
+{
+"t": ".xxx",
+"v": 139573,
+"movil": 0.98,
+"u": "https://en.wikipedia.org/wiki/.xxx"
+},
+{
+"t": "Jake Dickert",
+"v": 129110,
+"movil": 0.77,
+"u": "https://en.wikipedia.org/wiki/Jake_Dickert"
+},
+{
+"t": "Killing of Jacky Jie Cai Liang",
+"v": 125990,
+"movil": 0.7,
+"u": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
+},
+{
+"t": "Avengers: Doomsday",
+"v": 116995,
+"movil": 0.69,
+"u": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+},
+{
+"t": "Tyson Fury",
+"v": 113078,
+"movil": 0.79,
+"u": "https://en.wikipedia.org/wiki/Tyson_Fury"
+},
+{
+"t": "Anthony Joshua",
+"v": 109759,
+"movil": 0.8,
+"u": "https://en.wikipedia.org/wiki/Anthony_Joshua"
+},
+{
+"t": "Ramayana (2026 film)",
+"v": 108871,
+"movil": 0.88,
+"u": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)"
+},
+{
+"t": "Grand Theft Auto VI",
+"v": 107073,
+"movil": 0.59,
+"u": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI"
+},
+{
+"t": "The Game Awards",
+"v": 89739,
+"movil": 0.53,
+"u": "https://en.wikipedia.org/wiki/The_Game_Awards"
+},
+{
+"t": "Jeff Bezos",
+"v": 84113,
+"movil": 0.76,
+"u": "https://en.wikipedia.org/wiki/Jeff_Bezos"
+},
+{
+"t": "Kelsey Grammer",
+"v": 83558,
+"movil": 0.77,
+"u": "https://en.wikipedia.org/wiki/Kelsey_Grammer"
+},
+{
+"t": "Dylan Rourke",
+"v": 80749,
+"movil": 0.78,
+"u": "https://en.wikipedia.org/wiki/Dylan_Rourke"
+},
+{
+"t": "Eetha",
+"v": 80271,
+"movil": 0.89,
+"u": "https://en.wikipedia.org/wiki/Eetha"
+},
+{
+"t": "American Pie (song)",
+"v": 79558,
+"movil": 0.67,
+"u": "https://en.wikipedia.org/wiki/American_Pie_(song)"
+},
+{
+"t": "Ansel Adams",
+"v": 76483,
+"movil": 0.85,
+"u": "https://en.wikipedia.org/wiki/Ansel_Adams"
+},
+{
+"t": "Zaire Wade",
+"v": 76133,
+"movil": 0.82,
+"u": "https://en.wikipedia.org/wiki/Zaire_Wade"
+}
+],
+"descartados_bots": [],
+"dia": "2026-12-11",
+"url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/12/11"
+}
+}
+}
