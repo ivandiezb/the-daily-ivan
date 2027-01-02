@@ -1,0 +1,3102 @@
+{
+"fecha": "2027-01-01",
+"hora": "16:50",
+"google": {
+"ES": {
+"geo": "ES",
+"url": "https://trends.google.com/trending/rss?geo=ES",
+"ok": true,
+"items": [
+{
+"t": "partido popular",
+"trafico": "500+",
+"fecha": "2027-01-01T16:30+01:00",
+"noticias": [],
+"n": 500
+},
+{
+"t": "titanic",
+"trafico": "200+",
+"fecha": "2027-01-01T16:30+01:00",
+"noticias": [
+{
+"t": "‘Doomsday’ Ties ‘Brand New Day’s Record To $700M At Domestic Box Office In 13 Days",
+"u": "https://deadline.com/2026/12/box-office-avengers-doomsday-spider-man-brand-new-day-1237260768/",
+"s": "Deadline"
+},
+{
+"t": "Weekend Box Office: Avengers: Doomsday Continues Its Reign Over Christmas Weekend",
+"u": "https://editorial.rottentomatoes.com/article/weekend-box-office-avengers-doomsday-week-2/",
+"s": "Rotten Tomatoes"
+},
+{
+"t": "‘Avengers: Doomsday’ Officially Overtakes Another James Cameron Movie 1 Day After Beating ‘Titanic’",
+"u": "https://collider.com/avengers-doomsday-overtakes-avatar-the-way-of-water-black-panther-domestic-box-office-700-million/",
+"s": "Collider"
+}
+],
+"n": 200
+},
+{
+"t": "javier calvo",
+"trafico": "1000+",
+"fecha": "2027-01-01T16:20+01:00",
+"noticias": [
+{
+"t": "De Cannes a los Oscar: cómo ‘La bola negra’ convirtió 2026 en el año de los Javis",
+"u": "https://www.hola.com/actualidad/20261229941332/la-bola-negra-los-javis-fin-romance-historia-hollywood/",
+"s": "HOLA"
+},
+{
+"t": "Javier Ambrossi (42 años), de Javier Calvo: \"Desde que lo dejamos, hemos hecho exactamente lo que nadie recomienda: vernos casi todos los días\"",
+"u": "https://www.elperiodico.com/cuore/famosos/2026/12/23/javier-ambrossi-42-anos-javier-137694632",
+"s": "El Periódico"
+},
+{
+"t": "Javier Ambrossi, sobre Javier Calvo: \"Fuimos pareja durante 13 años y tomamos la decisión de mantenernos como amigos. Lo dejamos en mitad del rodaje, pero fue un fundido a negro prolongado\"",
+"u": "https://www.instyle.es/celebrities/los-javis-fuimos-pareja-durante-13-anos-dejamos-mitad-rodaje-pero-fue-fundido-a-negro_74438",
+"s": "InStyle"
+}
+],
+"n": 1000
+},
+{
+"t": "championship",
+"trafico": "500+",
+"fecha": "2027-01-01T16:20+01:00",
+"noticias": [
+{
+"t": "Millwall v Wolverhampton Wanderers: Championship stats & head-to-head",
+"u": "https://www.bbc.com/sport/football/live/ckd77d484qxrt",
+"s": "BBC"
+},
+{
+"t": "Millwall 2-0 Wolverhampton Wanderers: Mathis Servais double steers Lions to victory",
+"u": "https://www.skysports.com/football/news/13628853/millwall-2-0-wolverhampton-wanderers-mathis-servais-double-steers-lions-to-victory",
+"s": "Sky Sports"
+},
+{
+"t": "Licensable picture: Championship - Millwall v Wolverhampton Wanderers",
+"u": "https://www.reutersconnect.com/item/championship-millwall-v-wolverhampton-wanderers/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX1VQMUVOMTExNEJVWjM",
+"s": "Reuters Connect"
+}
+],
+"n": 500
+},
+{
+"t": "robert redford",
+"trafico": "500+",
+"fecha": "2027-01-01T16:00+01:00",
+"noticias": [
+{
+"t": "The extraordinary on-screen chemistry of Jane Fonda and Robert Redford",
+"u": "https://faroutmagazine.co.uk/the-extraordinary-on-screen-chemistry-of-jane-fonda-and-robert-redford/",
+"s": "Far Out Magazine"
+},
+{
+"t": "Barefoot in the Park, Robert Redford and Jane Fonda – the perfect couple in Central Park",
+"u": "https://www.repubblica.it/en/entertainment/tv-radio/2027/01/01/news/barefoot_in_the_park_robert_redford_and_jane_fonda__the_perfect_couple_in_central_park-425838725/",
+"s": "la Repubblica"
+}
+],
+"n": 500
+},
+{
+"t": "diario sur",
+"trafico": "500+",
+"fecha": "2027-01-01T16:00+01:00",
+"noticias": [
+{
+"t": "2026 in review : railway crisis, housing debate, amnesty, and new political cycle in Spain",
+"u": "https://www.catalannews.com/culture/item/2026-in-review-railway-crisis-housing-debate-amnesty-and-new-political-cycle-in-spain",
+"s": "Catalan News"
+},
+{
+"t": "Tragedy, protest and political change",
+"u": "https://www.surinenglish.com/malaga/tragedy-protest-and-political-change-20261231095624-ga.html",
+"s": "Sur in English"
+}
+],
+"n": 500
+},
+{
+"t": "bristol city vs west ham",
+"trafico": "500+",
+"fecha": "2027-01-01T16:00+01:00",
+"noticias": [
+{
+"t": "Bristol City v West Ham United: Championship stats & head-to-head",
+"u": "https://www.bbc.com/sport/football/live/c8044nvd1nvlt",
+"s": "BBC"
+},
+{
+"t": "Bristol City v West Ham, Middlesbrough v Preston, Gabriel ‘fulfilling dream’: football news – live",
+"u": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
+"s": "The Guardian"
+},
+{
+"t": "Starting XI | Hammers make one change to start the New Year",
+"u": "https://www.whufc.com/en/news/starting-xi-or-hammers-make-one-change-to-start-the-new-year",
+"s": "West Ham United"
+}
+],
+"n": 500
+},
+{
+"t": "stargate",
+"trafico": "200+",
+"fecha": "2027-01-01T16:00+01:00",
+"noticias": [
+{
+"t": "28 Years Later, Jack O’Neill’s Best Quote In Stargate SG-1 Is Still Unmatched In The Sci-Fi Genre",
+"u": "https://www.yahoo.com/entertainment/tv/articles/28-years-later-jack-o-234521722.html",
+"s": "Yahoo"
+},
+{
+"t": "26 Years Later, Stargate SG-1's Funniest Episode Remains a Time-Travel Masterpiece",
+"u": "https://www.yahoo.com/entertainment/tv/articles/26-years-later-stargate-sg-130012156.html",
+"s": "Yahoo"
+},
+{
+"t": "De Buffy a Stargate SG-1: las series que cumplirán 30 años en 2027",
+"u": "https://www.mundoplus.tv/series/de-buffy-a-stargate-sg-1-las-series-que-cumpliran-30-anos-en-2027/",
+"s": "Mundoplus.tv"
+}
+],
+"n": 200
+},
+{
+"t": "la bola negra donde ver",
+"trafico": "200+",
+"fecha": "2027-01-01T16:00+01:00",
+"noticias": [
+{
+"t": "Con una nota de 4 estrellas sobre 5, por fin llega a 'streaming' una de las mejores películas del 2026: \"Es algo importantísimo y positivo para el cine español\"",
+"u": "https://www.sensacine.com/noticias/cine/noticia-1000239019/",
+"s": "SensaCine.com"
+},
+{
+"t": "Llega 'La bola negra' a las plataformas de España: cuándo y dónde se podrá ver la película de Los Javis precandidata a los Oscar en cinco categorías",
+"u": "https://www.abc.es/play/cine/noticias/llega-bola-negra-plataformas-espana-cuando-donde-podra-ver-pelicula-javis-20261229070000-nt.html",
+"s": "ABC"
+},
+{
+"t": "De una obra inacabada de Federico García Lorca a las puertas de los Oscar: el fenómeno de 'La bola negra' llega a Madrid con una exposición gratuita",
+"u": "https://www.mujerhoy.com/placeres/cultura/la-bola-negra-exposicion-gratuita-madrid-los-javis-lorca-20261229160000-nt.html",
+"s": "Mujerhoy"
+}
+],
+"n": 200
+},
+{
+"t": "marte",
+"trafico": "1000+",
+"fecha": "2027-01-01T15:40+01:00",
+"noticias": [
+{
+"t": "MLB Trade Landing Spots For Ketel Marte, Teoscar Hernández and More Star Hitters",
+"u": "https://bleacherreport.com/articles/25549221-mlb-trade-landing-spots-ketel-marte-teoscar-hernandez-and-more-star-hitters",
+"s": "Bleacher Report"
+},
+{
+"t": "This longstanding Braves trade rumor won't survive the lockout if it drags on",
+"u": "https://housethathankbuilt.com/longstanding-braves-trade-rumor-wont-survive-lockout-if-it-drags-on",
+"s": "House That Hank Built"
+},
+{
+"t": "10 MLB trade package predictions on our Christmas wish list",
+"u": "https://fansided.com/mlb/10-mlb-trade-package-predictions-on-our-christmas-wish-list",
+"s": "FanSided"
+}
+],
+"n": 1000
+}
+]
+},
+"US": {
+"geo": "US",
+"url": "https://trends.google.com/trending/rss?geo=US",
+"ok": true,
+"items": [
+{
+"t": "pat mcafee",
+"trafico": "500+",
+"fecha": "2027-01-01T16:30+01:00",
+"noticias": [
+{
+"t": "The best sporting events we watched in 2026, from the Olympics to NBA Finals",
+"u": "https://www.nytimes.com/athletic/7865994/2026/12/31/best-sports-games-2026-knicks-olympics-world-cup/",
+"s": "The New York Times"
+},
+{
+"t": "Alysa Liu, the Knicks and a fight at the White House headline 2026’s defining sports moments",
+"u": "https://www.nbcnews.com/sports/olympics/alysa-liu-new-york-knicks-ufc-olympics-sports-2026-rcna615263",
+"s": "NBC News"
+},
+{
+"t": "From the Azteca to AI: football delivered again in 2026, if only I could remember it",
+"u": "https://www.theguardian.com/football/2026/dec/31/football-2026-england-mexico-argentina-azteca-world-cup-arsenal-premier-league",
+"s": "The Guardian"
+}
+],
+"n": 500
+},
+{
+"t": "wake forest football",
+"trafico": "2000+",
+"fecha": "2027-01-01T16:20+01:00",
+"noticias": [
+{
+"t": "A head coach gone, a CFP game to play: What comes next for Wake Forest?",
+"u": "https://www.espn.com/college-football/story/_/id/50873591/playoff-wake-forest-whats-next-dickert",
+"s": "ESPN"
+},
+{
+"t": "Texas vs. Wake Forest odds, Rose Bowl picks, prediction, time: College Football Playoff betting preview",
+"u": "https://www.cbssports.com/betting/news/texas-vs-wake-forest-odds-rose-bowl-picks-prediction-time-college-football-playoff-betting-preview/",
+"s": "CBS Sports"
+},
+{
+"t": "Texas, Wake Forest coaches don't want Rose Bowl postponed: 'We've been waiting long enough'",
+"u": "https://www.latimes.com/sports/story/2026-12-31/rose-bowl-weather-rain-texas-wake-forest-cfp-sarkisian",
+"s": "Los Angeles Times"
+}
+],
+"n": 2000
+},
+{
+"t": "democrats",
+"trafico": "1000+",
+"fecha": "2027-01-01T16:20+01:00",
+"noticias": [
+{
+"t": "A New Dilemma for Republicans in Congress: Cooperate or Capitulate",
+"u": "https://www.nytimes.com/2027/01/01/us/republicans-majority-democrats.html",
+"s": "The New York Times"
+},
+{
+"t": "The first day of the Democratic Congress will go like this",
+"u": "https://www.politico.com/news/2027/01/01/democratic-congress-first-day-01231639",
+"s": "Politico"
+},
+{
+"t": "How the new GOP minority leaders plan to navigate the Democratic majority",
+"u": "https://www.washingtonpost.com/politics/2027/01/01/how-new-gop-minority-leaders-plan-navigate-new-democratic-majority/",
+"s": "The Washington Post"
+}
+],
+"n": 1000
+},
+{
+"t": "la tornado warning",
+"trafico": "500+",
+"fecha": "2027-01-01T16:20+01:00",
+"noticias": [
+{
+"t": "Live updates: Tornado warning issued for parts of LA County",
+"u": "https://www.nbclosangeles.com/weather-news/live-updates-los-angeles-storm-rain-winds-new-years-day/3988239/",
+"s": "NBC Los Angeles"
+},
+{
+"t": "NWS Maintains Tornado Warning for Three California Areas",
+"u": "https://peradaban.id/en/california-tornado-warning-areas",
+"s": "Peradaban.id"
+},
+{
+"t": "Severe thunderstorm warning issued for San Luis Obispo and Santa Barbara, California",
+"u": "https://cedarnews.net/newstasks/1386772/severe-thunderstorm-warning-issued-for-san-luis-obispo-and-santa-barbara-california/",
+"s": "cedarnews.net"
+}
+],
+"n": 500
+},
+{
+"t": "gio lopez",
+"trafico": "200+",
+"fecha": "2027-01-01T16:20+01:00",
+"noticias": [
+{
+"t": "Gio Lopez, Wake Forest focused on CFP goals, not Jake Dickert's exit",
+"u": "https://www.espn.com/college-football/story/_/id/50932326/gio-lopez-wake-forest-focused-cfp-not-dickert-exit",
+"s": "ESPN"
+},
+{
+"t": "Wake Forest lost its coach. Can it still win a national title?",
+"u": "https://www.nbcnews.com/sports/college-football/wake-forest-lost-coach-can-still-win-national-title-rcna616840",
+"s": "NBC News"
+},
+{
+"t": "Newsstand: Michigan's Jake Dickert hasn't had contact with Wake Forest players since hire",
+"u": "https://www.on3.com/teams/michigan-wolverines/news/newsstand-michigans-jake-dickert-hasnt-had-contact-with-wake-forest-players-since-hire/",
+"s": "On3"
+}
+],
+"n": 200
+},
+{
+"t": "yellowjackets",
+"trafico": "500+",
+"fecha": "2027-01-01T16:20+01:00",
+"noticias": [
+{
+"t": "Yellowjackets serves up a nightmare with a side of diminishing returns",
+"u": "https://www.avclub.com/yellowjackets-recap-season-4-episode-7-oops-all-berries",
+"s": "A.V. Club"
+},
+{
+"t": "Christina Ricci’s (Very) R-Rated 4-Part Thriller Is Officially Still a Paramount+ Hit",
+"u": "https://collider.com/yellowjackets-final-season-streaming-hit-paramount-plus/",
+"s": "Collider"
+},
+{
+"t": "Ella Purnell's (Very) R-Rated 4-Part Thriller Is Officially a Streaming Smash",
+"u": "https://www.yahoo.com/entertainment/tv/articles/ella-purnells-very-r-rated-233020727.html",
+"s": "Yahoo"
+}
+],
+"n": 500
+},
+{
+"t": "debt",
+"trafico": "200+",
+"fecha": "2027-01-01T16:20+01:00",
+"noticias": [
+{
+"t": "Couple $1M in Debt Defends ‘Polarizing’ Decision to Take on More Debt with Purchase of House and Car (Exclusive)",
+"u": "https://people.com/couple-1-million-in-debt-defends-polarizing-decision-to-take-on-more-debt-exclusive-12386985",
+"s": "People.com"
+},
+{
+"t": "Wall Street’s 2027 Risks to Watch Span AI Chaos to Debt Crisis",
+"u": "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump",
+"s": "Bloomberg.com"
+},
+{
+"t": "The Stock Market Is Flashing a Rare Warning Heading Into 2027. Here's What History Says Could Happen Next.",
+"u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-flashing-rare-warning-134002951.html",
+"s": "Yahoo Finance"
+}
+],
+"n": 200
+},
+{
+"t": "birmingham vs portsmouth",
+"trafico": "200+",
+"fecha": "2027-01-01T16:20+01:00",
+"noticias": [
+{
+"t": "Birmingham City v Portsmouth: Championship stats & head-to-head",
+"u": "https://www.bbc.com/sport/football/live/c6m22910xx3xt",
+"s": "BBC"
+},
+{
+"t": "Preview: Birmingham City vs Portsmouth - prediction, team news, lineups",
+"u": "https://www.sportsmole.co.uk/football/birmingham-city/preview/birmingham-vs-portsmouth-prediction-team-news-lineups_612110.html",
+"s": "Sports Mole"
+},
+{
+"t": "EFL Streams!Soccer:Birmingham vs Portsmouth LIVE Streams ON TV CHANNEL",
+"u": "https://buttondown.com/aznewz/archive/efl-streamssoccerbirmingham-vs-portsmouth-live/",
+"s": "Buttondown"
+}
+],
+"n": 200
+},
+{
+"t": "derby county vs blackburn rovers",
+"trafico": "200+",
+"fecha": "2027-01-01T16:20+01:00",
+"noticias": [
+{
+"t": "Derby County v Blackburn Rovers: Championship stats & head-to-head",
+"u": "https://www.bbc.com/sport/football/live/ckzddlgvqv6rt",
+"s": "BBC"
+},
+{
+"t": "Preview: Derby County vs Blackburn Rovers - prediction, team news, lineups",
+"u": "https://www.sportsmole.co.uk/football/derby-county/preview/derby-vs-blackburn-prediction-team-news-lineups_612059.html",
+"s": "Sports Mole"
+},
+{
+"t": "Johnson hopeful of returning duo for Rams test",
+"u": "https://www.rovers.co.uk/news/2026/december/31/johnson-hopeful-of-returning-duo-for-rams-test",
+"s": "Blackburn Rovers Football Club"
+}
+],
+"n": 200
+},
+{
+"t": "christina ricci",
+"trafico": "200+",
+"fecha": "2027-01-01T16:10+01:00",
+"noticias": [
+{
+"t": "Christina Ricci Says Her “Lack Of Shame” Made People “Uncomfortable” During Topless ‘Yellowjackets’ Scene",
+"u": "https://deadline.com/2027/01/christina-ricci-uncomfortable-topless-yellowjackets-scene-1237261037/",
+"s": "Deadline"
+},
+{
+"t": "Christina Ricci Discusses Her Topless Yellowjackets Scene",
+"u": "https://karlobag.eu/en/entertainment/christina-ricci-on-her-topless-yellowjackets-scene-and-the-unexpected-reaction-f-c58t1/",
+"s": "KarloBag.eu"
+},
+{
+"t": "Christina Ricci stayed naked between takes on Yellowjackets – and was told it made people uneasy",
+"u": "https://www.thepinknews.com/2027/01/01/christina-ricci-yellowjackets-topless-scene-uncomfortable/",
+"s": "PinkNews"
+}
+],
+"n": 200
+}
+]
+},
+"GB": {
+"geo": "GB",
+"url": "https://trends.google.com/trending/rss?geo=GB",
+"ok": true,
+"items": [
+{
+"t": "alexander-arnold comeback anfield 2027",
+"trafico": "200+",
+"fecha": "2027-01-01T16:30+01:00",
+"noticias": [
+{
+"t": "Trent Alexander Arnold 'set for shock full-time position change at Real Madrid' with Jose Mourinho ‘convinced’ over role",
+"u": "https://www.thesun.co.uk/sport/41573104/trent-alexander-arnold-real-madrid-liverpool-jose-mourinho/",
+"s": "The Sun"
+},
+{
+"t": "Trent Alexander-Arnold: Jose Mourinho makes COMPLETE U-turn on Real Madrid flop",
+"u": "https://www.teamtalk.com/news/jose-mourinho-trent-alexander-arnold-real-madrid-u-turn",
+"s": "TEAMtalk"
+},
+{
+"t": "Jose Mourinho Ignores Jurgen Klopp Warning With ‘New Trent Alexander-Arnold Plan’",
+"u": "https://www.si.com/soccer/jose-mourinho-jurgen-klopp-warning-new-trent-alexander-arnold-plan",
+"s": "Sports Illustrated"
+}
+],
+"n": 200
+},
+{
+"t": "reading fc",
+"trafico": "500+",
+"fecha": "2027-01-01T16:20+01:00",
+"noticias": [
+{
+"t": "Uncertain futures for Connell and others going into January",
+"u": "https://www.barnsleychronicle.com/article/37847/uncertain-futures-for-connell-and-others-going-into-january",
+"s": "Barnsley Chronicle"
+},
+{
+"t": "'That's the frustration': Duff window update as City Connell talk grows",
+"u": "https://www.thetelegraphandargus.co.uk/sport/sportlatest/26854620.bradford-city-linked-move-barnsleys-luca-connell/",
+"s": "Telegraph and Argus"
+},
+{
+"t": "Pompey transfer rivals make admission amid battle for former Celtic midfielder",
+"u": "https://www.portsmouth.co.uk/sport/football/portsmouth-fc/portsmouth-transfer-rivals-bradford-make-admission-amid-battle-for-former-celtic-and-bolton-midfielders-signature-9535008",
+"s": "Portsmouth News"
+}
+],
+"n": 500
+},
+{
+"t": "valentín castellanos",
+"trafico": "200+",
+"fecha": "2027-01-01T16:20+01:00",
+"noticias": [
+{
+"t": "Ollie Scarles is on a redemption arc – and so are West Ham - The Athletic",
+"u": "https://www.nytimes.com/athletic/7896787/2026/12/30/west-ham-ollie-scarles/",
+"s": "The New York Times"
+},
+{
+"t": "Southampton 0-3 West Ham: Tomas Soucek scores twice as Hammers see off Saints",
+"u": "https://www.bbc.com/sport/football/live/c6399nenzn13t",
+"s": "BBC"
+},
+{
+"t": "West Ham beat Southampton; Burnley claim first home win of 2026; Stoke go second - as it happened",
+"u": "https://www.bbc.co.uk/sport/football/live/c6x2wexw93v2t",
+"s": "BBC"
+}
+],
+"n": 200
+},
+{
+"t": "l f c news",
+"trafico": "100+",
+"fecha": "2027-01-01T16:20+01:00",
+"noticias": [
+{
+"t": "LFC injury update: News on Barcola, Gakpo, Munoz, Van Dijk and more",
+"u": "https://www.liverpoolfc.com/news/lfc-injury-update-barcola-gakpo-munoz-van-dijk-more",
+"s": "Liverpool FC"
+},
+{
+"t": "Virgil Van Dijk to miss three more Liverpool games with knee injury",
+"u": "https://www.thetimes.com/sport/football/article/virgil-van-dijk-miss-three-liverpool-games-knee-injury-recovery-9nfl5l3g8",
+"s": "The Times"
+},
+{
+"t": "Andoni Iraola reveals new Liverpool worry in five-man injury update",
+"u": "https://www.standard.co.uk/sport/football/liverpool-fc-milos-kerkez-injury-latest-iraola-barcola-van-dijk-b1310860.html",
+"s": "London Evening Standard"
+}
+],
+"n": 100
+},
+{
+"t": "aaron ramsey",
+"trafico": "500+",
+"fecha": "2027-01-01T16:10+01:00",
+"noticias": [
+{
+"t": "Bristol City: Aaron Ramsey excited by quality at his disposal",
+"u": "https://www.bbc.co.uk/sport/football/articles/cq622g7znjrjo",
+"s": "BBC"
+},
+{
+"t": "Ramsey appointed Head Coach",
+"u": "https://www.bcfc.co.uk/city-men-news/ramsey-appointed-head-coach/",
+"s": "Bristol City FC"
+},
+{
+"t": "Aaron Ramsey Departs Oxford United",
+"u": "https://www.oufc.co.uk/news/aaron-ramsey-departs-oxford-united",
+"s": "Oxford United Football Club"
+}
+],
+"n": 500
+},
+{
+"t": "myles lewis-skelly",
+"trafico": "500+",
+"fecha": "2027-01-01T16:10+01:00",
+"noticias": [
+{
+"t": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
+"u": "https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo",
+"s": "BBC"
+},
+{
+"t": "Does Mikel Arteta trust young Arsenal players? Lewis-Skelly case offers clues",
+"u": "https://www.espn.co.uk/football/story/_/id/50809611/arsenal-mikel-arteta-myles-lewis-skelly",
+"s": "ESPN"
+},
+{
+"t": "Chelsea and Manchester United told to go all out for 11-cap England star",
+"u": "https://talksport.com/football/4796053/chelsea-manchester-united-transfer-arsenal-myles-lewis-skelly/",
+"s": "talkSPORT"
+}
+],
+"n": 500
+},
+{
+"t": "west yorkshire police",
+"trafico": "500+",
+"fecha": "2027-01-01T16:10+01:00",
+"noticias": [
+{
+"t": "Five arrests after man fatally injured near park",
+"u": "https://www.bbc.co.uk/news/articles/c6744qeq2v5lo",
+"s": "BBC"
+},
+{
+"t": "New Year’s Day murder investigation launched as man, 20, dies and five arrested",
+"u": "https://www.yorkshirepost.co.uk/news/crime/new-years-day-murder-investigation-launched-in-leeds-as-man-20-dies-and-five-arrested-9535378",
+"s": "Yorkshire Post"
+},
+{
+"t": "Man, 20, dies after ‘stabbing’ in park in UK city – as five arrested",
+"u": "https://www.thesun.co.uk/news/41579645/man-dies-stabbing-park/",
+"s": "The Sun"
+}
+],
+"n": 500
+},
+{
+"t": "darts results today",
+"trafico": "200+",
+"fecha": "2027-01-01T16:10+01:00",
+"noticias": [
+{
+"t": "World Darts Championship 2027 LIVE: Ryan Joyce beats Dave Chisnall - scores, results & updates",
+"u": "https://www.bbc.co.uk/sport/darts/live/crwy478ggydlt",
+"s": "BBC"
+},
+{
+"t": "PDC Darts | Darts Live Scores, Darts Results & Darts Tickets",
+"u": "https://www.pdc.tv/news/2026/december/30/Humphries-anderson-smith-complete-quarter-final-line-up/",
+"s": "PDC"
+},
+{
+"t": "World Darts Championship: Luke Humphries cruises through to quarter-finals as Ryan Joyce holds off epic Dave Chisnall comeback",
+"u": "https://www.skysports.com/darts/news/13628630/world-darts-championship-luke-humphries-cruises-through-to-quarter-finals-as-ryan-joyce-holds-off-epic-dave-chisnall-comeback",
+"s": "Sky Sports"
+}
+],
+"n": 200
+},
+{
+"t": "efl",
+"trafico": "200+",
+"fecha": "2027-01-01T16:10+01:00",
+"noticias": [
+{
+"t": "EFL preview: New year, new beginnings?",
+"u": "https://www.bbc.co.uk/sport/football/articles/cjn55xl17nl4o",
+"s": "BBC"
+},
+{
+"t": "EFL preview: Goodbye or good riddance to 2026? • BCE Football News",
+"u": "https://b-c-e.us/news/soccer/article.php?id=efl-preview-goodbye-or-good-riddance-to-2026",
+"s": "b-c-e.us"
+},
+{
+"t": "Solly March joins the Addicks",
+"u": "https://www.cafc.co.uk/news/solly-march-joins-addicks",
+"s": "Charlton Athletic Football Club"
+}
+],
+"n": 200
+},
+{
+"t": "tan qindong medicinal liquor case",
+"trafico": "100+",
+"fecha": "2027-01-01T16:10+01:00",
+"noticias": [
+{
+"t": "Death of doctor jailed by China for criticising traditional medicine sparks grief and anger",
+"u": "https://www.theguardian.com/world/2027/jan/01/tan-qindong-death-chinese-doctor-outpouring-sadness-china",
+"s": "The Guardian"
+},
+{
+"t": "Death of doctor arrested over ‘poison’ post revives rule-of-law debate in China",
+"u": "https://www.scmp.com/news/china/politics/article/3380027/death-doctor-arrested-over-poison-liquor-post-revives-rule-law-debate-china",
+"s": "South China Morning Post"
+},
+{
+"t": "Obituary: Tan Qindong, Doctor Detained Over Tonic Criticism, Dies at 47",
+"u": "https://www.caixinglobal.com/2026-12-30/obituary-tan-qindong-doctor-detained-over-tonic-criticism-dies-at-47-102520538.html",
+"s": "Caixin Global"
+}
+],
+"n": 100
+}
+]
+},
+"FR": {
+"geo": "FR",
+"url": "https://trends.google.com/trending/rss?geo=FR",
+"ok": true,
+"items": [
+{
+"t": "al-nassr fc – al-hilal",
+"trafico": "200+",
+"fecha": "2027-01-01T16:40+01:00",
+"noticias": [
+{
+"t": "Al Nassr vs Al Hilal: Saudi Pro League stats & head-to-head",
+"u": "https://www.bbc.com/sport/football/live/c8lyye3l9rzkt",
+"s": "BBC"
+},
+{
+"t": "Taib Fears Al Hilal's Variety and Picks Summerville and Felix",
+"u": "https://jadwallive.com/en/news/23951",
+"s": "jadwallive.com"
+},
+{
+"t": "From the Premier League: English storm threatens Ronaldo in Riyadh derby",
+"u": "https://www.goal.com/en/news/from-the-premier-league-english-storm-threatens-ronaldo-in-riyadh-derby/blta304ab0e36b667c2",
+"s": "Goal.com"
+}
+],
+"n": 200
+},
+{
+"t": "evenement 2027",
+"trafico": "500+",
+"fecha": "2027-01-01T16:30+01:00",
+"noticias": [
+{
+"t": "Que va-t-il se passer en 2027 ? Le calendrier des événements (prévisibles) de l’année",
+"u": "https://www.lemonde.fr/les-envies-du-monde/article/2027/01/01/que-va-t-il-se-passer-en-2027-le-calendrier-des-evenements-previsibles-de-l-annee_6827209_6024727.html",
+"s": "Le Monde.fr"
+},
+{
+"t": "Election présidentielle, Coupe du monde de rugby, éclipse solaire... Les vingt-sept événements qui rythmeront l'année 2027",
+"u": "https://www.franceinfo.fr/societe/election-presidentielle-coupe-du-monde-de-rugby-eclipse-solaire-les-vingt-sept-evenements-qui-rythmeront-l-annee-2027_8333631.html",
+"s": "franceinfo"
+},
+{
+"t": "Les 10 événements marquants de 2027 : Paul Seixas a rendez-vous avec le monde chez lui en Haute-Savoie",
+"u": "https://www.lequipe.fr/Cyclisme-sur-route/Actualites/Les-10-evenements-marquants-de-2027-paul-seixas-a-rendez-vous-avec-le-monde-chez-lui-en-haute-savoie/1754075",
+"s": "L'Équipe"
+}
+],
+"n": 500
+},
+{
+"t": "ross smith",
+"trafico": "500+",
+"fecha": "2027-01-01T16:30+01:00",
+"noticias": [
+{
+"t": "World Darts Championship 2027 LIVE: Gary Anderson vs Ross Smith in quarter-finals - scores, results & updates",
+"u": "https://www.bbc.com/sport/darts/live/cjvg2v5dypyxt",
+"s": "BBC"
+},
+{
+"t": "PDC world darts quarter-finals: Anderson v Smith, Joyce sails past Soutar, and more – live",
+"u": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
+"s": "The Guardian"
+},
+{
+"t": "World Darts Championship LIVE! Luke Littler, Luke Humphries, Gary Anderson in quarter-final action at Alexandra Palace",
+"u": "https://www.skysports.com/darts/live-blog/13628868/world-darts-championship-live-luke-littler-luke-humphries-gary-anderson-in-quarter-final-action-at-alexandra-palace",
+"s": "Sky Sports"
+}
+],
+"n": 500
+},
+{
+"t": "tommy haas",
+"trafico": "200+",
+"fecha": "2027-01-01T16:30+01:00",
+"noticias": [
+{
+"t": "Novak Djokovic fears for Jannik Sinner as he warns of 'great challenge' due to 'delicate situation'",
+"u": "https://www.tennis365.com/tennis-news/novak-djokovic-fears-jannik-sinner-warns-great-challenge-delicate-situation",
+"s": "Tennis365"
+},
+{
+"t": "No Australian Open, no Indian Wells? Jannik Sinner's injury absence threatens to extend into spring",
+"u": "https://tennisuptodate.com/atp/no-australian-open-no-indian-wells-jannik-sinners-injury-absence-threatens-to-extend-into-spring",
+"s": "Tennisuptodate.com"
+},
+{
+"t": "“It’s not looking likely”: Haas does not expect Sinner at Indian Wells in March",
+"u": "https://www.tennismajors.com/atp/its-not-looking-likely-haas-does-not-expect-sinner-at-indian-wells-in-march-868705.html",
+"s": "Tennis Majors"
+}
+],
+"n": 200
+},
+{
+"t": "championship",
+"trafico": "200+",
+"fecha": "2027-01-01T16:30+01:00",
+"noticias": [
+{
+"t": "Steve Sarkisian Belives Texas Has Become a Championship Program",
+"u": "https://sports.yahoo.com/college-football/articles/steve-sarkisian-belives-texas-become-203001898.html",
+"s": "Yahoo Sports"
+},
+{
+"t": "Steve Sarkisian Belives Texas Has Become a Championship Program",
+"u": "https://www.si.com/college/texas/football/steve-sarkisian-belives-texas-has-become-a-championship-program",
+"s": "Sports Illustrated"
+},
+{
+"t": "Game Preview: Patriots vs. Broncos | NFL Week 17",
+"u": "https://www.patriots.com/news/game-preview-patriots-vs-broncos-nfl-week-17",
+"s": "Patriots.com"
+}
+],
+"n": 200
+},
+{
+"t": "baptiste veistroffer",
+"trafico": "200+",
+"fecha": "2027-01-01T16:30+01:00",
+"noticias": [
+{
+"t": "Cyclisme. Mascotte du Tour de France 2026, le Morbihannais Baptiste Veistroffer a avalé plus de 35 000 kilomètres au cours de l’année",
+"u": "https://www.ouest-france.fr/sport/cyclisme/cyclisme-mascotte-du-tour-de-france-2026-le-morbihannais-baptiste-veistroffer-a-avale-plus-de-35-000-kilometres-au-cours-de-lannee-303e011c-05f3-11f2-8d15-f9bf5d599aa3",
+"s": "Ouest-France"
+},
+{
+"t": "38 340 km avalés, 371 sorties et 1104 heures sur la selle : Baptiste Veistroffer, le plus gros rouleur de l'année 2026",
+"u": "https://www.lequipe.fr/Cyclisme-sur-route/Actualites/38-340-km-avales-371-sorties-et-1104-heures-sur-la-selle-baptiste-veistroffer-le-plus-gros-rouleur-de-l-annee-2026/1754113",
+"s": "L'Équipe"
+},
+{
+"t": "Près de 49 journées complètes à pédaler, 38 524 kilomètres au compteur : les chiffres vertigineux de la saison 2026 de Baptiste Veistroffer",
+"u": "https://www.letelegramme.fr/sports/cyclisme/toutes-les-infos/pres-de-49-journees-completes-a-pedaler-38-524-kilometres-au-compteur-les-chiffres-vertigineux-de-la-saison-2026-de-baptiste-veistroffer-7187611.php",
+"s": "Le Télégramme"
+}
+],
+"n": 200
+},
+{
+"t": "wycombe – leicester",
+"trafico": "200+",
+"fecha": "2027-01-01T16:30+01:00",
+"noticias": [
+{
+"t": "Wycombe Wanderers v Leicester City: League One stats & head-to-head",
+"u": "https://www.bbc.com/sport/football/live/cjr446dwkkkzt",
+"s": "BBC"
+},
+{
+"t": "Leicester City Injury Blow Ahead Of New Year's Day Trip",
+"u": "https://footballlowdown.com/leicester-city-injury-blow-ahead-of-new-years-day-trip/",
+"s": "Football Lowdown"
+},
+{
+"t": "Wycombe Wanderers vs Leicester City: Joslin on the Foxes' 'threat and quality'",
+"u": "https://www.bucksfreepress.co.uk/highwycombe/26854258.wycombe-aware-leicesters-quality-ahead-adams-park-clash/",
+"s": "Bucks Free Press"
+}
+],
+"n": 200
+},
+{
+"t": "virginie efira",
+"trafico": "1000+",
+"fecha": "2027-01-01T16:20+01:00",
+"noticias": [
+{
+"t": "Virginie Efira dans Rendez-vous en terre inconnue : \"Un jour, j'ai désobéi et ça m'a fait du bien\", l'actrice n'en pouvait plus des conditions de tournage avec Frédéric Lopez en Mongolie",
+"u": "https://www.telestar.fr/actu_tv/virginie-efira-dans-rendez-vous-en-terre-inconnue-un-jour-jai-desobei-et-ca-ma-fait-du-bien-lactrice-nen-pouvait-plus-des-conditions-de-tournage-avec-frederic-lopez-en-mongolie-1801212",
+"s": "Télé Star"
+},
+{
+"t": "Virginie Efira : 16 ans après, son record reste inégalé dans Rendez-vous en terre inconnue",
+"u": "https://toutelatele.ouest-france.fr/virginie-efira-16-ans-apres-son-record-reste-inegale-dans-rendez-vous-en-terre-inconnue-192525",
+"s": "Ouest-France"
+},
+{
+"t": "Virginie Efira, l’IA, Francis Halzen... les gagnant(e)s de l’année 2026",
+"u": "https://www.lesoir.be/790357/article/2026-12-26/virginie-efira-lia-francis-halzen-les-gagnantes-de-lannee-2026",
+"s": "Le Soir"
+}
+],
+"n": 1000
+},
+{
+"t": "pétrole",
+"trafico": "500+",
+"fecha": "2027-01-01T16:20+01:00",
+"noticias": [
+{
+"t": "Carburants : peut-on espérer une baisse des prix à la pompe en 2027 ?",
+"u": "https://www.lepoint.fr/economie/carburants-peut-on-esperer-une-baisse-des-prix-a-la-pompe-en-2027-OWMPCWCR35CA7O7D45APNRJC24/",
+"s": "Le Point"
+},
+{
+"t": "C'était un \"petit prix à payer\" pour Trump: propulsés par la guerre au Moyen-Orient, les cours du pétrole ont bondi de plus de 40% en 2026 (mais l'offre devrait devenir excédentaire en 2027)",
+"u": "https://www.bfmtv.com/economie/entreprises/energie/c-etait-un-petit-prix-a-payer-pour-trump-propulses-par-la-guerre-au-moyen-orient-les-cours-du-petrole-ont-bondi-de-plus-de-40-en-2026-mais-l-offre-devrait-devenir-excedentaire-en-2027_AD-202701010242.html",
+"s": "BFM"
+},
+{
+"t": "Les prix du pétrole ont bondi de plus de 40 % en 2026, principalement en raison de la guerre au Moyen-Orient",
+"u": "https://www.lefigaro.fr/flash-eco/les-prix-du-petrole-ont-bondi-de-plus-de-40-en-2026-principalement-en-raison-de-la-guerre-au-moyen-orient-20261231",
+"s": "Le Figaro"
+}
+],
+"n": 500
+},
+{
+"t": "eliesse ben seghir",
+"trafico": "200+",
+"fecha": "2027-01-01T16:10+01:00",
+"noticias": [
+{
+"t": "Le directeur sportif du Bayer Leverkusen Simon Rolfes envisage de prêter Eliesse Ben Seghir cet hiver : « Il doit jouer »",
+"u": "https://www.lequipe.fr/Football/Actualites/Le-directeur-sportif-du-bayer-leverkusen-simon-rolfes-envisage-de-preter-eliesse-ben-seghir-cet-hiver-il-doit-jouer/1753314",
+"s": "L'Équipe"
+},
+{
+"t": "Walid Regragui relance la piste Eliesse Ben Seghir à Rennes",
+"u": "https://africafoot.com/walid-regragui-relance-la-piste-eliesse-ben-seghir-a-rennes/",
+"s": "AfricaFoot"
+},
+{
+"t": "Suivi par le RC Lens, Eliesse Ben Seghir a le feu vert de Leverkusen pour partir en prêt",
+"u": "https://www.lensois.com/suivi-par-le-rc-lens-eliesse-ben-seghir-a-le-feu-vert-de-leverkusen-pour-partir-en-pret/",
+"s": "Lensois.com"
+}
+],
+"n": 200
+}
+]
+},
+"DE": {
+"geo": "DE",
+"url": "https://trends.google.com/trending/rss?geo=DE",
+"ok": true,
+"items": [
+{
+"t": "darts liveticker",
+"trafico": "200+",
+"fecha": "2027-01-01T16:30+01:00",
+"noticias": [
+{
+"t": "Liveticker Gary Anderson - Ross Smith 2:5 | Viertelfinale, PDC Weltmeisterschaft 2027",
+"u": "https://www.sport.de/darts/pdc-weltmeisterschaft/ma12758586/gary-anderson_ross-smith/liveticker/",
+"s": "sport.de"
+},
+{
+"t": "Darts-WM: Ab heute gibt es zwei Änderungen",
+"u": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2027/01/darts-wm-ab-heute-gibt-es-zwei-aenderungen",
+"s": "SPORT1"
+},
+{
+"t": "Datrts-WM: Viertelfinale JETZT im Live-Ticker! Anderson träumt vom dritten WM-Titel!",
+"u": "https://sportbild.bild.de/sportmix/darts/datrts-wm-viertelfinale-jetzt-im-live-ticker-anderson-traeumt-vom-dritten-wm-titel-6b37a4e65a25007e0a373d99",
+"s": "Sport Bild"
+}
+],
+"n": 200
+},
+{
+"t": "konrad adenauer",
+"trafico": "200+",
+"fecha": "2027-01-01T16:30+01:00",
+"noticias": [
+{
+"t": "Konrad Adenauers Liebesbriefe: Sie war knapp 50 Jahre jünger. Er litt wie ein Hund",
+"u": "https://www.spiegel.de/panorama/konrad-adenauer-liebesbriefe-aufgetaucht-sie-war-knapp-50-jahre-juenger-a-0f68a148-d3b9-45e1-bf40-471b338fd46d",
+"s": "Spiegel"
+},
+{
+"t": "Neues Buch über den früheren Kanzler Briefe enthüllen Adenauers Liebe zu einer fast 50 Jahre jüngeren Frau",
+"u": "https://www.tagesspiegel.de/gesellschaft/neues-buch-uber-den-fruheren-kanzler-briefe-enthullen-adenauers-liebe-zu-einer-fast-50-jahre-jungeren-frau-16473682.html",
+"s": "Tagesspiegel"
+},
+{
+"t": "„Du gefielst mir als unreifes, junges Ding“",
+"u": "https://www.bild.de/politik/inland/adenauer-liebte-fast-50-jahre-juengere-nachbarstochter-du-gefielst-mir-als-unreifes-junges-ding-6b37a38b0547fc4e3fd4c08b",
+"s": "BILD"
+}
+],
+"n": 200
+},
+{
+"t": "schnee",
+"trafico": "200000+",
+"fecha": "2027-01-01T16:20+01:00",
+"noticias": [
+{
+"t": "WetterTicker: Sturmtief bringt am Neujahrstag Sturm und Schnee",
+"u": "https://www.wetteronline.de/wetterticker/wetterticker-sturmtief-bringt-am-neujahrstag-sturm-und-schnee--b113c3b0-882c-4e95-a561-b012a5a643c6",
+"s": "WetterOnline"
+},
+{
+"t": "Stürmisch, teils weiß und glatt - so startet das Wetterjahr",
+"u": "https://home.1und1.de/magazine/panorama/videos/wetter/stuermisch-teils-weiss-glatt-wetterjahr-43105320",
+"s": "1&1"
+},
+{
+"t": "Schnee und Frost im neuen Jahr: Winter meldet sich in NRW zurück",
+"u": "https://www1.wdr.de/nrw/wetter/wetter-silvester-neujahr-104.html",
+"s": "WDR"
+}
+],
+"n": 200000
+},
+{
+"t": "liv morgan",
+"trafico": "200+",
+"fecha": "2027-01-01T16:20+01:00",
+"noticias": [
+{
+"t": "Update on Bayley’s WWE status following MSG house show match change",
+"u": "https://www.f4wonline.com/news/wwe/bayley-wwe-status-update-msg-match-change/",
+"s": "F4W/WON"
+},
+{
+"t": "If Bayley isn’t going to AEW…",
+"u": "https://tjrwrestling.net/feature/if-bayley-isnt-going-to-aew/",
+"s": "TJR Wrestling"
+},
+{
+"t": "Bayley Has A Significant Number Of Supporters Backstage In WWE",
+"u": "https://www.fightful.com/wrestling/346353-bayley/",
+"s": "Fightful"
+}
+],
+"n": 200
+},
+{
+"t": "ulm",
+"trafico": "200+",
+"fecha": "2027-01-01T16:20+01:00",
+"noticias": [
+{
+"t": "Polizei und Feuerwehr ziehen erste Bilanz der Silvesternacht: Brand in Discounter ausgebrochen",
+"u": "https://www.swr.de/swraktuell/baden-wuerttemberg/mehrere-braende-silvester-feuerwehr-polizei-100.html",
+"s": "SWR"
+},
+{
+"t": "Silvesternacht: Mehrere Brände in BW, Kleinkind in Ulm durch Feuerwerkskörper verletzt",
+"u": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-bw-silvesternacht-mehrere-braende-in-bw-in-weinheim-brennt-ein-discounter-100.html",
+"s": "tagesschau.de"
+},
+{
+"t": "Jahreswechsel in Ulm: Wo sind die Ulmer alle? Streifzug durch eine merkwürdige Silvesternacht",
+"u": "https://www.swp.de/lokales/ulm/jahreswechsel-in-ulm-wo-sind-die-ulmer-alle-streifzug-durch-eine-merkwuerdige-silvesternacht-79911160.html",
+"s": "swp.de"
+}
+],
+"n": 200
+},
+{
+"t": "nürnberg",
+"trafico": "2000+",
+"fecha": "2027-01-01T16:20+01:00",
+"noticias": [
+{
+"t": "Mann stirbt nach Schlag in Silvesternacht in Nürnberg +++ Kugelbombe tötet Mann in Brandenburg",
+"u": "https://www.rnd.de/panorama/silvester-newsblog-2026-kugelbombe-toetet-mann-in-brandenburg-HM2GJB7XR5FP3O5EBD3AMTD3MA.html",
+"s": "RND.de"
+},
+{
+"t": "Mann nach Schlag in der Silvesternacht für hirntot erklärt",
+"u": "https://www.br.de/nachrichten/bayern/nuernberg-mann-nach-schlag-in-der-silvesternacht-fuer-hirntot-erklaert,VfTrwBg",
+"s": "BR"
+},
+{
+"t": "Silvester 2026/2027 im Liveticker: Nürnberg: Junge Männer prügeln 48-Jährigen hirntot – Mordkommission ermittelt",
+"u": "https://www.rtl.de/news/silvester-2026-2027-im-liveticker-strassburger-muenster-nach-allahu-akbar-ruf-evakuiert-id31684190.html",
+"s": "RTL.de"
+}
+],
+"n": 2000
+},
+{
+"t": "wrexham – bolton",
+"trafico": "200+",
+"fecha": "2027-01-01T16:20+01:00",
+"noticias": [
+{
+"t": "Ben Whiteman: Always available midfielder loving life at Wrexham",
+"u": "https://www.bbc.com/sport/football/articles/cqgmm8ljjz2xo",
+"s": "BBC"
+},
+{
+"t": "Wrexham vs Bolton - Prediction, where to watch, kick-off time and line-ups 01-01-2027",
+"u": "https://onefootball.com/en/betting/predictions/wrexham-vs-bolton-01-01-2027",
+"s": "OneFootball"
+},
+{
+"t": "TEAM NEWS | Hope offered on Luca Stephenson injury for Bolton Wanderers",
+"u": "https://www.theboltonnews.co.uk/sport/26858438.wrexham-v-bolton-wanderers---latest-team-news-update/",
+"s": "The Bolton News"
+}
+],
+"n": 200
+},
+{
+"t": "alexander dobrindt",
+"trafico": "500+",
+"fecha": "2027-01-01T16:20+01:00",
+"noticias": [
+{
+"t": "Mehr als 1,5 Millionen Menschen unterzeichnen Aufruf für Böllerverbot",
+"u": "https://www.spiegel.de/panorama/boellerverbot-mehr-als-1-5-millionen-menschen-unterzeichnen-aufruf-a-c73c6dec-5527-4f99-a631-d2748fe4b8d0",
+"s": "Spiegel"
+},
+{
+"t": "Silvester-Bilanz: „Chaos zum Jahreswechsel ist keine höhere Gewalt\"",
+"u": "https://www.duh.de/presse/pressemitteilungen/pressemitteilung/deutsche-umwelthilfe-zu-silvesternacht-chaos-zum-jahreswechsel-ist-keine-hoehere-gewalt-dobrindt/",
+"s": "Deutsche Umwelthilfe e.V."
+},
+{
+"t": "Böllerverbot zu Silvester: Immer mehr Menschen sind dafür",
+"u": "https://www.mdr.de/nachrichten/deutschland/politik/boellerverbot-feuerwerk-raketen-verbieten-tradition-,boeller-verbot-silvester-feuerwerk-mdrfragt-100.html",
+"s": "MDR.de"
+}
+],
+"n": 500
+},
+{
+"t": "torwart",
+"trafico": "1000+",
+"fecha": "2027-01-01T16:10+01:00",
+"noticias": [
+{
+"t": "Ehefrau des verstorbenen Torwarts Diógenes erhebt Vorwürfe gegen Bootsführer",
+"u": "https://www.spiegel.de/sport/fussball/fc-santos-torwart-diogenes-vinicius-da-silva-stirbt-bei-bootsunglueck-ehefrau-erhebt-vorwuerfe-a-7b7fac56-e5e5-401b-9836-b3bf4caee6a1",
+"s": "Spiegel"
+},
+{
+"t": "Diógenes-Tod: Witwe erhebt Vorwürfe gegen Bootskapitän",
+"u": "https://www.sport1.de/news/internationaler-fussball/2027/01/diogenes-tod-witwe-erhebt-vorwuerfe-gegen-bootskapitaen",
+"s": "SPORT1"
+},
+{
+"t": "Santos-Torwart und Sohn sind tot: Überlebende Ehefrau erhebt nach tödlichem Bootsunfall schwere Vorwürfe",
+"u": "https://www.n-tv.de/sport/fussball/Ueberlebende-Ehefrau-erhebt-nach-toedlichem-Bootsunfall-schwere-Vorwuerfe-id31693695.html",
+"s": "n-tv.de"
+}
+],
+"n": 1000
+},
+{
+"t": "ios",
+"trafico": "500+",
+"fecha": "2027-01-01T16:10+01:00",
+"noticias": [
+{
+"t": "d0wnp0ur: Attackers Build an iOS 27 Exploit Kit Live",
+"u": "https://www.iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit",
+"s": "iVerify"
+},
+{
+"t": "Millions of iPhones may be vulnerable to hackers, experts say. Here's how to protect your device.",
+"u": "https://www.cbsnews.com/news/iphone-vulnerable-hackers-update-ios-27/",
+"s": "CBS News"
+},
+{
+"t": "Hackers are beta testing an iPhone hack on real people, and passwords and 2FA won't save you if it works",
+"u": "https://www.digitaltrends.com/phones/hackers-are-beta-testing-an-iphone-hack-on-real-people-and-passwords-and-2fa-wont-save-you-if-it-works/",
+"s": "Digital Trends"
+}
+],
+"n": 500
+}
+]
+},
+"IT": {
+"geo": "IT",
+"url": "https://trends.google.com/trending/rss?geo=IT",
+"ok": true,
+"items": [
+{
+"t": "watford - qpr",
+"trafico": "200+",
+"fecha": "2027-01-01T16:30+01:00",
+"noticias": [
+{
+"t": "Watford v QPR line-ups: Four Rangers changes",
+"u": "https://www.westlondonsport.com/qpr/watford-v-qpr-line-ups-four-rangers-changes",
+"s": "West London Sport"
+},
+{
+"t": "Watford v Queens Park Rangers: Championship stats & head-to-head",
+"u": "https://www.bbc.com/sport/football/live/cklyynx8wq95t",
+"s": "BBC"
+},
+{
+"t": "Hector Kyprianou: 'We have to push on and go again'",
+"u": "https://www.watfordobserver.co.uk/sport/26859066.hector-kyprianou-discusses-preparation-qpr-clash/",
+"s": "Watford Observer"
+}
+],
+"n": 200
+},
+{
+"t": "catania football club",
+"trafico": "200+",
+"fecha": "2027-01-01T16:30+01:00",
+"noticias": [
+{
+"t": "Alessandro Raimo dal Catania al Campobasso |",
+"u": "https://www.cataniafc.it/it/notizie/alessandro-raimo-dal-catania-al-campobasso/",
+"s": "Catania FC"
+},
+{
+"t": "Catania FC, il mercato invernale si apre con le cessioni: ecco chi parte",
+"u": "https://catania.liveuniversity.it/2026/12/30/catania-calciomercato-ufficiale-raimo-campobasso-bruzzaniti-potenza/",
+"s": "LiveUniCT – Notizie su Catania e Università"
+},
+{
+"t": "Palermo cerca una punta, richiesti i fine contratto del Catania: Raimo ceduto al Campobasso",
+"u": "https://www.lasicilia.it/news/sport/3101518/palermo-alla-ricerca-di-una-punta-quante-richieste-per-i-big-del-catania.html",
+"s": "La Sicilia"
+}
+],
+"n": 200
+},
+{
+"t": "tempesta eric francia",
+"trafico": "10000+",
+"fecha": "2027-01-01T16:20+01:00",
+"noticias": [
+{
+"t": "Francia, sud-ovest del Paese in allerta per la tempesta Eric. FOTO",
+"u": "https://tg24.sky.it/mondo/2027/01/01/tempesta-eric-francia-uk-foto",
+"s": "Sky TG24"
+},
+{
+"t": "In Francia 52mila utenze al buio per la tempesta Eric",
+"u": "https://www.ansa.it/sito/notizie/mondo/2027/01/01/in-francia-52mila-utenze-al-buio-per-la-tempesta-eric_8ec57d75-3df2-4520-9ee5-2eec463eb4d1.html",
+"s": "ANSA"
+},
+{
+"t": "La tempesta Eric sferza il centro Europa con raffiche da uragano, coinvolta anche l'Italia",
+"u": "https://www.3bmeteo.com/giornale-meteo/tempesta-eric-sferza-centro-europa-raffiche-uragano-coinvolta-anche-italia-1000166658",
+"s": "3BMeteo"
+}
+],
+"n": 10000
+},
+{
+"t": "cameron diaz",
+"trafico": "200+",
+"fecha": "2027-01-01T16:20+01:00",
+"noticias": [
+{
+"t": "Lo chignon basso di Cameron Diaz è il trucco di stile facile ma elegante da replicare",
+"u": "https://www.elle.com/it/bellezza-beauty/capelli/a74788189/cameron-diaz-acconciatura-feste-chignon-basso/",
+"s": "ELLE"
+},
+{
+"t": "Cameron Diaz on the ‘hardcore’ holiday movie she had to turn off while watching with her kids",
+"u": "https://ew.com/cameron-diaz-hardcore-holiday-movie-she-had-turn-off-watching-with-kids-12386155",
+"s": "Entertainment Weekly"
+},
+{
+"t": "Cameron Diaz Just Rewatched Rudolph The Red-Nosed Reindeer (And I’m Glad She’s Seeing The Light)",
+"u": "https://www.cinemablend.com/movies/cameron-diaz-rewatched-rudolph-the-red-nosed-reindeer-shares-issues",
+"s": "Cinemablend"
+}
+],
+"n": 200
+},
+{
+"t": "maglia centenario roma",
+"trafico": "500+",
+"fecha": "2027-01-01T16:20+01:00",
+"noticias": [
+{
+"t": "AS Roma e adidas svelano la Anniversary Collection",
+"u": "https://www.asroma.com/it/notizie/76417/as-roma-e-adidas-svelano-la-anniversary-collection",
+"s": "AS Roma"
+},
+{
+"t": "Roma, ecco la maglia celebrativa del centenario: domani il debutto contro il Frosinone",
+"u": "https://roma.repubblica.it/cronaca/2027/01/01/news/roma_maglia_centenario_2027_adidas_presentazione-425839699/",
+"s": "la Repubblica"
+},
+{
+"t": "La Roma contro il Frosinone indosserà una maglia speciale per celebrare il centenario: i dettagli",
+"u": "https://www.romatoday.it/sport/calcio/roma-maglia-speciale-centenario-frosinone-2-gennaio-2027.html",
+"s": "RomaToday"
+}
+],
+"n": 500
+},
+{
+"t": "calciomercato juve",
+"trafico": "500+",
+"fecha": "2027-01-01T16:10+01:00",
+"noticias": [
+{
+"t": "Yildiz, il piano Psg da 100 milioni per convincerlo. Ma quanto guadagna alla Juve?",
+"u": "https://www.gazzetta.it/Calcio/Calciomercato/Juventus/01-01-2027/yildiz-piano-psg-100-milioni-juventus.shtml",
+"s": "La Gazzetta dello Sport"
+},
+{
+"t": "Un centimetro alla volta di Paolo Condò | Sotto sotto la Juve spera che il PSG prenda Yildiz",
+"u": "https://video.corriere.it/sport/un-centimetro-alla-volta-paolo-condo/sotto-sotto-la-juve-spera-che-il-psg-prenda-yildiz/c2f78c0f-bd50-4094-ad92-a07c32da9xlk",
+"s": "Corriere della Sera"
+},
+{
+"t": "Yildiz-Psg, cosa sappiamo davvero: nessuna offerta, la Juve chiede 100 milioni e oggi apre il mercato francese",
+"u": "https://www.sportmediaset.mediaset.it/mercato/juventus/yildiz-psg-arsenal-juventus-cosa-sappiamo-davvero_120742974-202702k.shtml",
+"s": "Sportmediaset"
+}
+],
+"n": 500
+},
+{
+"t": "montalto uffugo",
+"trafico": "500+",
+"fecha": "2027-01-01T16:10+01:00",
+"noticias": [
+{
+"t": "Auto fuori strada, muore una donna, ferita la figlia",
+"u": "https://www.ansa.it/calabria/notizie/2027/01/01/auto-fuori-strada-muore-una-donna-ferita-la-figlia_335044f6-5db2-4e18-907c-fa78d656ea5e.html",
+"s": "ANSA"
+},
+{
+"t": "Madre e figlia coinvolte in un incidente. Si salva la ragazza alla guida, muore sul colpo la mamma",
+"u": "https://www.rainews.it/tgr/calabria/articoli/2027/01/madre-e-figlia-coinvolte-in-un-incidente-si-salva-la-ragazza-alla-guida-muore-sul-colpo-la-mamma-3f533b39-f437-4e49-a739-3545cb0977e5.html",
+"s": "RaiNews"
+},
+{
+"t": "Tragico incidente stradale a Montalto Uffugo: muore la madre, ferita la figlia",
+"u": "https://www.lametino.it/cronaca/tragico-incidente-stradale-a-montalto-uffugo-muore-la-madre-ferita-la-figlia.html",
+"s": "il Lametino.it"
+}
+],
+"n": 500
+},
+{
+"t": "paolo galbiati",
+"trafico": "200+",
+"fecha": "2027-01-01T16:10+01:00",
+"noticias": [
+{
+"t": "Il Barcellona sceglie Paolo Galbiati come allenatore",
+"u": "https://sport.sky.it/basket/2027/01/01/paolo-galbiati-barcellona-allenatore-basket",
+"s": "Sky Sport"
+},
+{
+"t": "Basket: un coach italiano per il Barcellona, accordo con Paolo Galbiati",
+"u": "https://www.ansa.it/sito/photogallery/sport/2027/01/01/basket-un-coach-italiano-per-il-barcellona-accordo-con-paolo-galbiati_acf1685f-a4c3-4bcf-b4cc-8189165d7ac5.html",
+"s": "ANSA"
+},
+{
+"t": "Paolo Galbiati è il nuovo allenatore del Barcellona",
+"u": "https://www.sportmediaset.mediaset.it/basket/paolo-galbiati-e-il-nuovo-allenatore-del-barcellona_120758241-202702k.shtml",
+"s": "Sportmediaset"
+}
+],
+"n": 200
+},
+{
+"t": "الأهلي ضد السويس بتروجيت",
+"trafico": "500+",
+"fecha": "2027-01-01T16:00+01:00",
+"noticias": [
+{
+"t": "بث مباشر لمباراة الأهلي ضد بتروجيت في كأس مصر",
+"u": "https://www.annahar.com/sports/380133/%D8%A8%D8%AB-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%B6%D8%AF-%D8%A8%D8%AA%D8%B1%D9%88%D8%AC%D9%8A%D8%AA-%D9%81%D9%8A-%D9%83%D8%A3%D8%B3-%D9%85%D8%B5%D8%B1",
+"s": "annahar.com"
+},
+{
+"t": "مباشر.. نتيجة مباراة الأهلي وبتروجيت اليوم في كأس مصر",
+"u": "https://roayahnews.com/%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%86%D8%AA%D9%8A%D8%AC%D8%A9-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%88%D8%A8%D8%AA%D8%B1%D9%88%D8%AC%D9%8A%D8%AA-%D8%A7%D9%84/",
+"s": "شبكة رؤية الإخبارية"
+},
+{
+"t": "بث مباشر لحظة بلحظة: مباراة الأهلي والسويس بتروجت في كأس مصر 2027",
+"u": "https://al-ain.com/article/al-ahly-vs-petrojet-egypt-cup-2027-live",
+"s": "العين الإخبارية"
+}
+],
+"n": 500
+},
+{
+"t": "sciopero treni gennaio 2027",
+"trafico": "200+",
+"fecha": "2027-01-01T16:00+01:00",
+"noticias": [
+{
+"t": "Scioperi a gennaio 2027: calendario manifestazioni, date e orari",
+"u": "https://tg24.sky.it/cronaca/2027/01/01/scioperi-gennaio-2027",
+"s": "Sky TG24"
+},
+{
+"t": "Trasporti, sanità e giustizia: tutti gli scioperi di gennaio 2027",
+"u": "https://www.tgcom24.mediaset.it/cronaca/scioperi-gennaio-2027-date-orari_120757253-202702k.shtml",
+"s": "Tgcom24"
+},
+{
+"t": "Treni, aerei e bus fermi: ecco il calendario completo degli scioperi di gennaio 2027, con tutte le date a rischio e le fasce di garanzia",
+"u": "https://www.orizzontescuola.it/treni-aerei-e-bus-fermi-ecco-il-calendario-completo-degli-scioperi-di-gennaio-2027-con-tutte-le-date-a-rischio-e-le-fasce-di-garanzia/",
+"s": "Orizzonte Scuola Notizie"
+}
+],
+"n": 200
+}
+]
+},
+"PT": {
+"geo": "PT",
+"url": "https://trends.google.com/trending/rss?geo=PT",
+"ok": true,
+"items": [
+{
+"t": "carnaval 2027",
+"trafico": "200+",
+"fecha": "2027-01-01T16:30+01:00",
+"noticias": [
+{
+"t": "Carnaval de Corumbá abre 23 cotas, e a maior custa R$ 1 milhão",
+"u": "https://livemarketing.com.br/carnaval-de-corumba-2027-cotas-de-patrocinio",
+"s": "Live Marketing News"
+},
+{
+"t": "Corumbá abre chamado público para captar patrocínios ao Carnaval 2027",
+"u": "https://www.diariodigital.com.br/geral/corumba-abre-chamado-publico-para-captar-patrocinios-ao-carnaval-2027",
+"s": "diariodigital.com.br"
+},
+{
+"t": "Carnaval 2027: Joice Viagens anuncia pacotes para destinos paradisíacos no Brasil a partir de 10x de R$ 269,61",
+"u": "https://braziliantimes.com/destaque-2/carnaval-2027-joice-viagens-anuncia-pacotes-para-destinos-paradisiacos-no-brasil-a-partir-de-10x-de-r-26961",
+"s": "Brazilian Times"
+}
+],
+"n": 200
+},
+{
+"t": "primeira companhia concorrentes 2027",
+"trafico": "100+",
+"fecha": "2027-01-01T16:00+01:00",
+"noticias": [
+{
+"t": "Dos concorrentes aos apresentadores: A 24 horas da estreia da Primeira Companhia, revelamos tudo o que já se sabe",
+"u": "https://tvi.iol.pt/primeiracompanhia/maria-cerqueira-gomes/claudio-ramos/dos-concorrentes-aos-apresentadores-e-instrutores-a-24-horas-da-estreia-da-primeira-companhia-revelamos-tudo-o-que-ja-se-sabe",
+"s": "TVI"
+},
+{
+"t": "Nova edição de \"1.ª Companhia\": Ex-participantes voltam com novo papel",
+"u": "https://www.noticiasaominuto.com/fama/3106764/nova-edicao-de-1-companhia-ex-participantes-voltam-com-novo-papel",
+"s": "Notícias ao Minuto"
+},
+{
+"t": "Comentadores da 1.ª Companhia revelados pela TVI: conheça os oito nomes escolhidos",
+"u": "https://infocul.pt/comentadores-da-1-a-companhia-revelados-pela-tvi-conheca-os-oito-nomes-escolhidos/",
+"s": "Infocul"
+}
+],
+"n": 100
+},
+{
+"t": "paulo fonseca",
+"trafico": "1000+",
+"fecha": "2027-01-01T15:50+01:00",
+"noticias": [
+{
+"t": "Benfica emite comunicado depois das palavras de Paulo Fonseca sobre BTV",
+"u": "https://www.abola.pt/noticias/benfica-emite-comunicado-depois-das-palavras-de-paulo-fonseca-sobre-btv-2027010114075063720",
+"s": "A Bola"
+},
+{
+"t": "Do lance polémico entre Suárez e Lenglet ao penálti que ficou por marcar: Iturralde analisa casos do Benfica-Sporting",
+"u": "https://www.record.pt/futebol/arbitragem/detalhe/do-lance-polemico-entre-suarez-e-lenglet-ao-penalti-que-ficou-por-marcar-iturralde-analisa-casos-do-benfica-sporting",
+"s": "Record"
+},
+{
+"t": "Análise de arbitragem: Quase todas as decisões no derby foram boas",
+"u": "https://www.publico.pt/2026/12/30/desporto/analise/analise-arbitragem-quase-boas-decisoes-derby-2199760",
+"s": "Público"
+}
+],
+"n": 1000
+},
+{
+"t": "transporte público",
+"trafico": "200+",
+"fecha": "2027-01-01T15:30+01:00",
+"noticias": [
+{
+"t": "Quatro circuitos gratuitos dos SMTUC e reforço de viagens do Metrobus na Passagem de Ano em Coimbra",
+"u": "https://www.coimbra.pt/2026/12/quatro-circuitos-gratuitos-dos-smtuc-e-reforco-de-viagens-do-metrobus-na-passagem-de-ano-em-coimbra/",
+"s": "coimbra.pt"
+},
+{
+"t": "COIMBRA: Metro Mondego reforça transportes na passagem de ano",
+"u": "https://www.figueiranahora.com/regi%C3%A3o/coimbra-metro-mondego-reforca-transportes-na-passagem-de-ano",
+"s": "Figueira na Hora"
+},
+{
+"t": "Metrobus com operação reforçada na passagem de ano",
+"u": "https://www.diariocoimbra.pt/2026/12/29/metrobus-com-operacao-reforcada-na-passagem-de-ano/",
+"s": "Diário de Coimbra"
+}
+],
+"n": 200
+},
+{
+"t": "gnr",
+"trafico": "1000+",
+"fecha": "2027-01-01T15:20+01:00",
+"noticias": [
+{
+"t": "Acidentes nas estradas portuguesas causaram 21 mortes na quadra festiva",
+"u": "https://www.publico.pt/2027/01/01/sociedade/noticia/acidentes-estradas-portuguesas-causaram-21-mortes-quadra-festiva-2199937",
+"s": "Público"
+},
+{
+"t": "Passagem de Ano: GNR detetou 326 condutores alcoolizados em apenas quatro horas",
+"u": "https://cnnportugal.iol.pt/gnr/passagem-de-ano/passagem-de-ano-gnr-detetou-326-condutores-alcoolizados-em-apenas-quatro-horas/20270101/6b37b3bf0cf26fcef58ba62b",
+"s": "CNN Portugal"
+},
+{
+"t": "Operação Natal e Ano Novo - Cinco mortos e 770 acidentes nas estradas nos últimos quatro dias de 2026",
+"u": "https://jornaldeabrantes.sapo.pt/sociedade/cinco-mortos-e-770-acidentes-nas-estradas-nos-ultimos-quatro-dias-de-2026",
+"s": "Jornal de Abrantes"
+}
+],
+"n": 1000
+},
+{
+"t": "volodymyr zelensky",
+"trafico": "100+",
+"fecha": "2027-01-01T15:20+01:00",
+"noticias": [
+{
+"t": "Zelensky Has News for Trump’s Negotiators",
+"u": "https://www.theatlantic.com/ideas/2026/12/how-zelensky-knows-that-putin-doesnt-want-peace/689995/",
+"s": "The Atlantic"
+},
+{
+"t": "Trump's 'powerful combination' boast backfires as he receives a humiliating rebuke",
+"u": "https://www.rawstory.com/trump-russia-ukraine-2678896999/",
+"s": "Raw Story"
+},
+{
+"t": "Russia violated new year ceasefire killing six people, says Ukraine",
+"u": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+"s": "The Guardian"
+}
+],
+"n": 100
+},
+{
+"t": "minissérie",
+"trafico": "1000+",
+"fecha": "2027-01-01T15:10+01:00",
+"noticias": [
+{
+"t": "A série Tomb Raider da Amazon será uma minissérie",
+"u": "https://pt.egw.news/gaming/news/amazons-tomb-raider-is-expected-to-be-a-limited-tv-hylnOEMHI",
+"s": "EGW.News"
+},
+{
+"t": "Antártida | Filme com Marina Ruy Barbosa chega à Globo como minissérie, com cenas inéditas",
+"u": "https://www.omelete.com.br/series-tv/antartida-marina-ruy-barbosa-anuncio-minisserie-globo-cenas-ineditas",
+"s": "Omelete"
+},
+{
+"t": "\"Exposição é massacrante\", diz Andrea Beltrão sobre carreira",
+"u": "https://www.bonsfluidos.com.br/comportamento/exposicao-constante-e-muito-massacrante-diz-andrea-beltrao-ao-falar-de-carreira-e-silencio.phtml",
+"s": "Bons Fluidos"
+}
+],
+"n": 1000
+},
+{
+"t": "senhorio",
+"trafico": "1000+",
+"fecha": "2027-01-01T15:10+01:00",
+"noticias": [
+{
+"t": "Caso Ilarina. Senhorio aumentou três vezes renda após intentar ação de despejo",
+"u": "https://www.dn.pt/sociedade/caso-ilarina-senhorio-aumentou-trs-vezes-renda-aps-intentar-ao-de-despejo",
+"s": "Diário de Notícias"
+},
+{
+"t": "BE define primeiro desejo para 2027: derrotar lei de \"Montenegro e Ventura\" que \"facilita despejos\"",
+"u": "https://www.tsf.pt/politica/artigo/be-define-primeiro-desejo-para-2027-derrotar-lei-de-montenegro-e-ventura-que-facilita-despejos/18164421",
+"s": "TSF"
+},
+{
+"t": "Cerca de duas centenas em vigília solidária com Ilarina Querub, em Lisboa",
+"u": "https://www.publico.pt/2026/12/30/sociedade/noticia/cerca-duas-centenas-vigilia-solidaria-ilarina-querub-lisboa-2199899",
+"s": "Público"
+}
+],
+"n": 1000
+},
+{
+"t": "barcelos",
+"trafico": "200+",
+"fecha": "2027-01-01T15:10+01:00",
+"noticias": [
+{
+"t": "Passagem de Ano 2026/2027",
+"u": "https://agenda.barcelos.pt/evento/passagem-de-ano-20262027-6204",
+"s": "Agenda Barcelos"
+},
+{
+"t": "Theatro Gil Vicente arranca 2027 com dois meses de programação",
+"u": "https://www.comumonline.com/2026/12/theatro-gil-vicente-arranca-2027-com-dois-meses-de-programacao/",
+"s": "ComUM Online"
+},
+{
+"t": "Concerto do Grupo AF dará as boas vindas a 2027 em Barcelos",
+"u": "https://radioondaviva.pt/concerto-do-grupo-af-dara-as-boas-vindas-a-2027-em-barcelos/",
+"s": "radioondaviva.pt"
+}
+],
+"n": 200
+},
+{
+"t": "taça da liga",
+"trafico": "100+",
+"fecha": "2027-01-01T15:10+01:00",
+"noticias": [
+{
+"t": "Grandes decisões no arranque do FC Porto em 2027",
+"u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/grandes-decisoes-no-arranque-do-fc-porto-em-2027",
+"s": "Record"
+},
+{
+"t": "Janeiro de agenda cheia à espera dos dragões",
+"u": "https://www.jn.pt/desporto/artigo/janeiro-de-agenda-cheia-a-espera-dos-dragoes/18164450",
+"s": "Jornal de Notícias"
+},
+{
+"t": "Janeiro de cortar o fôlego para o FC Porto",
+"u": "https://www.abola.pt/noticias/janeiro-de-cortar-o-folego-para-o-fc-porto-2026123016460170192",
+"s": "A Bola"
+}
+],
+"n": 100
+}
+]
+},
+"MX": {
+"geo": "MX",
+"url": "https://trends.google.com/trending/rss?geo=MX",
+"ok": true,
+"items": [
+{
+"t": "al-nassr - al hilal",
+"trafico": "200+",
+"fecha": "2027-01-01T16:40+01:00",
+"noticias": [
+{
+"t": "Al Nassr vs Al Hilal: Saudi Pro League stats & head-to-head",
+"u": "https://www.bbc.com/sport/football/live/c8lyye3l9rzkt",
+"s": "BBC"
+},
+{
+"t": "Preview: Al-Nassr vs Al-Hilal - prediction, team news, lineups",
+"u": "https://www.sportsmole.co.uk/football/al-nassr/preview/al-nassr-vs-al-hilal-prediction-team-news-lineups_612115.html",
+"s": "Sports Mole"
+},
+{
+"t": "Al-Nassr lose their star ahead of the eagerly awaited derby",
+"u": "https://www.goal.com/en/news/al-nassr-lose-their-star-ahead-of-the-eagerly-awaited-derby/blt25c958260dbff5c0",
+"s": "Goal.com"
+}
+],
+"n": 200
+},
+{
+"t": "costco abre el 1 de enero",
+"trafico": "100+",
+"fecha": "2027-01-01T16:40+01:00",
+"noticias": [
+{
+"t": "¿Abren los bancos el 31 de diciembre y 1 de enero de 2027? Horarios de BBVA, Banamex, Santander y Banco Azteca",
+"u": "https://www.marca.com/mx/actualidad/dinero/2026/12/31/abren-bancos-31-diciembre-1-enero-2027-horarios-bbva-banamex-santander-banco-azteca.html",
+"s": "MARCA"
+},
+{
+"t": "Hoy 31 en Cuernavaca: Costco y Liverpool cierran a las 6, bancos a las 4 y Walmart a las 9",
+"u": "https://oem.com.mx/elsoldecuernavaca/finanzas/horarios-31-de-diciembre-y-1-de-enero-en-cuernavaca-bancos-costco-walmart-soriana-y-liverpool-33761079",
+"s": "El Sol de México"
+},
+{
+"t": "Evita contratiempos: adelanta tus pagos y trámites bancarios de fin de año",
+"u": "https://mvt.com.mx/evita-contratiempos-adelanta-tus-pagos-y-tramites-bancarios-de-fin-de-ano/",
+"s": "Agencia de Noticias MVT"
+}
+],
+"n": 100
+},
+{
+"t": "miniserie",
+"trafico": "100+",
+"fecha": "2027-01-01T16:00+01:00",
+"noticias": [
+{
+"t": "The 5 Best Netflix Murder Mystery Miniseries, Ranked",
+"u": "https://collider.com/best-netflix-murder-mystery-miniseries-ranked/",
+"s": "Collider"
+},
+{
+"t": "Tom Hanks Called This 8-Year-Old Miniseries the \"Greatest\" Show He's Ever Watched",
+"u": "https://www.cbr.com/tom-hanks-praised-chernobyl-greatest-show/",
+"s": "Comic Book Resources"
+},
+{
+"t": "8 Years Later, Emma Stone’s Fantastic Sci-Fi Netflix Miniseries Still Deserves a Second Look",
+"u": "https://collider.com/emma-stone-maniac-netflix-sci-fi-miniseries-overlooked/",
+"s": "Collider"
+}
+],
+"n": 100
+},
+{
+"t": "miguel díaz-canel",
+"trafico": "100+",
+"fecha": "2027-01-01T16:00+01:00",
+"noticias": [
+{
+"t": "Cuba’s leaders offer defiance after U.S. strikes as revolution turns 68",
+"u": "https://www.washingtonpost.com/world/2026/12/31/cuban-president-miguel-daz-canel-defiant-new-year-eve-message/",
+"s": "The Washington Post"
+},
+{
+"t": "Cuba reaffirms Its commitment to defending the Revolution",
+"u": "https://www.plenglish.com/news/2026/12/31/cuba-reaffirms-its-commitment-to-defending-the-revolution/",
+"s": "Prensa Latina - Latin American News Agency"
+},
+{
+"t": "Diaz-Canel: Anniversary amid gravest threats",
+"u": "https://breakingthenews.net/Article/Diaz-Canel:-Anniversary-amid-gravest-threats/67861444",
+"s": "Breakingthenews.net"
+}
+],
+"n": 100
+},
+{
+"t": "posiciones de millwall contra wolverhampton wanderers football club",
+"trafico": "2000+",
+"fecha": "2027-01-01T15:50+01:00",
+"noticias": [
+{
+"t": "Millwall 2-0 Wolverhampton Wanderers: Mathis Servais double earns in-form Millwall win over Wolves",
+"u": "https://www.bbc.com/sport/football/live/ckd77d484qxrt",
+"s": "BBC"
+},
+{
+"t": "Championship roundup: Millwall’s Mathis Servais adds to Wolves’ worries",
+"u": "https://www.theguardian.com/football/2027/jan/01/championship-roundup-millwall-wolves-middlesbrough-southampton-west-ham",
+"s": "The Guardian"
+},
+{
+"t": "Preview: Millwall vs Wolverhampton Wanderers - prediction, team news, lineups",
+"u": "https://www.sportsmole.co.uk/football/wolves/preview/millwall-vs-wolves-prediction-team-news-lineups_612058.html",
+"s": "Sports Mole"
+}
+],
+"n": 2000
+},
+{
+"t": "bristol city - west ham",
+"trafico": "500+",
+"fecha": "2027-01-01T15:40+01:00",
+"noticias": [
+{
+"t": "Championship: Boro score fourth against Preston; West Ham lead Bristol City; West Brom 0-0 Stoke",
+"u": "https://www.bbc.com/sport/football/live/cqvg2ye4ydx4t",
+"s": "BBC"
+},
+{
+"t": "Bristol City v West Ham, Middlesbrough v Preston, Gabriel ‘fulfilling dream’: football news – live",
+"u": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
+"s": "The Guardian"
+},
+{
+"t": "Starting XI | Hammers make one change to start the New Year",
+"u": "https://www.whufc.com/en/news/starting-xi-or-hammers-make-one-change-to-start-the-new-year",
+"s": "West Ham United"
+}
+],
+"n": 500
+},
+{
+"t": "leeds vs everton",
+"trafico": "100+",
+"fecha": "2027-01-01T15:40+01:00",
+"noticias": [
+{
+"t": "Everton Team News For 2027 Opener At Leeds & Transfer Latest",
+"u": "https://www.evertonfc.com/news/2026/december/31/everton-team-news-for-2027-opener-at-leeds/",
+"s": "Everton FC"
+},
+{
+"t": "Watch: Moises Caicedo's Player of the Matchweek performance v Ipswich",
+"u": "https://www.premierleague.com/en/video/4815100/watch-moises-caicedos-player-of-the-matchweek-performance-v-ipswich",
+"s": "Premier League"
+},
+{
+"t": "talkSPORT tips – Best football bets and expert advice for Friday 1 January",
+"u": "https://talksport.com/football/4795535/talksport-tips-best-football-bets-friday-1-january/",
+"s": "talkSPORT"
+}
+],
+"n": 100
+},
+{
+"t": "primera división de arabia saudita",
+"trafico": "200+",
+"fecha": "2027-01-01T15:10+01:00",
+"noticias": [
+{
+"t": "Cuánto gana mensualmente Julián Quiñones en la liga árabe: este sería su sueldo en Al-Qadisiya",
+"u": "https://www.tvazteca.com/aztecadeportes/futbol-internacional/cuanto-gana-mensualmente-julian-quinones-en-la-liga-arabe-este-seria-su-sueldo-en-al-qadisiya/",
+"s": "TV Azteca"
+},
+{
+"t": "Julián Quiñones tendría una cláusula de 100 millones y una condición para dejar Al-Qadsiah",
+"u": "https://www.nacionfutbol.com.mx/seleccion-mexico/julian-quinones-tendria-una-clausula-de-100-millones-y-una-condicion-para-dejar-al-qadsiah-20261225.html",
+"s": "Nación Fútbol"
+},
+{
+"t": "Cuánto costaba Julián Quiñones cuando salió de Club América y cuál es su actual valor de mercado",
+"u": "https://www.tvazteca.com/aztecadeportes/futbol-internacional/cuanto-costaba-julian-quinones-cuando-salio-de-club-america-y-cual-es-su-actual-valor-de-mercado/",
+"s": "TV Azteca"
+}
+],
+"n": 200
+},
+{
+"t": "ana de armas",
+"trafico": "100+",
+"fecha": "2027-01-01T15:00+01:00",
+"noticias": [
+{
+"t": "Ana de Armas is finally Instagram official with Beto Montenegro in show-stopping NYE look",
+"u": "https://www.hellomagazine.com/fashion/celebrity-style/943958/ana-de-armas-instagram-official-beto-montenegro-nye-look/",
+"s": "HELLO!"
+},
+{
+"t": "Ana de Armas and Keanu Reeves’ (Very) R-Rated Thriller Officially Hits Free Streaming",
+"u": "https://collider.com/ana-de-armas-exposed-free-streaming-plex-january-2027/",
+"s": "Collider"
+},
+{
+"t": "Exposed Brings Ana de Armas and Keanu Reeves to Plex",
+"u": "https://www.suaralandak.co.id/en/exposed-plex-free-streaming-release",
+"s": "www.suaralandak.co.id"
+}
+],
+"n": 100
+},
+{
+"t": "ecuador",
+"trafico": "100+",
+"fecha": "2027-01-01T14:50+01:00",
+"noticias": [
+{
+"t": "Dramatic video shows military plane slamming into buildings near Ecuador airport",
+"u": "https://www.foxnews.com/world/dramatic-video-shows-military-plane-slamming-buildings-near-ecuador-airport",
+"s": "Fox News"
+},
+{
+"t": "Military plane crashes into building in Ecuador, killing at least 2 airmen",
+"u": "https://www.cbsnews.com/news/ecuador-military-plane-crash-building-deaths/",
+"s": "CBS News"
+},
+{
+"t": "Massive fireball as military plane goes off runway and slams into buildings in Ecuador",
+"u": "https://www.dailymail.com/news/article-16403041/Military-plane-Ecuador-massive-fireball.html",
+"s": "Daily Mail"
+}
+],
+"n": 100
+}
+]
+},
+"AR": {
+"geo": "AR",
+"url": "https://trends.google.com/trending/rss?geo=AR",
+"ok": true,
+"items": [
+{
+"t": "benjamín vicuña",
+"trafico": "100+",
+"fecha": "2027-01-01T16:20+01:00",
+"noticias": [
+{
+"t": "Zaira Nara habló del embarazo de la China Suárez y Mauro Icardi: “A veces creo en las coincidencias”",
+"u": "https://www.lanacion.com.ar/espectaculos/personajes/zaira-nara-hablo-del-embarazo-de-la-china-suarez-y-mauro-icardi-a-veces-creo-en-las-coincidencias-nid22122026/",
+"s": "La Nación"
+},
+{
+"t": "Benjamín Vicuña rompió el silencio y habló del embarazo de la China Suárez con Mauro Icardi",
+"u": "https://www.lanacion.com.ar/espectaculos/benjamin-vicuna-rompio-el-silencio-y-hablo-del-embarazo-de-la-china-suarez-con-mauro-icardi-nid17122026/",
+"s": "La Nación"
+},
+{
+"t": "Zaira Nara rompió el silencio sobre el embarazo de la China Suárez y Mauro Icardi: esto dijo no",
+"u": "https://www.losandes.com.ar/espectaculos/zaira-nara-rompio-el-silencio-el-embarazo-la-china-suarez-y-mauro-icardi-esto-dijo-no-n6018735",
+"s": "Los Andes"
+}
+],
+"n": 100
+},
+{
+"t": "salario",
+"trafico": "100+",
+"fecha": "2027-01-01T16:20+01:00",
+"noticias": [],
+"n": 100
+},
+{
+"t": "bristol city - west ham",
+"trafico": "200+",
+"fecha": "2027-01-01T16:10+01:00",
+"noticias": [
+{
+"t": "Bristol City v West Ham, Middlesbrough v Preston, Gabriel ‘fulfilling dream’: football news – live",
+"u": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
+"s": "The Guardian"
+},
+{
+"t": "Championship: Boro score fourth against Preston; West Ham lead Bristol City; West Brom 0-0 Stoke",
+"u": "https://www.bbc.com/sport/football/live/cqvg2ye4ydx4t",
+"s": "BBC"
+},
+{
+"t": "Matchday Gallery | Hammers in New Year's Day action at Bristol City",
+"u": "https://www.whufc.com/en/news/matchday-gallery-or-hammers-in-new-years-day-action-at-bristol-city",
+"s": "West Ham United"
+}
+],
+"n": 200
+},
+{
+"t": "empleado",
+"trafico": "500+",
+"fecha": "2027-01-01T15:50+01:00",
+"noticias": [
+{
+"t": "Detuvieron a otro adolescente por el crimen de un joven en La Matanza: ya hay dos menores acusados",
+"u": "https://tn.com.ar/policiales/2026/12/29/detuvieron-a-un-adolescente-de-14-anos-acusado-de-haber-participado-del-asesinato-de-un-joven-en-la-matanza/",
+"s": "TN"
+},
+{
+"t": "\"Me pegó un tiro”: el último grito del joven asesinado por motochorros en La Matanza",
+"u": "https://www.lavoz.com.ar/sucesos/pego-tiro-ultimo-grito-joven-asesinado-motochorros-matanza_0_YYrKTlprJF.html",
+"s": "La Voz del Interior"
+},
+{
+"t": "\"¡Tengo un tiro en el pecho!\": el desgarrador pedido de ayuda del empleado asesinado por motochorros en Isidro Casanova",
+"u": "https://www.clarin.com/policiales/motochorros-mataron-empleado-cadena-supermercados-isidro-casanova_0_RHVSWFKAor.html",
+"s": "Clarin.com"
+}
+],
+"n": 500
+},
+{
+"t": "pensiones 2027",
+"trafico": "200+",
+"fecha": "2027-01-01T15:50+01:00",
+"noticias": [
+{
+"t": "Las pensiones de incapacidad permanente total, absoluta y de gran incapacidad se revalorizarán a partir del 1 de enero de 2027 un 3,5%",
+"u": "https://prensasocial.es/las-pensiones-de-incapacidad-permanente-total-absoluta-y-de-gran-incapacidad-se-revalorizaran-a-partir-del-1-de-enero-de-2027-un-35/",
+"s": "Prensa Social"
+}
+],
+"n": 200
+},
+{
+"t": "magnus carlsen",
+"trafico": "100+",
+"fecha": "2027-01-01T15:50+01:00",
+"noticias": [
+{
+"t": "Magnus Carlsen, Wife Ella Victoria Expecting 2nd Child",
+"u": "https://www.chess.com/news/view/magnus-carlsen-wife-ella-victoria-expecting-second-child",
+"s": "Chess.com"
+},
+{
+"t": "Magnus Carlsen's son joins him at Titled Tuesday",
+"u": "https://chessbase.in/news-bites/magnus-carlsen-son-marcus-joins-him-in-titled-tuesday",
+"s": "ChessBase India"
+},
+{
+"t": "Carlsen announces wife Ella's pregnancy on New Year's Day | Carlsen won his 10th World Blitz title on Dec 30 | Inshorts",
+"u": "https://inshorts.com/en/news/carlsen-announces-wife-ella-s-pregnancy-on-new-year-s-day-1798814710550",
+"s": "Inshorts"
+}
+],
+"n": 100
+},
+{
+"t": "la niña",
+"trafico": "200+",
+"fecha": "2027-01-01T15:40+01:00",
+"noticias": [
+{
+"t": "Encontraron la niña de 4 años desaparecida en Concepción del Uruguay",
+"u": "https://www.r2820.com/noticias/2026/12/29/125004-encontraron-la-nina-de-4-anos-desaparecida-en-concepcion-del-uruguay",
+"s": "R2820"
+},
+{
+"t": "Hallaron sana y salva a la niña que era intensamente buscada en Entre Ríos",
+"u": "https://ahora.com.ar/policiales/hallaron-sana-y-salva-a-la-nina-que-era-intensamente-buscada-en-entre-rios",
+"s": "AHORA Entre Ríos"
+},
+{
+"t": "Dejan sin efecto el pedido de localización de la niña de 4 años",
+"u": "https://www.lapiramide.net/noticias/2026/12/29/371076-dejan-sin-efecto-el-pedido-de-localizacion-de-la-nina-de-4-anos",
+"s": "La Pirámide"
+}
+],
+"n": 200
+},
+{
+"t": "championship",
+"trafico": "200+",
+"fecha": "2027-01-01T15:30+01:00",
+"noticias": [
+{
+"t": "Poch: United players deserve to celebrate",
+"u": "https://therepublikofmancunia.com/poch-united-players-deserve-to-celebrate/",
+"s": "Republik Of Mancunia"
+},
+{
+"t": "FPL notes: Bruno on cusp of ban + Cunha injury",
+"u": "https://www.fantasyfootballscout.co.uk/2026/12/28/fpl-notes-bruno-on-cusp-of-ban-cunha-injury/",
+"s": "Fantasy Football Scout"
+},
+{
+"t": "Mauricio Pochettino: Man United must 'stay calm' after win over Nottingham Forest",
+"u": "https://www.espn.com/soccer/story/_/id/50899140/man-united-nottingham-forest-win-mauricio-pochettino",
+"s": "ESPN"
+}
+],
+"n": 200
+},
+{
+"t": "leonel flores",
+"trafico": "2000+",
+"fecha": "2027-01-01T15:20+01:00",
+"noticias": [
+{
+"t": "Man Utd ‘set to trigger exciting attacker’s release clause' after being linked to his team-mate with hilarious nickname",
+"u": "https://www.thesun.co.uk/sport/41571665/man-utd-boca-juniors-leonel-flores-facundo-herrera/",
+"s": "The Sun"
+},
+{
+"t": "Man Utd eyeing swoop for Argentina forward that selling club can’t stop – report",
+"u": "https://www.teamtalk.com/manchester-united/red-devils-swoop-leonel-flores-argentina",
+"s": "TEAMtalk"
+},
+{
+"t": "Man United scouts impressed by explosive South American talent with €20m release clause",
+"u": "https://www.caughtoffside.com/2026/12/30/man-united-scouts-impressed-by-explosive-south-american-talent-with-e20m-release-clause/",
+"s": "CaughtOffside"
+}
+],
+"n": 2000
+},
+{
+"t": "sandra bullock",
+"trafico": "200+",
+"fecha": "2027-01-01T15:10+01:00",
+"noticias": [
+{
+"t": "Sandra Bullock shares never-before-seen photos of adopted son Louis on his 17th birthday",
+"u": "https://pagesix.com/2026/12/31/parents/sandra-bullock-shares-never-before-seen-photos-of-adopted-son-louis-on-his-17th-birthday/",
+"s": "Page Six"
+},
+{
+"t": "#TSRBirfdayz: Too sweet! Actress #SandraBullock wished her son #Lou a happy 17th birthday with a touching post.🥹🥳(SWIPE)✍🏾:#TSRStaffJR",
+"u": "https://www.instagram.com/p/DhoYhgSgSe2/",
+"s": "Instagram"
+},
+{
+"t": "Sandra Bullock goes full embarrassing-mum mode on teen's birthday",
+"u": "https://evoke.ie/2026/12/31/entertainment/celebrity/sandra-bullock-teens-birthday",
+"s": "EVOKE"
+}
+],
+"n": 200
+}
+]
+},
+"BR": {
+"geo": "BR",
+"url": "https://trends.google.com/trending/rss?geo=BR",
+"ok": true,
+"items": [
+{
+"t": "arthur sales",
+"trafico": "2000+",
+"fecha": "2027-01-01T16:30+01:00",
+"noticias": [
+{
+"t": "Brasileiro do Mamelodi segue na UTI depois de cirurgia de emergência, informa presidente",
+"u": "https://www.365scores.com/pt-br/news/magazine/arthur-sales-mamelodi-segue-uti-cirurgia/",
+"s": "365Scores"
+},
+{
+"t": "Cria segue sob cuidados médicos após incidente",
+"u": "https://www.supervasco.com/noticias/cria-segue-sob-cuidados-medicos-apos-incidente-462716.html",
+"s": "SuperVasco"
+},
+{
+"t": "Cria Arthur Sales segue na UTI, diz presidente do Mamelodi Sundowns",
+"u": "https://www.netvasco.com.br/nv/399169/cria-arthur-sales-segue-na-uti-diz-presidente-do-mamelodi-sundowns",
+"s": "netvasco"
+}
+],
+"n": 2000
+},
+{
+"t": "angélica",
+"trafico": "500+",
+"fecha": "2027-01-01T16:30+01:00",
+"noticias": [
+{
+"t": "Fendas, transparências e brilho: veja looks dos famosos e artistas no Réveillon 2027",
+"u": "https://f5.folha.uol.com.br/celebridades/2027/01/fendas-transparencias-e-brilho-veja-looks-dos-famosos-e-artistas-no-reveillon-2027.shtml",
+"s": "UOL"
+},
+{
+"t": "Angélica e Eva Huck combinam looks branco em Ano Novo em família com fenda lateral e paetês",
+"u": "https://ffw.com.br/noticias/moda/angelica-e-eva-huck-combinam-looks-branco-em-ano-novo-em-familia-com-fenda-lateral-e-paetes/",
+"s": "FFW"
+},
+{
+"t": "Vitória Strada, Giullia Buscacio e mais: famosas que fugiram do óbvio em looks de Réveillon",
+"u": "https://glamour.globo.com/moda/noticia/2027/01/vitoria-strada-giullia-buscacio-e-mais-famosas-que-fugiram-do-obvio-em-looks-de-reveillon.ghtml",
+"s": "Globo"
+}
+],
+"n": 500
+},
+{
+"t": "derby county x blackburn rovers",
+"trafico": "100+",
+"fecha": "2027-01-01T16:30+01:00",
+"noticias": [
+{
+"t": "Derby vs Blackburn Confirmed Lineups",
+"u": "https://www.whoscored.com/news/mBOo3ZcyFESsEKdHhQqkNQ/show/cng112-20270101-derby-vs-blackburn-confirmed-lineup-1798813312",
+"s": "WhoScored.com"
+},
+{
+"t": "Johnson hopeful of returning duo for Rams test",
+"u": "https://www.rovers.co.uk/news/2026/december/31/johnson-hopeful-of-returning-duo-for-rams-test",
+"s": "Blackburn Rovers Football Club"
+},
+{
+"t": "Derby-Blackburn, this Friday: Blackburn arrive with three absentees",
+"u": "https://www.tufutbolero.com/en/news/derby-blackburn-this-friday-blackburn-arrive-with-three-99109c",
+"s": "Tu Futbolero"
+}
+],
+"n": 100
+},
+{
+"t": "norwich x lincoln city",
+"trafico": "100+",
+"fecha": "2027-01-01T16:30+01:00",
+"noticias": [
+{
+"t": "Team News | Lincoln City (H)",
+"u": "https://www.canaries.co.uk/news/team-news-lincoln-city-h",
+"s": "Norwich City Football Club"
+},
+{
+"t": "Pick of the stats: Norwich City v Lincoln City",
+"u": "https://www.bbc.co.uk/sport/football/articles/ckx22600137xo",
+"s": "BBC"
+},
+{
+"t": "Norwich vs Lincoln injury news: 3 big setbacks",
+"u": "https://dave.sport/news/norwich-vs-lincoln-injury-news/",
+"s": "Dave.Sport"
+}
+],
+"n": 100
+},
+{
+"t": "birmingham x portsmouth",
+"trafico": "100+",
+"fecha": "2027-01-01T16:30+01:00",
+"noticias": [
+{
+"t": "Birmingham vs Portsmouth Confirmed Lineups",
+"u": "https://www.whoscored.com/news/I3i5B60JhECt0VstbKlQHw/show/cng112-20270101-birmingham-vs-portsmouth-confirmed-lineup-1798812789",
+"s": "WhoScored.com"
+},
+{
+"t": "Licensable picture: Birmingham City v Portsmouth Sky Bet Championship",
+"u": "https://www.reutersconnect.com/item/birmingham-city-v-portsmouth-sky-bet-championship/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX01UMVNJUEEwMDBDWkU2UFQ",
+"s": "Reuters Connect"
+},
+{
+"t": "This Week's Opposition: Birmingham City",
+"u": "https://www.expressfm.com/news/football/this-weeks-opposition-birmingham-city3/",
+"s": "Express FM - Portsmouth"
+}
+],
+"n": 100
+},
+{
+"t": "southampton",
+"trafico": "100+",
+"fecha": "2027-01-01T16:20+01:00",
+"noticias": [
+{
+"t": "Southampton vs Cardiff Confirmed Lineups",
+"u": "https://www.whoscored.com/news/_FX64-azmkii8Qq3vrKJwg/show/cng112-20270101-southampton-vs-cardiff-confirmed-lineup-1798812547",
+"s": "WhoScored.com"
+},
+{
+"t": "Stephens: When we're all together, we've seen what we can do",
+"u": "https://www.southamptonfc.com/en/news/article/stephens-when-were-all-together-weve-seen-what-we-can-do",
+"s": "Southampton FC"
+},
+{
+"t": "Team News | Southampton vs. Cardiff City",
+"u": "https://www.cardiffcityfc.co.uk/news/team-news-southampton-vs-cardiff-city-0",
+"s": "Cardiff City"
+}
+],
+"n": 100
+},
+{
+"t": "legislatura",
+"trafico": "100+",
+"fecha": "2027-01-01T16:20+01:00",
+"noticias": [
+{
+"t": "10 deputados terminam legislatura sem registrar nenhuma falta em plenário",
+"u": "https://www.metropoles.com/colunas/gustavo-zucchi/10-deputados-terminam-legislatura-sem-registrar-nenhuma-falta-em-plenario",
+"s": "Metrópoles"
+},
+{
+"t": "10 deputados encerram legislatura sem faltas registradas no plenário",
+"u": "https://br.bossanews.com/10-deputados-encerram-legislatura-sem-faltas-registradas-no-plenario/",
+"s": "BossaNews Brasil"
+},
+{
+"t": "Posse da nova Mesa Diretora da Câmara de Campina acontecerá nesta sexta-feira (1º)",
+"u": "https://jornaldaparaiba.com.br/politica/pleno-poder/posse-da-nova-mesa-diretora-da-camara-de-campina-acontecera-nesta-sexta-feira-1",
+"s": "Jornal da Paraíba"
+}
+],
+"n": 100
+},
+{
+"t": "polícia militar do distrito federal",
+"trafico": "200+",
+"fecha": "2027-01-01T16:10+01:00",
+"noticias": [
+{
+"t": "Cúpula da PMDF condenada pela trama golpista do 8/1 é exonerada. Confira",
+"u": "https://www.metropoles.com/distrito-federal/na-mira/cupula-da-pmdf-condenada-pela-trama-golpista-do-8-1-e-exonerada-confira",
+"s": "Metrópoles"
+},
+{
+"t": "Após falha administrativa, Celina Leão formaliza expulsão de cinco coronéis da PMDF condenados pelo 8 de janeiro",
+"u": "https://entorno.jornalopcao.com.br/politica/apos-falha-administrativa-celina-leao-formaliza-expulsao-de-cinco-coroneis-da-pmdf-condenados-pelo-8-de-janeiro-36784/",
+"s": "Jornal Opção"
+},
+{
+"t": "GDF oficializa desligamento de cinco coronéis condenados pelo 8 de janeiro",
+"u": "https://www.correiobraziliense.com.br/cidades-df/2027/01/7562024-gdf-oficializa-desligamento-de-cinco-coroneis-condenados-pelo-8-de-janeiro.html",
+"s": "Correio Braziliense"
+}
+],
+"n": 200
+},
+{
+"t": "middlesbrough x preston",
+"trafico": "200+",
+"fecha": "2027-01-01T16:10+01:00",
+"noticias": [
+{
+"t": "Graham Alexander names team Middlesbrough vs PNE as Erabi starts",
+"u": "https://www.lep.co.uk/sport/football/preston-north-end/graham-alexander-names-team-for-middlesbrough-as-preston-north-end-star-makes-first-start-in-9535307",
+"s": "Lancashire Evening Post"
+},
+{
+"t": "What channel is Middlesbrough v Preston Championship match on? TV coverage, live stream and kick-off time",
+"u": "https://www.radiotimes.com/tv/sport/football/middlesbrough-preston-championship-2026-27-preview/",
+"s": "Radio Times"
+},
+{
+"t": "Kim Hellberg's key attacking call as Boro make two changes for Preston home game",
+"u": "https://www.thenorthernecho.co.uk/sport/26859552.middlesbrough-v-preston-team-news-sam-byram-riley-mcgree-start/",
+"s": "The Northern Echo"
+}
+],
+"n": 200
+},
+{
+"t": "resultado da quina",
+"trafico": "2000+",
+"fecha": "2027-01-01T16:00+01:00",
+"noticias": [
+{
+"t": "Quina hoje: resultado do concurso 7199 e números sorteados",
+"u": "https://g1.globo.com/loterias/quina/noticia/2026/12/30/quina-hoje-resultado-do-concurso-7199-e-numeros-sorteados.ghtml",
+"s": "G1"
+},
+{
+"t": "Resultado da Quina 7199: confira as dezenas sorteadas nesta quarta-feira (30)",
+"u": "https://www.estadao.com.br/einvestidor/loterias/resultado-da-quina-7199-confira-as-dezenas-sorteadas-nesta-quarta-feira-30/",
+"s": "Estadão"
+},
+{
+"t": "Quina hoje, concurso 7199: confira o resultado sorteado nesta 4ª feira (30)",
+"u": "https://www.infomoney.com.br/consumo/quina-hoje-concurso-7199-confira-o-resultado-sorteado-nesta-4a-feira-30/",
+"s": "InfoMoney"
+}
+],
+"n": 2000
+}
+]
+},
+"IN": {
+"geo": "IN",
+"url": "https://trends.google.com/trending/rss?geo=IN",
+"ok": true,
+"items": [
+{
+"t": "यातायात",
+"trafico": "500+",
+"fecha": "2027-01-01T16:30+01:00",
+"noticias": [
+{
+"t": "सरकार का तीसरे पक्ष के मोटर बीमा प्रीमियम को यातायात नियमों के उल्लंघन से जोड़ने का प्रस्ताव।",
+"u": "https://www.ibc24.in/business/the-governments-proposal-to-link-third-party-motor-insurance-premiums-to-traffic-rule-violations-3876423.html",
+"s": "IBC24"
+},
+{
+"t": "दिल्ली यातायात पुलिस ने नव वर्ष की रात 11 हजार से ज्यादा चालान किए, 373 चालकों के लाइसेंस जब्त",
+"u": "https://hindi.theprint.in/india/delhi-traffic-police-issued-over-11000-challans-on-new-years-eve-seized-licences-of-373-drivers-2/1117625/",
+"s": "ThePrint Hindi"
+},
+{
+"t": "दिल्ली में हर दिन कटे 26 हजार चालान, ओवरस्पीडिंग के सबसे ज्यादा... ट्रैफिक पुलिस की चौंकाने वाली रिपोर्ट",
+"u": "https://www.aajtak.in/india/delhi/story/delhi-traffic-police-annual-challan-report-issued-90-lakh-challans-2026-ntc-rlch-dskc-2734940-2026-12-30",
+"s": "AajTak"
+}
+],
+"n": 500
+},
+{
+"t": "al-nassr vs al-hilal",
+"trafico": "500+",
+"fecha": "2027-01-01T16:30+01:00",
+"noticias": [
+{
+"t": "Al Nassr vs Al Hilal: Saudi Pro League stats & head-to-head",
+"u": "https://www.bbc.com/sport/football/live/c8lyye3l9rzkt",
+"s": "BBC"
+},
+{
+"t": "From the Premier League: English storm threatens Ronaldo in Riyadh derby",
+"u": "https://www.goal.com/en-in/news/from-the-premier-league-english-storm-threatens-ronaldo-in-riyadh-derby/blta304ab0e36b667c2",
+"s": "Goal.com"
+},
+{
+"t": "Al Nassr vs Al Hilal LIVE streaming info: When, where to watch?",
+"u": "https://sportstar.thehindu.com/football/al-nassr-vs-al-hilal-live-streaming-info-where-to-watch-ronaldo-match/article71879432.ece",
+"s": "Sportstar"
+}
+],
+"n": 500
+},
+{
+"t": "da hike",
+"trafico": "200+",
+"fecha": "2027-01-01T16:30+01:00",
+"noticias": [
+{
+"t": "अब साल में 3 बार बढ़ेगा महंगाई भत्ता? सरकार ने दिया ये जवाब",
+"u": "https://www.aajtak.in/business/news/story/dearness-allowance-da-may-hike-three-time-in-year-govt-answer-tutd-dskc-2735064-2026-12-30",
+"s": "AajTak"
+},
+{
+"t": "DA Hike Rule: हर 3 महीने में महंगाई भत्ता मिलने की उम्मीद टूटी! सरकार ने संसद में दिया जबाव",
+"u": "https://www.livemint.com/hindi/money/da-dr-revision-twice-a-year-central-government-decision-241798626583345.html",
+"s": "Livemint"
+},
+{
+"t": "राज्यसभा में उठा सरकारी कर्मचारियों के महंगाई भत्ते और महंगाई राहत का मुद्दा",
+"u": "https://www.m.khaskhabar.com/news/news-the-issue-of-dearness-allowance-and-dearness-relief-for-government-employees-was-raised-in-the-rajya-sabha-news-hindi-1-871911-KKN.html",
+"s": "Khaskhabar.com"
+}
+],
+"n": 200
+},
+{
+"t": "ಮೊಹಮ್ಮದ್ ಶಮಿ",
+"trafico": "200+",
+"fecha": "2027-01-01T16:30+01:00",
+"noticias": [],
+"n": 200
+},
+{
+"t": "ಭಾರತೀಯ ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್",
+"trafico": "200+",
+"fecha": "2027-01-01T16:30+01:00",
+"noticias": [
+{
+"t": "10, 20 ಮತ್ತು 100 ರೂ. ನೋಟುಗಳಲ್ಲಿ ಬದಲಾವಣೆ: ಹೊಸ ವರ್ಷದ ಗಿಫ್ಟ್‌ ನೀಡಿದ ಆರ್‌ಬಿಐ, ಏನೆಲ್ಲಾ ಹೊಸ ವೈಶಿಷ್ಟ್ಯ?",
+"u": "https://vijaykarnataka.com/business/news/rbi-makes-necessary-changes-in-10-20-and-100-rupees-notes-know-about-security-features/articleshow/137220432.cms",
+"s": "Vijay Karnataka"
+},
+{
+"t": "RBI Currency Update: RBIನಿಂದ ₹10, 20, 100ರ ನೋಟುಗಳಲ್ಲಿ ಬದಲಾವಣೆ: ಹಳೆ ನೋಟುಗಳ ಕಥೆ ಏನು?",
+"u": "https://www.prajavani.net/business/commerce-news/rbi-new-currency-notes-security-features-update-4501816",
+"s": "Prajavani"
+},
+{
+"t": "ಹೊಸ ನೋಟುಗಳ ಬಿಡುಗಡೆಗೆ RBI ಸಿದ್ಧತೆ:ದೇಶದ ನಗದು ಚಲಾವಣೆಯಲ್ಲಿ ಈ ಮೂರು ನೋಟುಗಳ ಪಾತ್ರವೇನು?",
+"u": "https://udayavani.com/special/new-indian-rupee10-indian-rupee20-and-indian-rupee100-notes-coming-whats-changing-and-will-old-notes-remain-valid-820100?lang=kn",
+"s": "Udayavani"
+}
+],
+"n": 200
+},
+{
+"t": "saim ayub 264 scorecard",
+"trafico": "1000+",
+"fecha": "2027-01-01T16:20+01:00",
+"noticias": [
+{
+"t": "Ayub registers highest Pakistan List A score with 264*",
+"u": "https://www.espn.in/cricket/story/_/id/50937879/saim-ayub-equals-rohit-sharma-registers-highest-pakistan-list-score-264",
+"s": "ESPN India"
+},
+{
+"t": "Saim Ayub smashes 264, joins Rohit Sharma at joint third on all-time List A scores",
+"u": "https://sportstar.thehindu.com/cricket/saim-ayub-264-joint-third-highest-list-a-scores-rohit-sharma/article71880121.ece",
+"s": "Sportstar"
+},
+{
+"t": "Pakistan batter goes level with Rohit Sharma; scores 264 off 141 balls in One-Day game",
+"u": "https://timesofindia.indiatimes.com/sports/cricket/news/pakistan-batter-goes-level-with-rohit-sharma-scores-264-off-141-balls-in-one-day-game/articleshow/137223653.cms",
+"s": "The Times of India"
+}
+],
+"n": 1000
+},
+{
+"t": "चंद्र",
+"trafico": "200+",
+"fecha": "2027-01-01T16:20+01:00",
+"noticias": [
+{
+"t": "3 जनवरी को गुरु-शुक्र बनाएंगे केंद्र योग: सिंह सहित 3 राशियों को आर्थिक उन्नति और कारोबार सफलता के योग",
+"u": "https://www.indiatv.in/rashifal/guru-shukra-kendra-yog-3-jan-2027-three-zodiac-signs-taurus-leo-scorpio-economic-progress-business-success-indications-2026-12-30-1262221",
+"s": "India TV Hindi"
+},
+{
+"t": "48 घंटे बाद शुक्र और चंद्र बनाएंगे कलात्मक योग, मिथुन, सिंह और धनु राशि को आर्थिक तरक्की के योग",
+"u": "https://www.jansatta.com/horoscope/shukra-chandra-yuti-2027-kalatamk-yog-gemini-leo-and-dhanu-get-money-and-happiness/4837784/",
+"s": "Jansatta"
+},
+{
+"t": "Venus Transit 2026: शुक्र का तुला राशि में गोचर, अगले 7 दिन 5 राशियों का बढ़ेगा बैंक बैलेंस",
+"u": "https://www.aajtak.in/religion/news/story/shukra-gochar-2026-venus-transit-libra-5-zodiac-signs-money-luck-tvisz-dskc-2731574-2026-12-26",
+"s": "AajTak"
+}
+],
+"n": 200
+},
+{
+"t": "মোহাম্মদ শামি",
+"trafico": "200+",
+"fecha": "2027-01-01T16:20+01:00",
+"noticias": [
+{
+"t": "‘হিটলার’ গম্ভীরকে ক্রিকেটারদের বন্ধু হতে বললেন শামি! জানালেন, ‘উনি আমার খেলা পছন্দ করেন না’",
+"u": "https://www.anandabazar.com/sports/cricket/mohammed-shami-takes-a-dig-at-gautam-gambhir-dgtl/cid/1736926",
+"s": "Anandabazar Patrika"
+},
+{
+"t": "মেজাজ কড়া, গাম্ভীর্যও বেশি! ‘হিটলারের মতো’ নয়, কোচ গম্ভীরকে ‘বন্ধু’ হতে বললেন সামি",
+"u": "https://www.thewall.in/cricket/mohammed-shami-slams-gautam-gambhir-coaching-style-be-a-friend-not-hitler/tid/213296",
+"s": "TheWall"
+},
+{
+"t": "‘হাসিন ডাহা মূর্খ মহিলা, শামির উপরে প্রতিশোধ নিতে চায়, কেন পাত্তা দেওয়া হয়?', নির্বাচনের মধ্যেই আক্রমণ কংগ্রেস নেত্রীর | Hindustan Times Bangla",
+"u": "https://www.hindustantimes.com/bangla/news/hasina-jahan-dimwit-woman-wants-get-back-at-mohammed-shami-attacks-congress-leader-shama-mohamed-271798653703376.html",
+"s": "Hindustan Times"
+}
+],
+"n": 200
+},
+{
+"t": "repatriation",
+"trafico": "100+",
+"fecha": "2027-01-01T16:20+01:00",
+"noticias": [
+{
+"t": "Secretary General of Rajya Sabha, PC Mody resigns",
+"u": "https://whispersinthecorridors.in/news/secretary-general-of-rajya-sabha-pc-mody-resigns",
+"s": "Whispers in the Corridors"
+},
+{
+"t": "Haryana Chief Minister’s Principal Secretary, Khullar, resigns",
+"u": "https://whispersinthecorridors.in/news/haryana-chief-minister-s-principal-secretary-khullar-resigns",
+"s": "Whispers in the Corridors"
+},
+{
+"t": "4 UP IAS officers set to join the GoI",
+"u": "https://whispersinthecorridors.in/news/4-up-ias-officers-set-to-join-the-goi",
+"s": "Whispers in the Corridors"
+}
+],
+"n": 100
+},
+{
+"t": "ஊழியர்",
+"trafico": "2000+",
+"fecha": "2027-01-01T16:10+01:00",
+"noticias": [
+{
+"t": "சுவாதி கொலைக்கு உறவில் ஏற்பட்ட 'தவறான புரிதலே' காரணமா? - காவல் துறை விளக்கம்",
+"u": "https://www.dinamani.com/tamilnadu/2026/Dec/27/was-a-misunderstanding-in-a-relationship-the-reason-behind-swathis-murder-police-clarification",
+"s": "DinaMani"
+},
+{
+"t": "முதற்கட்ட விசாரணையில் கொலை பற்றி சஞ்சய் கூறியது என்ன?",
+"u": "https://www.bbc.com/tamil/watch/cm4ggwzjw11go",
+"s": "BBC"
+},
+{
+"t": "சுவாதி கொலை| முகத்தில் மட்டும் 10 வெட்டு.. சிதறிய பற்கள்.. வளைந்த கத்தி! பிரேத பரிசோதனையில் பகீர்!",
+"u": "https://www.puthiyathalaimurai.com/tamilnadu/coimbatore-swathi-murder-shocking-revelations-from-the-post-mortem-report",
+"s": "Puthiyathalaimurai"
+}
+],
+"n": 2000
+}
+]
+},
+"JP": {
+"geo": "JP",
+"url": "https://trends.google.com/trending/rss?geo=JP",
+"ok": true,
+"items": [
+{
+"t": "須田亜香里",
+"trafico": "200+",
+"fecha": "2027-01-01T16:10+01:00",
+"noticias": [
+{
+"t": "須田亜香里、美背中際立つ長袖ロングワンピ姿公開「後ろ姿も完璧」「上品で見惚れる」と反響（モデルプレス）",
+"u": "https://news.yahoo.co.jp/articles/c44bc674b2a61b43176c5d9f0465dad2e9f4fdb5",
+"s": "Yahoo!ニュース"
+},
+{
+"t": "(画像3/36) 須田亜香里、美背中際立つ長袖ロングワンピ姿公開「後ろ姿も完璧」「上品で見惚れる」と反響",
+"u": "https://mdpr.jp/photo/detail/20881522",
+"s": "モデルプレス"
+},
+{
+"t": "「脇破れてますよ」元SKEタレント・須田亜香里、“わき腹穴あきワンピ”が話題「前は当然！ 後ろもいい」「衣装がマジ眼福」",
+"u": "https://www.chunichi.co.jp/article/1359331",
+"s": "中日新聞Web"
+}
+],
+"n": 200
+},
+{
+"t": "棚橋弘至",
+"trafico": "200+",
+"fecha": "2027-01-01T16:10+01:00",
+"noticias": [
+{
+"t": "新日本プロレスリングより、新年のご挨拶",
+"u": "https://sports.yahoo.co.jp/official/detail/2027010100003-spnaviow",
+"s": "スポーツナビ"
+},
+{
+"t": "【新日本】棚橋弘至社長 アントニオ猪木さんの孫・尚登へ「オリジナルになればいい」",
+"u": "https://www.nikkansports.com/battle/prowrestling/news/202612310000516.html",
+"s": "日刊スポーツ"
+},
+{
+"t": "「若い頃のように無理が利かない…」何度も心身の限界に直面しそうになった棚橋弘至が気づいた、50代ならではの“本当の強さ”",
+"u": "https://news.infoseek.co.jp/article/spa_20261226_02200832/",
+"s": "Infoseek"
+}
+],
+"n": 200
+},
+{
+"t": "ばんえい競馬",
+"trafico": "500+",
+"fecha": "2027-01-01T16:00+01:00",
+"noticias": [
+{
+"t": "【ばんえい競馬】帯広記念はメムロボブサップの連覇なるか 天馬賞はスターイチバンの4歳三冠に注目",
+"u": "https://news.netkeiba.com/?pid=news_view&no=354118",
+"s": "netkeiba"
+},
+{
+"t": "【帯広記念2027予想】メムロボブサップとタカラキングダムの比較と穴馬・買い目",
+"u": "https://m-jockey.co.jp/keiba-navi/localrace/gradedrace/obihiro-kinen-2027/",
+"s": "m-jockey"
+},
+{
+"t": "ばんえい記念まであと８２日Ｂ１－２結果・払戻｜2026年12月29日 帯広12R",
+"u": "https://umanity.jp/racing/result.php?race_id=2026122933190512",
+"s": "競馬予想のウマニティ"
+}
+],
+"n": 500
+},
+{
+"t": "前澤友作",
+"trafico": "2000+",
+"fecha": "2027-01-01T15:50+01:00",
+"noticias": [
+{
+"t": "【ドッキリ大晦日】千鳥＆直美の泥棒だらけの美術館 前編",
+"u": "https://tver.jp/episodes/epcgwmsas5",
+"s": "TVer"
+},
+{
+"t": "「服が何かおかしいような…」ピタピタ衣装の原菜乃華に「大胆大いに結構」「服の形で全然違って見えるよね！」の声",
+"u": "https://news.yahoo.co.jp/articles/b6c1e00baf9c2ea7259e2dac3b8a9835298e5460",
+"s": "Yahoo!ニュース"
+},
+{
+"t": "広瀬すず「転機」は“青春もの”オファーが少なくなった時期 「変な慣れのようなものも出てきた気がします」〈ドッキリ大晦日 きょう〉",
+"u": "https://dot.asahi.com/articles/photo/301033",
+"s": "AERA DIGITAL"
+}
+],
+"n": 2000
+},
+{
+"t": "陸上自衛隊",
+"trafico": "5000+",
+"fecha": "2027-01-01T15:40+01:00",
+"noticias": [
+{
+"t": "【独自】「私的訓練」逮捕の陸自ＯＢ、隊員ら５０人グループ化…７年前から活動・「駐屯地で訓練」証言も（読売新聞オンライン）",
+"u": "https://news.yahoo.co.jp/articles/f54722d89d726c078a873462792f4c4c8626d0b3",
+"s": "Yahoo!ニュース"
+},
+{
+"t": "自衛隊員死亡、鞭とスタンガンで自己分析に「気づき与えた」…逮捕前に提出された陳述書入手",
+"u": "https://www.yomiuri.co.jp/national/incident/20261231-GYT1T00005/",
+"s": "読売新聞"
+},
+{
+"t": "「私的訓練」事件 自衛隊情報保全隊OBが指摘する問題点とは",
+"u": "https://www.asahi.com/articles/ASVDW2W6KVDWUHBI004M.html",
+"s": "朝日新聞"
+}
+],
+"n": 5000
+},
+{
+"t": "カンブリア宮殿",
+"trafico": "500+",
+"fecha": "2027-01-01T15:40+01:00",
+"noticias": [
+{
+"t": "池上彰とイモトアヤコ【2027年はこうなる！】鉄道ニュース＆石原良純が善光寺へ!!",
+"u": "https://tver.jp/episodes/epl4znv4ck",
+"s": "TVer"
+},
+{
+"t": "テレ東『カンブリア宮殿』番組初の元日SP 森保一×井口資仁が共演【出演者一覧】（オリコン）",
+"u": "https://news.yahoo.co.jp/articles/0ef4b3c2517a73bf43444f75b55b6be6052b9cbd",
+"s": "Yahoo!ニュース"
+},
+{
+"t": "オリコンニュース：［元日］テレ東、番組表まとめ『皇室の窓』『孤独のグルメ』『小峠地蔵とお狐風磨』…［一言紹介＆一覧］",
+"u": "https://mainichi.jp/articles/20270101/orc/00m/200/039000c",
+"s": "毎日新聞"
+}
+],
+"n": 500
+},
+{
+"t": "餅 窒息",
+"trafico": "20000+",
+"fecha": "2027-01-01T15:20+01:00",
+"noticias": [
+{
+"t": "餅つまらせ7人搬送うち1人重体 都",
+"u": "https://news.yahoo.co.jp/pickup/6608478",
+"s": "Yahoo!ニュース"
+},
+{
+"t": "水や掃除機は後回し｢餅による窒息｣の応急処置…5分以内が生死の分かれ道､調査で判明\"元気な高齢者\"ほど危ないワケ",
+"u": "https://toyokeizai.net/articles/-/968112?display=b",
+"s": "東洋経済オンライン"
+},
+{
+"t": "餅を喉につまらせて7人搬送 80代男性が重体 東京消防庁",
+"u": "https://abema.tv/video/episode/89-93_s10_p64453?utm_medium=social&utm_source=twitter&utm_campaign=official_tw_sokuhou_ap_premium_episode_89-93_s10_p64453",
+"s": "ABEMA"
+}
+],
+"n": 20000
+},
+{
+"t": "とろサーモン久保田",
+"trafico": "200+",
+"fecha": "2027-01-01T15:20+01:00",
+"noticias": [
+{
+"t": "「僕と山里亮太のポスターをお客さんに踏ませてた」 とろサーモン久保田に強い恨み？ 霊媒師の鑑定で衝撃事実が発覚",
+"u": "https://times.abema.tv/articles/-/10301178",
+"s": "ABEMA TIMES"
+},
+{
+"t": "「僕と山里亮太のポスターをお客さんに踏ませてた」 とろサーモン久保田に強い恨み？ 霊媒師の鑑定で衝撃事実が発覚",
+"u": "https://news.livedoor.com/article/detail/33195980/",
+"s": "ライブドアニュース"
+},
+{
+"t": "【写真・画像】「僕と山里亮太のポスターをお客さんに踏ませてた」 とろサーモン久保田に強い恨み？ 霊媒師の鑑定で衝撃事実が発覚 1枚目",
+"u": "https://times.abema.tv/articles/photo/10301178",
+"s": "ABEMA TIMES"
+}
+],
+"n": 200
+},
+{
+"t": "トクリュウ",
+"trafico": "100+",
+"fecha": "2027-01-01T15:20+01:00",
+"noticias": [
+{
+"t": "老夫婦から1千万円強盗》なぜ“普通の高校生”が逮捕されるのか…「ゲームのように、若者を洗脳する」“トクリュウ”凶悪犯罪のカラクリ（文春オンライン",
+"u": "https://news.yahoo.co.jp/articles/9a4a88bfa82f7784ef0f2367c50204c7dbd0c932?page=3",
+"s": "Yahoo!ニュース"
+},
+{
+"t": "「日本の常識は世界の非常識」 相次ぐトクリュウ犯罪、高齢者世帯の安全崩壊…見直すべき防犯の“落とし穴”",
+"u": "https://article.auone.jp/8dea2868-082d-425d-8b79-286c2d7eec2d",
+"s": "au Webポータル"
+},
+{
+"t": "「日本の常識は世界の非常識」 相次ぐトクリュウ犯罪、高齢者世帯の安全崩壊…見直すべき防犯の“落とし穴”",
+"u": "https://portal.uqmobile.jp/detail/1/5/9/10316_9_r_20261231_1798676952407210",
+"s": "UQライフ"
+}
+],
+"n": 100
+},
+{
+"t": "コンセプトカー",
+"trafico": "500+",
+"fecha": "2027-01-01T15:10+01:00",
+"noticias": [
+{
+"t": "ダイハツの「小さく、軽く、安く」を目標に作り上げた第2世代の軽自動車向けストロングハイブリッド「e-SMART HYBRID」を解説",
+"u": "https://car.watch.impress.co.jp/docs/news/2168687.html",
+"s": "Car Watch"
+},
+{
+"t": "新型タントに軽初の強ハイブリッド!? ルーミーにライズも大進化へ！ 2027年に出る注目新型車【ダイハツSCOOP情報】",
+"u": "https://bestcarweb.jp/news/scoop/1711867",
+"s": "ベストカーWeb"
+},
+{
+"t": "ダイハツ「\"新たな\"軽ワゴン」に大注目！ \"カクカク\"デザイン×便利な大開口「スライドドア」採用！ ストロングハイブリッド搭載の「K-VISION」とは？",
+"u": "https://kuruma-news.jp/post/1125896",
+"s": "くるまのニュース"
+}
+],
+"n": 500
+}
+]
+}
+},
+"wikipedia": {
+"es": {
+"lang": "es",
+"ok": true,
+"items": [
+{
+"t": "Toni Acosta",
+"v": 20106,
+"movil": 0.98,
+"u": "https://es.wikipedia.org/wiki/Toni_Acosta"
+},
+{
+"t": "Camela",
+"v": 19768,
+"movil": 0.97,
+"u": "https://es.wikipedia.org/wiki/Camela"
+},
+{
+"t": "Nochevieja",
+"v": 18730,
+"movil": 0.86,
+"u": "https://es.wikipedia.org/wiki/Nochevieja"
+},
+{
+"t": "Cayetana Álvarez de Toledo",
+"v": 18403,
+"movil": 0.88,
+"u": "https://es.wikipedia.org/wiki/Cayetana_Álvarez_de_Toledo"
+},
+{
+"t": "Judeline",
+"v": 15056,
+"movil": 0.97,
+"u": "https://es.wikipedia.org/wiki/Judeline"
+},
+{
+"t": "Doce uvas",
+"v": 13680,
+"movil": 0.91,
+"u": "https://es.wikipedia.org/wiki/Doce_uvas"
+},
+{
+"t": "Kira Miró",
+"v": 13632,
+"movil": 0.97,
+"u": "https://es.wikipedia.org/wiki/Kira_Miró"
+},
+{
+"t": "Jesús Vázquez",
+"v": 12444,
+"movil": 0.96,
+"u": "https://es.wikipedia.org/wiki/Jesús_Vázquez"
+},
+{
+"t": "Alaska (cantante)",
+"v": 12270,
+"movil": 0.96,
+"u": "https://es.wikipedia.org/wiki/Alaska_(cantante)"
+},
+{
+"t": "Manuel Azaña",
+"v": 11574,
+"movil": 0.84,
+"u": "https://es.wikipedia.org/wiki/Manuel_Azaña"
+},
+{
+"t": "Avengers: Doomsday",
+"v": 11545,
+"movil": 0.85,
+"u": "https://es.wikipedia.org/wiki/Avengers:_Doomsday"
+},
+{
+"t": "Carlos Robles (actor)",
+"v": 10608,
+"movil": 0.88,
+"u": "https://es.wikipedia.org/wiki/Carlos_Robles_(actor)"
+},
+{
+"t": "Abraham Mateo",
+"v": 10605,
+"movil": 0.97,
+"u": "https://es.wikipedia.org/wiki/Abraham_Mateo"
+},
+{
+"t": "Clint Eastwood",
+"v": 10043,
+"movil": 0.87,
+"u": "https://es.wikipedia.org/wiki/Clint_Eastwood"
+},
+{
+"t": "Cristina Pedroche",
+"v": 9517,
+"movil": 0.95,
+"u": "https://es.wikipedia.org/wiki/Cristina_Pedroche"
+},
+{
+"t": "Diógenes Vinicius da Silva",
+"v": 9345,
+"movil": 0.77,
+"u": "https://es.wikipedia.org/wiki/Diógenes_Vinicius_da_Silva"
+},
+{
+"t": "Fidel Castro",
+"v": 9196,
+"movil": 0.82,
+"u": "https://es.wikipedia.org/wiki/Fidel_Castro"
+},
+{
+"t": "Kiribati",
+"v": 9062,
+"movil": 0.87,
+"u": "https://es.wikipedia.org/wiki/Kiribati"
+},
+{
+"t": "King África",
+"v": 8436,
+"movil": 0.98,
+"u": "https://es.wikipedia.org/wiki/King_África"
+},
+{
+"t": "XXX",
+"v": 7812,
+"movil": 0.98,
+"u": "https://es.wikipedia.org/wiki/XXX"
+},
+{
+"t": "Mateo Retegui",
+"v": 7778,
+"movil": 0.87,
+"u": "https://es.wikipedia.org/wiki/Mateo_Retegui"
+},
+{
+"t": "Che Guevara",
+"v": 7674,
+"movil": 0.88,
+"u": "https://es.wikipedia.org/wiki/Che_Guevara"
+},
+{
+"t": "Anexo:Películas con las mayores recaudaciones",
+"v": 7577,
+"movil": 0.87,
+"u": "https://es.wikipedia.org/wiki/Anexo:Películas_con_las_mayores_recaudaciones"
+},
+{
+"t": "Edurne (cantante)",
+"v": 7499,
+"movil": 0.96,
+"u": "https://es.wikipedia.org/wiki/Edurne_(cantante)"
+},
+{
+"t": "Ángeles Muñoz (cantante)",
+"v": 6819,
+"movil": 0.97,
+"u": "https://es.wikipedia.org/wiki/Ángeles_Muñoz_(cantante)"
+}
+],
+"descartados_bots": [],
+"dia": "2026-12-31",
+"url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/es.wikipedia/all-access/2026/12/31"
+},
+"en": {
+"lang": "en",
+"ok": true,
+"items": [
+{
+"t": ".xxx",
+"v": 416303,
+"movil": 0.98,
+"u": "https://en.wikipedia.org/wiki/.xxx"
+},
+{
+"t": "Avengers: Doomsday",
+"v": 274387,
+"movil": 0.8,
+"u": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+},
+{
+"t": "King (2026 film)",
+"v": 220669,
+"movil": 0.9,
+"u": "https://en.wikipedia.org/wiki/King_(2026_film)"
+},
+{
+"t": "Werwulf",
+"v": 184047,
+"movil": 0.77,
+"u": "https://en.wikipedia.org/wiki/Werwulf"
+},
+{
+"t": "Deaths in 2026",
+"v": 154974,
+"movil": 0.5,
+"u": "https://en.wikipedia.org/wiki/Deaths_in_2026"
+},
+{
+"t": "Irandu Vaanam",
+"v": 147504,
+"movil": 0.88,
+"u": "https://en.wikipedia.org/wiki/Irandu_Vaanam"
+},
+{
+"t": "Harry Potter (TV series)",
+"v": 125013,
+"movil": 0.73,
+"u": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)"
+},
+{
+"t": "Dune: Part Three",
+"v": 115905,
+"movil": 0.78,
+"u": "https://en.wikipedia.org/wiki/Dune:_Part_Three"
+},
+{
+"t": "Mary Bell",
+"v": 98033,
+"movil": 0.82,
+"u": "https://en.wikipedia.org/wiki/Mary_Bell"
+},
+{
+"t": "New Year's Eve",
+"v": 92074,
+"movil": 0.72,
+"u": "https://en.wikipedia.org/wiki/New_Year's_Eve"
+},
+{
+"t": "National Payments Corporation of India",
+"v": 89898,
+"movil": 0.87,
+"u": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India"
+},
+{
+"t": "Peter Walker (actor)",
+"v": 88159,
+"movil": 0.82,
+"u": "https://en.wikipedia.org/wiki/Peter_Walker_(actor)"
+},
+{
+"t": "The Further Mis-Adventures of Cliff Booth",
+"v": 87836,
+"movil": 0.78,
+"u": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth"
+},
+{
+"t": "Clint Eastwood",
+"v": 87156,
+"movil": 0.74,
+"u": "https://en.wikipedia.org/wiki/Clint_Eastwood"
+},
+{
+"t": "Linford Christie",
+"v": 84460,
+"movil": 0.87,
+"u": "https://en.wikipedia.org/wiki/Linford_Christie"
+},
+{
+"t": "Ansel Adams",
+"v": 77493,
+"movil": 0.84,
+"u": "https://en.wikipedia.org/wiki/Ansel_Adams"
+},
+{
+"t": "Auld Lang Syne",
+"v": 73504,
+"movil": 0.75,
+"u": "https://en.wikipedia.org/wiki/Auld_Lang_Syne"
+},
+{
+"t": "Jumanji: Open World",
+"v": 70691,
+"movil": 0.82,
+"u": "https://en.wikipedia.org/wiki/Jumanji:_Open_World"
+},
+{
+"t": "Aakasamlo Oka Tara",
+"v": 70217,
+"movil": 0.88,
+"u": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara"
+},
+{
+"t": "XXX: Return of Xander Cage",
+"v": 69535,
+"movil": 0.97,
+"u": "https://en.wikipedia.org/wiki/XXX:_Return_of_Xander_Cage"
+},
+{
+"t": "Spider-Man: Brand New Day",
+"v": 69110,
+"movil": 0.79,
+"u": "https://en.wikipedia.org/wiki/Spider-Man:_Brand_New_Day"
+},
+{
+"t": "Devon Dampier",
+"v": 61695,
+"movil": 0.87,
+"u": "https://en.wikipedia.org/wiki/Devon_Dampier"
+},
+{
+"t": "Steps (pop group)",
+"v": 60509,
+"movil": 0.89,
+"u": "https://en.wikipedia.org/wiki/Steps_(pop_group)"
+},
+{
+"t": "Twelve Grapes",
+"v": 56750,
+"movil": 0.85,
+"u": "https://en.wikipedia.org/wiki/Twelve_Grapes"
+},
+{
+"t": "Diógenes (footballer, born 2001)",
+"v": 56657,
+"movil": 0.82,
+"u": "https://en.wikipedia.org/wiki/Diógenes_(footballer,_born_2001)"
+}
+],
+"descartados_bots": [],
+"dia": "2026-12-31",
+"url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/12/31"
+}
+}
+}
